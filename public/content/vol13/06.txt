@@ -1,1003 +1,935 @@
+.
 Phần 1
-
+.
 Ninliver là thành phố cảng lớn thứ hai của Vương quốc Nedras.
-
+.
 Lúc 5 giờ sáng, khi màn sương sớm còn giăng mắc trên mặt biển, những ngư dân đã thức giấc sớm đang vá lưới, mài lao, chuẩn bị ra khơi.
-
+.
 Thủy triều dâng, nước biển cuồn cuộn tràn lên ngang cầu cảng. Có chỗ, nước còn tràn cả lên trên cầu tàu, xối ướt lối đi.
-
+.
 Ngày hôm nay, một thứ gì đó phi thường, xa lạ đang âm thầm tiến gần đến khung cảnh thường nhật yên bình ấy mà không ai hay biết.
-
+.
 「Cái gì thế……」
-
+.
 Họ là những ngư dân của một đất nước nhỏ bé cho đến nay vẫn chưa từng biết đến chiến tranh.
-
+.
 Hải quân của đất nước họ nhỏ đến mức giỏi lắm cũng chỉ tuần tra ven biển, vì vậy họ chưa từng thấy một con thuyền buồm lớn như La Mancha bao giờ.
-
+.
 Họ hoang mang tột độ khi nhìn thấy hạm đội khổng lồ xuất hiện. Việc họ không tài nào nắm bắt được tình hình cũng là điều dễ hiểu.
-
+.
 Tuy nhiên, khi nhìn thấy con tàu khổng lồ trông như một con quái vật lừ lừ di chuyển sau hạm đội, họ cuối cùng cũng nhận ra một tình hình phức tạp đã nảy sinh.
-
+.
 「M-mau báo cho lãnh chúa……」
-
+.
 「M-mau đưa phụ nữ và trẻ con chạy lên núi! Không mau thì sẽ chẳng kịp nữa!」
-
+.
 Tình hình đột ngột cấp bách đã khiến những ngư dân hoảng loạn, chạy tán loạn, đầy hoang mang.
-
+.
 Vào lúc đó, đội binh địa phương thuộc phủ bá tước, những người đang giữ gìn trật tự trị an ở Ninliver, đã nhận thấy sự náo động tại bến cảng.
-
+.
 Không như thành phố cảng Lagoon có căn cứ hải quân, Ninliver, vốn dĩ chỉ là một lãnh địa của bá tước, chỉ có mỗi họ là lực lượng duy nhất có thể tức thì ứng phó với tình hình này.
-
+.
 「Đó là hạm đội liên hợp của Vương quốc Majorca và Vương quốc Sanjuan! Không, chiến hạm ở tiền tuyến đang treo hoàng kỳ của Trystovy!」
-
+.
 「Cậu nói gì? Chẳng lẽ Vua Baldr đích thân ngự giá ư?」
-
+.
 「C-chúng ta nên làm gì đây?」
-
+.
 「Đồ ngu! Chuyện này đâu phải thứ chúng ta có thể nhúng tay vào! Mau báo cho ngài Bá tước ngay lập tức!」
-
+.
 Gánh nặng phải đối phó với một đội quân do chính Baldr chỉ huy là quá nặng nề đối với những người lính của một phủ bá tước như bọn họ.
-
+.
 Dù không phải vậy đi chăng nữa, đối với những người bình thường như bọn họ, Baldr chẳng khác gì quỷ dữ, một sinh vật bước ra từ thế giới thần thoại.
-
+.
 Tác động của việc một thú nhân trở thành vua là khủng khiếp đến thế, đặc biệt là đối với các tín đồ của Giáo hội Europa.
-
 .
-
 「Bá tước-sama! BÁ TƯỚC-SAMAAAAAAAAAAAAAAAA!」
-
+.
 「Chuyện gì thế, ồn ào quá.」
-
+.
 Vị bá tước đang say giấc nồng bị tiếng thét hoảng hốt của một người lính đánh thức. Ngài cau có ngồi dậy khỏi giường.
-
+.
 「Đây không phải là lúc để thong dong thay quần áo đâu ạ! Xin ngài mau lên!」
-
+.
 「Rốt cuộc là có chuyện gì đang xảy ra?」
-
+.
 「Trystovy và quân đồng minh sắp đổ bộ vào đây ạ!」
-
+.
 「S, SAO KHÔNG NÓI SỚM HƠNNNNNNNNNNNNNNNNNNNNN!」
-
+.
 Vị bá tước hoàn toàn không có ý định chiến đấu và đẩy lùi kẻ thù.
-
+.
 Ngay cả khi quân địch đổ bộ, chúng cũng sẽ chỉ cướp bóc thành phố và thiêu rụi nó trước khi rời đi mà thôi. Nếu không thể ngăn cản được, việc ông ta ưu tiên mạng sống bản thân cũng là điều hiển nhiên.
-
+.
 「Rung chuông báo sóng thần! Bảo người dân chạy đến nơi cao và ở yên vị trí đó cho đến khi quân địch rút lui!」
-
+.
 「Tuân lệnh-!」
-
+.
 Ngay cả một nơi như Ninliver, vốn chưa từng mảy may nghĩ đến việc biến thành chiến trường, cũng từng trải qua thảm họa sóng thần kinh hoàng trong quá khứ. Bởi vậy, việc sơ tán trong trường hợp khẩn cấp đã là kiến thức thường thức nơi đây.
-
+.
 Kết quả cho thấy, quyết định đó là chính xác.
-
+.
 Vị bá tước hớt hải bỏ chạy, trên người chỉ kịp mặc độc mỗi bộ đồ ngủ. Gia đình ông cũng theo gương.
-
+.
 Và thế là, Baldr và quân đội của cậu dễ dàng chiếm lĩnh Ninliver không tốn chút sức lực nào, bởi cả thành đã vắng tanh không một bóng người. Từ chiến thuyền Gigante, không chỉ binh lính đổ bộ mà cả quân nhu như lương thực, đại bác cũng được dỡ xuống không ngớt.
-
+.
 「Không lẽ nào… họ định ở lại đây sao?」
-
+.
 Từ trên cao quan sát, vị bá tước đã nhận ra mức độ nghiêm trọng của vấn đề khi chứng kiến đội quân đó, thay vì cướp bóc, lại đang trật tự dỡ từng kiện quân nhu lên bờ.
-
+.
 Kẻ địch không phải là những tên hải tặc ghé qua cướp bóc rồi đi.
-
+.
 Chúng đang chiếm đóng Ninliver, và rồi── khi suy nghĩ đến đó, vị bá tước chợt bừng tỉnh, nhận ra mục tiêu thực sự của đội quân này.
-
+.
 「Chúng định tấn công thẳng vào thủ đô-!」
-
+.
 Lực lượng chủ lực của đất nước đã bị điều động đến Làng Posada tận vùng biên giới, thủ đô Hazuz giờ đây chỉ còn quân dự bị duy trì trật tự và đội cận vệ hoàng gia.
-
+.
 Làng Posada quá xa, lực lượng chủ lực không thể quay về kịp lúc này.
-
+.
 Rốt cuộc, liệu đội quân hèn nhát của Vương quốc Nedras── đó là ấn tượng của vị bá tước kể từ khi chính phủ trở thành con rối của Vương quốc Answerer── liệu có thể chống lại Baldr đó không?
-
+.
 「──Chúng ta có nên chạy không?」
-
+.
 Một lão thần đã theo chân ông từ thuở trẻ dò hỏi. Vẻ mặt vị bá tước vặn vẹo lại.
-
+.
 Nếu chạy, thì phải chạy bao xa? Nếu chạy đến tận thủ đô, liệu có gì đảm bảo sẽ thắng được Baldr không? Chẳng phải ông sẽ chỉ gặp phải một trải nghiệm còn tồi tệ hơn ở đó sao?
-
+.
 「Ngài có nghĩ đất nước chúng ta có thể thắng không?」
-
+.
 「Nếu Vương quốc Answerer nghiêm túc và gửi viện binh, thì có lẽ.」
-
+.
 「Việc đó sẽ rất khó. Họ có thể đổ bộ lên Ninliver như thế này, thì cũng có thể làm điều tương tự với Vương quốc Answerer.」
-
+.
 Kể từ giờ, Vương quốc Answerer sẽ phải đề phòng việc kẻ địch cũng đổ bộ vào đất nước mình, và sẽ không thể lơ là an ninh lãnh thổ của chính mình được nữa.
-
+.
 Vị bá tước hoài nghi liệu Vương quốc Nedras có nhận được bất kỳ viện binh giá trị nào trong tình cảnh như thế không.
-
+.
 「──Có tin đồn rằng ngài Baldr đã gửi viện trợ lương thực vì không thể đứng nhìn đất nước chúng ta lâm vào cảnh khốn cùng, phải không ạ?」
-
+.
 「Đúng vậy, theo lời các thương nhân, đó không phải là kết quả đàm phán như triều đình tuyên bố, mà là do thiện chí của ngài Baldr.」
-
+.
 「Chúng ta không thể tin hoàn toàn vào điều đó… nhưng, ít nhất thì chúng ta cũng sẽ không bị giết ngay lập tức. Ta phải đảm bảo an toàn cho người dân trước đã.」
-
+.
 Thú thật, vị bá tước đã hoàn toàn từ bỏ triều đình Nedras.
-
+.
 Ông đã định sẽ phục tùng Baldr, bởi nghĩ rằng không còn cách nào để chiến thắng, và nếu Baldr là một người cai trị tốt hơn── dù vấn đề lớn nhất là liệu cậu có thực sự trở thành người chiến thắng cuối cùng hay không── vị bá tước đã hạ quyết tâm đặt cược vào tương lai đó.
-
+.
 「Cử sứ giả đến xin yết kiến. Hãy nói với ngài ấy rằng ta có ý định hợp tác với Vương quốc Trystovy.」
-
+.
 「Tuân lệnh chúa công.」
-
+.
 Quyết định của vị bá tước hoàn toàn chính xác.
-
+.
 Bởi lẽ, con đường nối liền Ninliver với thủ đô đang bị một nhóm thú nhân canh gác nghiêm ngặt, cắt đứt hoàn toàn dòng thông tin.
-
+.
 Và thế là, bản báo cáo đầu tiên chỉ đến được Hazuz sau hai ngày kể từ cuộc đổ bộ.
-
 .
-
 Part 2
-
+.
 「──Ngươi nói rằng thú vương đã xuất hiện ở Ninliver?」
-
+.
 Part 2
-
-「──Ngươi nói rằng thú vương đã xuất hiện ở Ninliver?」
-
+.
 Công tước Vassily ban đầu còn nghi ngờ tai mình khi nghe bản báo cáo lố bịch đó.
-
+.
 Baldr phải xuất hiện chi viện cho Tướng Ramillies ở làng Posada chứ. Từ trước đến nay, chưa từng có chuyện một vị vua vượt biển đổ bộ lên đất địch.
-
+.
 「Bản báo cáo này không có gì nhầm lẫn chứ?」
-
+.
 「Thưa Công tước, Ninliver đã bị chiếm đóng rồi ạ. Vua Baldr đang đợi số quân nhu và binh lính còn lại được bốc dỡ lên bờ trước khi bắt đầu tiến quân về thủ đô. Đây là thông tin mà thương nhân của chúng ta, vốn thường xuyên qua lại khu vực đó, đã nhận được từ một sứ giả của lãnh địa bá tước.」
-
+.
 「Còn sứ giả đó thì sao?」
-
+.
 「Báo cáo cho biết anh ta bị thương rất nặng và hiện trong tình trạng nguy kịch.」
-
+.
 「Vậy sao? Quân số của địch là bao nhiêu? Khi nào chúng sẽ tiến đến thủ đô?」
-
+.
 Mồ hôi lạnh rịn ra trên trán Vassily.
-
+.
 Đúng như Bá tước Ninliver đã dự đoán, thủ đô hiện giờ không còn đủ lực lượng quân sự.
-
+.
 Hơn nữa, đối thủ lần này là một kẻ ác quỷ đã tự mình đẩy lùi quân đội Vương quốc Haurelia và leo lên ngai vàng.
-
+.
 「Hiện tại có khoảng một nghìn quân. Một hạm đội khác chở 3000 quân sẽ đến sau.」
-
+.
 「Đổ bộ lên Ninliver khi thủy triều xuống là điều bất khả... nếu là giờ thì sao...」
-
+.
 Chính vào lúc này, Vassily đã mắc một sai lầm chí mạng.
-
+.
 Quốc gia thường sụp đổ bởi những sai lầm tai hại, đặc biệt là trong tình thế hiểm nghèo. Và giờ đây, Vassily, không chút mảy may xác thực thông tin, lại tự mình đưa ra một quyết định có thể hủy hoại cả đất nước.
-
+.
 「Ngay lúc này, khi địch quân còn chưa đổ bộ thêm, đây chính là thiên trợ cho chúng ta! Dốc toàn bộ lực lượng dự bị, tiêu diệt tên thú vương ghê tởm đó!」
-
+.
 Hiện tại, lực lượng dự bị đồn trú tại thủ đô là 2000 quân. Ngoài ra còn có 500 cận vệ hoàng gia. Nếu chiêu mộ thêm binh lính từ các quý tộc lân cận, họ có thể tập hợp được một đạo quân 3000 đến 4000 người.
-
+.
 Ngay lúc này, khi địch quân chỉ vỏn vẹn 1000 tên, đây chính là cơ hội trời cho!
-
+.
 Dù không rõ bản thân có nhận thức được hay không, nhưng lý do Vassily đi đến kết luận ngu xuẩn ấy chính là nỗi hèn nhát cố hữu của hắn.
-
+.
 An toàn nhất là tập trung toàn bộ binh lính trong thủ đô, cố thủ trong thành trì. Đó mới là thượng sách.
-
+.
 Vassily không thể làm vậy, bởi hắn không chịu nổi việc bị đặt chân giữa chốn chiến trường.
-
+.
 Hắn thậm chí không thể hình dung nổi cảnh mạng sống bị đe dọa giữa điệu nhạc tử thần của gươm đao va chạm nơi sa trường. Chiến trường càng cách xa thủ đô, hắn càng yên tâm.
-
+.
 Kiểu người vô thức muốn đặt mình vào vùng an toàn như thế này không phải là hiếm.
-
+.
 Một kẻ như Vassily, kẻ đã lôi kéo quân đội Vương quốc Answerer vào chỉ để đảm bảo an nguy bản thân, rốt cuộc thì có lối suy nghĩ ra sao?
-
+.
 Thật khó để đoán định, nhưng không phải là bất khả.
-
+.
 Và kể cả khi dự đoán sai lệch, kế hoạch thứ hai, thứ ba cũng đã được chuẩn bị đâu vào đấy.
-
 .
-
 「──Dù vậy, sự tiên đoán của bệ hạ chính xác đến nhường này vẫn khiến ta lạnh sống lưng.」
-
+.
 Một người đàn ông tóc bạc, với ánh mắt sắc bén, đang đứng trên một ngọn đồi, quan sát đoàn kỵ binh rời khỏi thủ đô, bỏ lại nơi đây một khoảng trống hoác.
-
+.
 Đó là Bóng ma Lagunitas.
-
+.
 Khi tiếp đón sứ giả của Baldr, hắn đã từng nghĩ những gì mình được nghe hoàn toàn là chuyện hoang đường, nhưng giờ đây, chứng kiến mọi thứ trở thành hiện thực, hắn chỉ còn biết sững sờ kinh ngạc.
-
+.
 Hắn tự hỏi liệu có gì mà thú vương không thể làm được chăng.
-
+.
 「Đó chẳng qua chỉ là lời tiên đoán về tương lai với xác suất cao thôi mà?」
-
+.
 「Ý của tôi là, độ chính xác của lời tiên đoán đó thật sự quá phi thường.」
-
+.
 「Chà, bệ hạ vốn đã kỳ lạ từ trước rồi, đâu phải chuyện gì mới mẻ.」
-
+.
 Nelson, người từng được cử đến Vương quốc Nedras làm sứ giả và đã ẩn mình cùng quân kháng chiến tại đây, nhún vai, vẻ mặt đầy đắc ý.
-
+.
 「Chuyện lúa mì cũng vậy, tôi chưa bao giờ nghĩ bệ hạ sẽ thật sự đổ bộ xuống Ninliver. Một quốc gia mà lại dễ dàng bị dắt mũi đến thế sao?」
-
+.
 Đạo quân chinh phạt chẳng hơn gì một đám lính dự bị tạp nham, không đời nào là đối thủ của Baldr. Chắc chắn chúng sẽ bị tiêu diệt sạch sẽ. Chỉ với 3.000 quân đối đầu 5.000 quân tinh nhuệ dưới trướng Baldr, chúng ngay từ đầu đã không có chút hy vọng chiến thắng nào.
-
+.
 Ngay cả đạo quân chủ lực 50.000 người đang đối đầu với Tướng quân Ramillies ở biên giới cũng sẽ không thể phát huy được sức mạnh một khi thủ đô và tuyến tiếp tế đã bị phe ta chiếm giữ.
-
+.
 Số phận của Vương quốc Nedras đã được định đoạt.
-
+.
 Điều duy nhất còn lại là định đoạt quá trình để đi đến kết cục đó mà thôi.
-
+.
 「Đây là sân khấu phục thù mà tôi hằng chờ đợi. Vậy thì, mình phải diễn cho thật tròn vai mới được.」
-
+.
 Kẻ sẽ hạ gục thủ đô không phải là Baldr, mà là Lagunitas, một người dân Nedras. Sự sắp đặt này ẩn chứa một ý nghĩa sâu xa.
-
+.
 Chắc hẳn Baldr cũng đã tính toán rằng Lagunitas bằng mọi giá cũng muốn tự tay hạ Vassily.
-
+.
 Ngay cả vị trí mà Lagunitas sẽ đảm nhận trong việc quản lý Vương quốc Nedras sau khi bị liên minh Trystovy chiếm giữ cũng đã được tính toán kỹ lưỡng từ trước.
-
+.
 Thú vương của chúng ta đã vạch ra một kế sách thật sự hiểm hóc và đáng sợ.
-
+.
 「──Ngài Nelson, có phải thú vương đã như vậy từ thuở còn đi học rồi ư?」
-
+.
 「À thì, hồi đó ngài ấy có hiền lành hơn bây giờ một chút. Nhưng cái cách ngài ấy cứ như một chiếc hộp bất ngờ, thoạt nhìn có vẻ tầm thường nhưng lại tuôn ra những thứ kinh ngạc, thì vẫn chẳng hề thay đổi.」
-
+.
 「Thật đáng tiếc. Tôi cũng muốn được cùng bệ hạ trải qua những tháng ngày như vậy. Giờ đây tôi chỉ còn biết ngập tràn sự kính phục đối với ngài ấy mà thôi.」
-
+.
 Dù không biết sau này mình sẽ được đặt vào vị trí nào, nhưng Lagunitas đã kiên quyết thề trung thành với Baldr, với tư cách thú vương, bất chấp mọi chuyện xảy ra.
-
+.
 Khi đội quân chinh phạt đã khuất xa nơi chân trời, mặt trời cũng đang dần lặn về phía tây.
-
+.
 「──Vậy thì, Vassily. Giờ tôi sẽ thanh toán món nợ của cha tôi với ngươi. Lagunitas này xin đánh cược cả linh hồn vào đây.」
-
 .
-
 Phần 3
-
+.
 Đội quân thú nhân của Vương quốc Nedras do Lagunitas chỉ huy chỉ vỏn vẹn 300 người.
-
+.
 Quân kháng chiến trước đây, lúc đông nhất cũng có tới 2.000 chiến binh, nhưng giờ đây, đó là tất cả lực lượng còn lại của họ.
-
+.
 Quân số của họ đã bị Tướng quân Mikhail Kalashnikov chặt cụt một nửa. Rồi sau đó, họ lại mất thêm phân nửa số đồng đội còn sót lại bởi chiến lược chia để trị của Tướng quân Vladimir.
-
+.
 Nếu không có kế hoạch táo bạo của Baldr là gửi viện trợ lúa mì miễn phí, mũi dùi căm hận của những con người đói khổ có lẽ đã chĩa thẳng vào họ, biến họ thành vật tế thần cho chế độ bạo tàn.
-
+.
 Tình thế của họ đã nguy hiểm đến mức đó.
-
+.
 Vương quốc Answerer tạm thời được tung hô như những người giải phóng sau khi đã xử lý các quý tộc công quốc lưu vong, nhưng rồi họ lại quay về bộ mặt áp bức lần nữa khi họ cản trở viện trợ lương thực của Baldr.
-
+.
 Dân thường trở mặt nhanh như chớp. Lượng thông tin cung cấp cho Lagunitas tăng vọt, trong khi nguy cơ bị phản bội cũng giảm đi đáng kể.
-
+.
 Đã có lúc, anh cảm thấy ghê tởm cái bản chất vụ lợi đến đáng sợ đó của dân thường.
-
+.
 Chính vì cái bản chất vụ lợi đó đã khiến họ dễ dàng phản bội người khác. Họ làm vậy trong khi lại trưng ra bộ mặt tự mãn, cứ như thể chỉ mình họ là nạn nhân.
-
+.
 「──Yếu đuối không phải là tội lỗi, mà là một hình phạt. Chính vì vậy, những người đứng trên họ không được phép quên đi lòng trắc ẩn dành cho họ.」
-
+.
 Lagunitas cuối cùng cũng đã thấu hiểu ý nghĩa lời nói của cha mình, Bá tước Isaac Kovalenko.
-
+.
 Sự liều lĩnh mạng sống vì những giá trị vô hình như lòng kiêu hãnh hay phẩm giá, đó là một đặc quyền xa xỉ chỉ kẻ mạnh mới đủ khả năng sở hữu.
-
+.
 Những thường dân ngày ngày chỉ mải miết lo cho sự sống còn của bản thân thì làm gì có chút dư dả nào để bận tâm đến những cảm xúc đó.
-
+.
 Chính vì lẽ đó, những người cầm quyền phải tạo cho dân chúng một khoảng dư dả trong cuộc sống. Dẫu biết rằng, một tầng lớp thường dân không có chút dư địa nào sẽ dễ bề cai trị hơn.
-
+.
 「Xã hội thịnh vượng không phân biệt người và thú nhân mà cha hằng hướng tới──nó đã hiện hữu ngay trước mắt ta rồi.」
-
+.
 Giống lúa mì cách mạng M-10, cùng với vật liệu may mặc giá rẻ và số lượng lớn. Baldr đã nghiên cứu và phát triển chúng, giờ đây cậu đang nỗ lực để phổ biến chúng rộng rãi.
-
+.
 Cuối cùng, ngay cả dân thường cũng sẽ có thời gian để tận hưởng những thú vui tiêu khiển.
-
+.
 Nếu điều đó thành hiện thực, dù phải mất thời gian, hòa bình giữa thú nhân và con người chắc chắn cũng sẽ trở thành sự thật.
-
+.
 「Để ta có thể góp một phần vào đại nghiệp của Thú Vương Bệ hạ──ngươi sẽ phải hứng chịu sự trừng phạt cho tất cả những đau khổ mà cha ta và dân tộc ta đã phải trải qua, tên ác nhân Vassily!」
-
+.
 Ba trăm thú nhân lẩn mình vào màn đêm u tối, lặng lẽ lao về phía cổng thành.
-
 .
-
 「──Này, đến giờ đổi ca rồi.」
-
+.
 Một hiệp sĩ khẽ vỗ vai người đồng đội đang đứng gác nghiêm trang tại cổng thành. Ngay sau đó, hắn kinh hoàng chứng kiến đồng đội mình khuỵu xuống từ đầu gối, gục ngã như một con rối bị cắt đứt dây.
-
+.
 「Cái g──」
-
+.
 「Ngươi quá lơ là cảnh giác rồi.」
-
+.
 Hắn cảm nhận được một sự hiện diện ngay phía sau lưng. Nhưng ngay khoảnh khắc tâm trí hắn kịp nhận ra điều đó, một vật gì đó như mũi khoan đã xuyên thấu não gã hiệp sĩ, khiến hắn gục chết mà không kịp thốt lên dù chỉ một tiếng.
-
+.
 Lagunitas khẩy môi, cười khẩy trước bộ dạng thảm hại của kẻ địch.
-
+.
 Dù chưa đầy nửa ngày đã trôi qua kể từ khi đội quân chinh phạt lên đường đến Ninliver, vậy mà chúng vẫn tin rằng thủ đô này sẽ là nơi duy nhất không thể biến thành chiến trường sao?
-
+.
 Không, Vassily muốn trận chiến được định đoạt bên ngoài thủ đô, chính xác là vì hắn sợ điều đó xảy ra.
-
+.
 Nếu chẳng may đội quân chinh phạt thất bại, thì đừng nói đến việc cố thủ trong thành để chống lại cuộc vây hãm, hắn chắc chắn sẽ vứt bỏ tất cả và tìm cách tị nạn ở Vương quốc Answerer.
-
+.
 Hắn không thể đích thân đứng nơi đầu sóng ngọn gió để chiến đấu.
-
+.
 Vassily chính là một kẻ đã mắc phải căn bệnh đó.
-
+.
 「Barbrea, ngươi dẫn theo một trăm người và bắt giữ Hoàng thái hậu cùng Bệ hạ. Tuyệt đối không được để họ thoát thân bằng bất cứ giá nào.」
-
+.
 「Đã rõ.」
-
+.
 「Gansoult, sau khi ta xông vào, hãy lập tức phong tỏa chính điện. Đừng để bất kỳ viện binh nào có thể lọt vào bên trong.」
-
+.
 「Rõ.」
-
+.
 Cung điện của Vương quốc Nedras được chia đại khái thành ba khu vực.
-
+.
 Khu vực thứ nhất là chính điện, nơi Nhiếp chính Vassily đang xử lý chính sự. Khu vực thứ hai là Cung điện Pha Lê, nơi thái hậu và nhà vua đang ở. Và khu vực thứ ba là hậu cung.
-
+.
 Đảm bảo sự an toàn của Nhà Vua, người hiện đang sống cùng mẹ, được xem là mục tiêu quan trọng nhất của nhiệm vụ lần này.
-
+.
 Tuy nhiên, Lagunitas không có ý định nhường Vassily cho bất kỳ ai khác.
-
+.
 Thảm kịch xảy ra trong chớp mắt.
-
+.
 Đội quân thú nhân đã phá cổng thành, âm thầm hạ sát lần lượt từng hiệp sĩ vẫn chưa hề hay biết cuộc xâm lược đang diễn ra.
-
+.
 Thuộc hạ của Lagunitas là những tinh nhuệ đã sống sót đến tận bây giờ, sau khi đối đầu với gã Mikhail Kalashnikov kia.
-
+.
 Các hiệp sĩ ở đây đã xa rời chiến trường quá lâu và trở nên lơ là cảnh giác──hơn nữa, phần lớn trong số họ đều là những cậu ấm được nuông chiều của các đại quý tộc. Chẳng có lý do gì để họ có thể chiến đấu cho ra hồn cả.
-
+.
 「Thế này mà cũng đòi bảo vệ cung điện sao? Thật thảm hại.」
-
+.
 Dù Lagunitas đã tiến sâu vào nửa chính điện, hắn vẫn không cảm nhận được bất kỳ động tĩnh nào từ phía quân địch.
-
+.
 Lagunitas cảm thấy xót xa khi nhìn thấy đất nước này đã thối rữa từ bên trong đến độ này.
-
+.
 Đây là một quốc gia không tự lực tự cường, mà phải dựa dẫm vào sự bảo hộ của nước khác. Hỏi sao lại có thể đào tạo ra những hiệp sĩ sẵn sàng xả thân bảo vệ quốc gia được.
-
+.
 Phòng thủ quốc gia là nền tảng của một đất nước. Vassily đã bán đứng nền tảng đó, và lại còn là vì sự an nguy của chính bản thân hắn ta.
-
+.
 Hắn ta đã không còn đường lui. Có lẽ một lối thoát bí mật mà chỉ hoàng tộc mới biết là có tồn tại, nhưng Vassily thì chẳng đời nào hay biết.
-
+.
 Rốt cuộc, hắn ta cũng chỉ là một con rối của Vương quốc Answerer. Ngay cả Thái hậu Barbara cũng không đặt chút lòng tin nào vào hắn.
-
+.
 Dĩ nhiên, dù phải hy sinh tất cả mọi người trừ bản thân hắn, hắn ta cũng sẽ vùng vẫy một cách khó coi để thoát thân, nhưng cơ hội đó đã vụt mất từ lâu rồi.
-
+.
 「Địch tấn công! Địch tấn công!!!」
-
+.
 「Cuối cùng cũng tới.」
-
+.
 Có vẻ như, một nhóm hiệp sĩ đang trên đường trở về vị trí của mình đã phát hiện ra thi thể của đồng đội.
-
+.
 Các hiệp sĩ đang trực vội vã khoác giáp, tay lăm lăm kiếm lao ra hành lang. Họ tức tốc lập đội hình để tiêu diệt những kẻ xâm nhập.
-
+.
 Nếu đây là một chiến trường rộng lớn, thì những động tác được huấn luyện ở mức độ vừa phải của họ cũng coi là khá tốt.
-
+.
 「Nhưng họ lại quá bất cẩn trong việc quan sát xung quanh.」
-
+.
 Trên chiến trường, vai trò của bọn chúng giống như quân bài kết liễu, được tung ra sau khi chiến lược gia đã dàn sẵn thế trận. Bọn chúng không hề quen thuộc với những nhiệm vụ như trinh sát hay thu thập thông tin.
-
+.
 Nếu đã được giao nhiệm vụ canh gác hoàng cung, nơi quan trọng bậc nhất của vương quốc, thì tối thiểu bọn chúng cũng phải làm được những việc đó. Đó là suy nghĩ của Lagunitas.
-
+.
 「Bắn.」
-
+.
 Chẳng có lý do gì để hắn phải cố tình đối đầu trực diện ở cự ly gần với đám đối thủ đang khoác giáp toàn thân cả.
-
+.
 Đám thú nhân được trang bị nỏ bắt đầu bắn tỉa các hiệp sĩ. Các hiệp sĩ la hét thất thanh khi nhận ra mình không còn đường thoát trong hành lang chật hẹp này.
-
+.
 「Lũ hèn nhát! Hãy chiến đấu quang minh chính đại đi!」
-
+.
 「Đó là câu nói chỉ kẻ mạnh mới có quyền nói thôi. Còn lũ khốn các ngươi bây giờ, là kẻ yếu.」
-
+.
 Đáng lẽ, đám hiệp sĩ mới là những kẻ phải vứt bỏ lòng kiêu hãnh, làm mọi thứ có thể, từ phá cửa đến ném bình hoa, để thoát khỏi cái tử địa này.
-
+.
 Dĩ nhiên, Lagunitas chẳng có nghĩa vụ phải dạy cho chúng điều đó.
-
+.
 「Nhìn đây này, tôi tới đây!」
-
+.
 Lagunitas rút ngắn khoảng cách từ phía trước, dùng một hiệp sĩ bị trúng tên vào cổ làm lá chắn. Hắn ta khom người xuống, chém đứt gân bắp chân của những hiệp sĩ ở hai bên trái phải.
-
+.
 Khi những hiệp sĩ đó ngã xuống, quằn quại trong đau đớn, thanh kiếm của hắn ta đã đâm xuyên qua cổ họng của hiệp sĩ đứng phía sau họ.
-
+.
 Tộc tai sói vốn đã sở hữu thể chất vượt trội, ngay cả trong số các chủng tộc thú nhân. Lagunitas đã mài giũa năng lực đó qua thực chiến, khiến đám hiệp sĩ chìm dần trong biển máu mà không thể nhận ra chuyển động của hắn.
-
+.
 「──Còn ai khác không?」
-
+.
 「Ngài Nelson đã đẩy lùi được các hiệp sĩ ở hành lang bên trái. Cũng có vài hiệp sĩ đang cố chạy trốn đây đó.」
-
+.
 「Sao hiệp sĩ lại là những kẻ đầu tiên bỏ chạy chứ……」
-
+.
 Bình thường, bọn chúng sẽ thể hiện được sức mạnh của mình nếu có đông đồng đội xung quanh, nhưng lại không thể duy trì được lòng dũng cảm trong môi trường bị cô lập và gần như không có đồng minh này.
-
+.
 Việc giai cấp hiệp sĩ lại bỏ chạy có nghĩa là không một ai trong chính quyền đất nước này có đủ uy tín để nhận được lòng trung thành của bọn chúng.
-
+.
 「Phí công mình lo lắng thái quá.」
-
+.
 Tấn công thủ đô sau khi tung đòn nghi binh kép.
-
+.
 Ấy thế mà, cao trào của một đại kế vĩ đại như vậy lại hóa ra quá đỗi thất vọng.
-
 .
-
 ──Rầm rầm!
-
+.
 Cửa phòng ngủ bị đập rầm rầm, như muốn bung tung bản lề. Vassily đang ở giai đoạn lơ mơ, sắp chìm vào giấc ngủ sâu thì sự việc xảy ra.
-
+.
 Vassily bực dọc chậm rãi ngồi dậy khỏi giường.
-
+.
 「Có chuyện gì vậy?」
-
+.
 「Là Bóng ma Lagunitas! Hắn đang tấn công cung điện!」
-
+.
 「Cái gì-?」
-
+.
 Hai tay Vassily ngay lập tức vung vẩy loạn xạ trong không khí, vô nghĩa. Đó là thói quen của hắn mỗi khi mất bình tĩnh.
-
+.
 「Không thể nào…… đáng lẽ ra các hiệp sĩ phải đẩy lùi được hắn chứ?」
-
+.
 「Chúng tôi không có đủ người sau khi đã điều động đạo quân chinh phạt! Xin ngài hãy mau rút lui!」
-
+.
 Vassily biết rằng Lagunitas đã áp sát vào tận trung tâm cung điện. Hắn hoảng loạn khoác áo choàng lên và mở khóa.
-
+.
 「Tập hợp lính canh! Chúng ta rời khỏi cung điện ngay lập tức!」
-
+.
 Chuyện này không phải chuyện đùa.
-
+.
 Tuyệt đối không được rơi vào tay Lagunitas.
-
+.
 Vassily quyết định bỏ trốn, vứt bỏ mọi thứ mà không chút ngần ngại, nhưng quyết định của hắn thì đã quá muộn.
-
+.
 「Haha! Tiếc thật, nhưng Lagunitas đã đến ngay trước phòng ngài rồi. Đã lâu không gặp nhỉ. Tôi đã muốn gặp ngài lắm đấy.」
-
+.
 「Ngươi, ngươi là──」
-
+.
 Vassily khuỵu xuống.
-
+.
 Viên hiệp sĩ báo tin về Lagunitas qua cánh cửa, hóa ra lại chính là Lagunitas.
-
+.
 「T-tha cho tôi, chỉ cần mạng sống thôi─」
-
+.
 Hắn không nói lời xin lỗi hay ra lệnh. Những lời vô thức tuột khỏi miệng Vassily, không gì khác ngoài lời van xin cho mạng sống.
-
+.
 「Vậy thì, tại sao ngài lại nhận chức Nhiếp chính? Tại sao ngài lại giết cha tôi?」
-
+.
 Nếu hắn mong muốn một cuộc sống bình yên, không phải lo lắng cho tính mạng, hắn đã có vô vàn cơ hội để đạt được điều đó một cách dễ dàng.
-
+.
 Chính Vassily đã tự tay bóp nát cơ hội đó, lao đầu vào chốn tu la.
-
+.
 「Biết làm sao được! Ngay từ đầu tôi đã không cần phải triệu quân đội Vương quốc Answerer đến đây nếu như các ngươi không nổi loạn!」
-
+.
 「Đó không phải là điều mà kẻ đã rước họa vào thân có thể nói nhưng… dù vậy, chịu trách nhiệm cho thất bại, cũng là nghĩa vụ của Nhiếp chính điện hạ, đúng chứ?」
-
+.
 Nếu thắng, hắn ta đã đứng về phía chính nghĩa. Nếu những hành động của hắn mang lại thịnh vượng và ổn định cho Vương quốc Nedras, người dân sẽ tiếp tục ủng hộ Vassily.
-
+.
 Ít nhất thì chuyện các kỵ sĩ lại là những người đầu tiên bỏ chạy lẽ ra đã không xảy ra.
-
+.
 「Không cần nữa! Tôi không cần cái chức Nhiếp chính đó nữa! Tôi không muốn chết! Tôi vẫn muốn được sống, muốn được nhìn con cháu mình khôn lớn!」
-
+.
 「…Thật thẳng thắn đó chứ. Nếu tôi có con, tôi nghĩ mình cũng sẽ muốn trông thấy chúng lớn khôn thôi nhỉ?」
-
+.
 Đó là một cảm xúc rất đỗi con người. Bất cứ ai cũng đều sẽ có những cảm xúc đó. Muốn thành công, muốn truyền lại quyền lực cho con cái, muốn sống lâu để tận hưởng cuộc đời.
-
+.
 Vassily đã lầm lỡ trên con đường làm người của mình để biến điều đó thành hiện thực.
-
+.
 Khi lớp mặt nạ lột bỏ, lộ ra chỉ là một tên đàn ông ngu xuẩn, tầm thường. Lagunitas cảm thấy sự thật đó thật đáng sợ từ tận đáy lòng.
-
+.
 「Nhưng, có quá nhiều người sẽ không thể yên bình trông thấy con cái mình lớn khôn, nếu ngài còn sống.」
-
+.
 「Không! Xin đừng giết tôi!」
-
+.
 「Thật tiếc. Ta lại muốn giết ngươi. Cứ thử gọi một linh mục đến để cải tạo cái bản chất tội lỗi sâu sắc này của ta đi, rồi hãy hỏi lại.」
-
+.
 「Tôi không muốn chết!」
-
+.
 「Mẹ ngươi không dạy ngươi rằng, những thứ mình không thích cũng phải ăn cho tử tế à?」
-
+.
 「Tạm biệt. Khi ngài đến thế giới bên kia, thử hỏi những người ngài đã giết xem liệu ngài có được tha thứ không nhé.」
-
+.
 「Hiiiiiiiiiiiiiiiiiih!」
-
+.
 Lagunitas không có hứng thú lấy việc hành hạ kẻ khác làm thú vui.
-
+.
 Nhiếp chính của Vương quốc Nedras, Công tước Vassily, bị đâm thẳng vào tim. Mặc cho vết thương chí mạng, hắn vẫn cố giơ hai tay lên như thể đang cầu nguyện, bám víu lấy chút sự sống cuối cùng. Hắn đã chết trong tư thế đó.
-
 .
-
 Phần 4
-
+.
 ──Thủ đô của Vương quốc Nedras đã thất thủ.
-
+.
 Tin tức ấy đến tai Tướng quân Vladimir ba ngày sau khi kinh đô lọt vào tay địch.
-
+.
 Khoảng cách đó, ngựa phi nhanh có thể vượt qua trong ba ngày, song sẽ mất ít nhất một tuần nếu ông muốn kéo binh đoàn hiện tại của mình về lại thủ đô.
-
+.
 「Thảo nào, chúng cứ lặng lẽ xây dựng doanh trại ở đó.」
-
+.
 Qua đợt tấn công hôm trước, ông đã nhận ra rằng quân đội của Vương quốc Trystovy đang dốc sức phòng thủ.
-
+.
 Ông chẳng thể nào hiểu nổi tại sao chúng lại xây dựng doanh trại kiên cố dù đã tiến sâu qua biên giới, nhưng ngay cả trong mơ ông cũng không tài nào ngờ rằng kẻ địch lại đổ bộ tại Ninliver và hợp tác với tộc thú nhân để chiếm gọn thủ đô. Đến cả Vladimir cũng không thể nhìn thấu một kế sách như vậy.
-
+.
 Hơn nữa, những tin đồn nghe có vẻ thực tế một cách kỳ lạ đang lan truyền khắp nơi, như việc Vương quốc Trystovy thực ra đang nhắm vào lãnh thổ của Giáo hoàng, hay Đại công quốc Tenedora đã ngả về phe địch. Quân tiếp viện từ Giáo hội đã sắp sửa quay trở lại lãnh thổ của Giáo hoàng thì tin tức chấn động này ập đến.
-
+.
 「Giá như đây cũng chỉ là một tin đồn…」
-
+.
 Ông tự hỏi liệu tin tức về sự thất thủ của thủ đô có phải cũng chỉ là một tin đồn do kẻ địch tung ra hay không.
-
+.
 Tuy nhiên, mọi thông tin ông nhận được đều chỉ ra rằng thủ đô đã thực sự thất thủ. Tuyến đường tiếp tế lương thực và các nhu yếu phẩm khác cũng đã hoàn toàn tê liệt.
-
+.
 Không còn chút nghi ngờ nào về việc thủ đô đã lọt vào tay địch.
-
+.
 Vấn đề là, bây giờ ông phải làm gì sau khi biết được sự thật đó?
-
+.
 「Không cần phải nghĩ ngợi gì cả. Nếu kẻ thù của Chúa, Baldr, đang ở đó, thì chúng ta phải tiến quân về thủ đô ngay lập tức!」
-
+.
 Người khăng khăng nói ra những lời đó là Machiavelli, chỉ huy của đạo quân 10.000 người đến từ Giáo hội Europa.
-
+.
 Vốn dĩ ông ta đã tình nguyện đến chiến trường này với suy nghĩ có thể tiêu diệt Baldr tại đây.
-
+.
 Việc làm hao tổn lực lượng của Giáo hội, vốn đã rất vất vả mới tập hợp được, chỉ để đối đầu với một Ramillies đang cố thủ trong doanh trại là điều hoàn toàn không thể chấp nhận được.
-
+.
 「Ngài nghĩ đạo quân 30.000 người đó sẽ chỉ im lặng nhìn chúng ta rời đi sao?」
-
+.
 「Bọn chúng chỉ là một lũ hèn nhát, không thể chiến đấu nếu không trốn chui trốn nhủi sau cái doanh trại đó. Chúng thì làm được trò trống gì chứ?」
-
+.
 Quả thực, quân đội Vương quốc Trystovy sở dĩ vẫn chưa chịu tổn thất đáng kể dù quân số ít hơn là vì chúng cứ ẩn mình sau doanh trại và không chịu ra nghênh chiến.
-
+.
 Tuy nhiên, chẳng có gì đảm bảo rằng chúng sẽ ở đó mãi mãi.
-
+.
 「Quân đội Vương quốc Nedras chúng tôi cũng phải đi giải cứu Bệ hạ và Hoàng Thái hậu càng sớm càng tốt.」
-
+.
 Tướng quân Noches của quân đội Vương quốc Nedras tuy phải tuân theo mệnh lệnh của Tướng quân Vladimir theo chuỗi chỉ huy, nhưng ông vẫn kiên quyết không rút lại ý kiến của mình.
-
+.
 Theo báo cáo, có vẻ như nhiếp chính Vassily đã bị hành quyết, nhưng đó chỉ là chuyện vặt. Mất đi dòng máu hoàng gia chính thống mới là điều phải tránh bằng mọi giá.
-
+.
 「Tôi biết rồi.」
-
+.
 Vladimir muốn văng tục vào mặt họ, rằng họ còn ngu hơn lũ con nít hay sao.
-
+.
 Nếu thủ đô cứ tiếp tục nằm trong tay kẻ địch như thế này, các quý tộc ở khu vực lân cận sẽ đầu hàng liên minh Trystovy.
-
+.
 Thời gian càng trôi, quân địch sẽ càng tăng và đồng minh sẽ càng giảm. Nguồn tiếp tế của họ cũng sẽ cạn kiệt nếu không cướp bóc các vùng xung quanh.
-
+.
 Đó là lý do tại sao phải giành lại thủ đô. Bằng mọi giá.
-
+.
 Để làm được điều đó, họ phải nghiền nát quân đội Vương quốc Trystovy do Ramillies chỉ huy. Hoặc không thì, ai đó sẽ phải ở lại làm quân chặn hậu để kìm chân ông ta.
-
+.
 「Vậy, tôi có thể hiểu là mọi người không có ý định nghiền nát quân đội Vương quốc Trystovy trước tiên?」
-
+.
 「Đương nhiên.」
-
+.
 「Khó mà nói ra, nhưng đúng là vậy.」
-
+.
 「Trong trường hợp đó, chúng ta sẽ phải để lại một lực lượng đủ để chặn đứng cuộc truy kích của 30.000 quân địch.」
-
+.
 Theo thông tin mà Vladimir thu thập được, Ramillies không phải là một vị tướng thận trọng và bị động. Ngược lại, ông ta chuộng lối đánh tấn công.
-
+.
 Không đời nào ông ta chịu lặng lẽ bỏ qua cơ hội trời cho này.
-
+.
 「Giáo hội từ chối vai trò chặn hậu. Nếu thực sự cần thiết thì quân đội Vương quốc Nedras có thể gánh vác vai trò đó.」
-
+.
 「Nếu đó là mệnh lệnh thì tôi sẽ dốc toàn lực nhưng……」
-
+.
 Noches ngập ngừng. Ông cau mày lúng túng.
-
+.
 「Phần lớn quân của tôi đa phần là người dân từ thủ đô và các vùng lân cận. Giờ đây khi thủ đô đã thất thủ, tôi không tự tin rằng tinh thần của họ có thể giữ vững được lâu.」
-
+.
 Nếu quê nhà, nơi gia đình họ đang sinh sống, bị quân địch chiếm giữ, thì không ai có thể giữ được bình tĩnh. Trong trường hợp xấu nhất, sẽ có kẻ đào ngũ tìm cách trở về nhà.
-
+.
 Đó là điều Noches muốn ám chỉ.
-
+.
 「Đành phải vậy. Tôi sẽ để lại 5000 quân của mình.」
-
+.
 Vladimir chấm dứt cuộc tranh luận, không che giấu chút bực bội nào.
-
+.
 「Mọi người hãy hoàn tất việc chuẩn bị để rút quân ngay lập khắc.」
-
 .
-
 Phần 5
-
+.
 「Có vẻ như quân địch đã chọn rút lui.」
-
+.
 「Umu.」
-
+.
 Ramillies hài lòng gật đầu.
-
+.
 Nhờ vào tin tức từ tình báo, ông nắm rõ động thái của quân địch như lòng bàn tay.
-
+.
 Lagunitas đã hạ thủ đô. Baldr đã hoàn toàn nghiền nát lực lượng dự bị cuối cùng rời khỏi thủ đô để chinh phạt cậu.
-
+.
 Quanh thủ đô đã không còn bất kỳ lực lượng nào có thể thực hiện hành động thù địch với họ.
-
+.
 Nói cách khác, Vladimir phải tự mình xoay sở tình hình chỉ với lực lượng hiện có trong tay.
-
+.
 Việc chờ viện binh từ Vương quốc Answerer cũng là một lựa chọn, nhưng giờ đây khi hải quân Vương quốc Horntbeck đã bị đánh bại và họ mất quyền kiểm soát Biển Orkney, số lượng binh lính có thể điều động hẳn sẽ bị giới hạn.
-
+.
 「Họ định để lại bao nhiêu quân?」
-
+.
 「Có vẻ chỉ 5000.」
-
+.
 Mặc dù quân địch là một đội quân ô hợp hỗn tạp từ nhiều phe phái, họ vẫn có tổng cộng 50000 quân trong tay. Vậy mà họ chỉ để lại 5000 quân. Quân địch quả thực đang coi thường họ.
-
+.
 Ngay cả sau khi hợp quân với Lagunitas, lực lượng của Baldr vẫn chưa đến 6000 người.
-
+.
 Nếu là Ramillies, ông sẽ không điều động đến 45000 quân chỉ vì chuyện đó.
-
+.
 「Và, đội quân chặn hậu đó thuộc quốc gia nào?」
-
+.
 「Đó là…… dường như đó là đội quân dưới quyền chỉ huy trực tiếp của Tướng quân Vladimir……」
-
+.
 「Hừm?」
-
+.
 Đôi mắt Ramillies sáng rực lên vẻ hứng thú sâu sắc.
-
+.
 「……Ông ta trông chẳng giống một kẻ cao thượng chút nào.」
-
 .
-
 Ngay lập tức, quân đội Vương quốc Nedras đổi hướng, thẳng tiến về thủ đô.
-
+.
 Ngay từ đầu, đây vốn là lãnh thổ của họ nên họ thông thạo địa hình. Nhờ nắm rõ địa hình, họ có thể không ngừng nghỉ hành quân trên những con đường tắt nhất.
-
+.
 Theo sau họ là đội quân viễn chinh của Giáo hội Europa.
-
+.
 Họ sục sôi lòng sùng đạo cuồng nhiệt. Tinh thần chiến đấu của đơn vị này có thể nói là cao nhất. Nhưng cũng chính vì thế mà họ có thể trở thành một con dao hai lưỡi.
-
+.
 Thẳng thắn mà nói, Vladimir muốn những yếu tố bất định như họ rút đi ngay lập tức.
-
+.
 Lẽ ra, họ nên là tấm lá chắn thịt tiện lợi để chống lại Baldr, nhưng xem ra, họ chỉ tổ kéo chân ông ta mà thôi.
-
+.
 Đó chẳng phải là câu ‘gậy ông đập lưng ông’ hay sao?
-
+.
 ──Tuy nhiên, ông ta là người duy nhất có động cơ hoàn toàn khác họ.
-
+.
 Vladimir chẳng quan tâm chút nào đến việc Vương quốc Nedras này ra sao.
-
+.
 Chiến đấu với Baldr, cứu quê nhà khỏi ngoại bang—đó là lý do buộc họ phải tiến về thủ đô bằng mọi giá.
-
+.
 Nhưng bản thân Vladimir lại không thực sự để tâm đến những điều đó.
-
+.
 Vì lợi ích của Vương quốc Answerer quê nhà, cùng vinh quang cho bản thân, ông ta có thể làm bất cứ điều gì, miễn là gây được thiệt hại cho kẻ thù.
-
+.
 「Ngài đã hoàn toàn sai lầm nếu nghĩ rằng tôi sẽ lặng lẽ bỏ lại quân của mình làm hậu quân đấy, Tướng quân Ramillies.」
-
+.
 Ông ta biết, thông tin rất có thể đã bị rò rỉ từ những dân làng Posada bị mua chuộc, hoặc từ những binh lính Vương quốc Nedras vốn có ác cảm với Vương quốc Answerer.
-
+.
 Vậy thì, ông ta sẽ lợi dụng chính điều đó.
-
+.
 Bên cạnh 5.000 binh sĩ dưới quyền chỉ huy, ông ta còn có thêm 5.000 quân đang ẩn mình phục kích. Và rồi, 15.000 quân khác đang chuẩn bị vòng lại tiếp ứng sau một thời gian.
-
+.
 Sau đó, ông ta có thể rút quân về Vương quốc Answerer với chiến công tự tay nghiền nát đạo quân của Ramillies. Thậm chí, ông ta có thể nhân cơ hội đó để kết liễu luôn Baldr, nếu cậu ta bị thương trong trận chiến.
-
+.
 「Chúng ta không phải con mồi. Chúng ta mới là kẻ đi săn.」
-
 .
-
 Part 6
-
+.
 Trước Làng Posada, một chiến lũy đất cao khoảng một mét trải dài gần một cây số, tưởng chừng như bất tận.
-
+.
 Ở hai đầu là những tháp canh cao vút được bố trí cho lính gác.
-
+.
 Vladimir đang bình tĩnh chờ đợi Ramillies tại vị trí phòng thủ đó.
-
+.
 Ramillies chắc chắn sẽ hành động. Mục tiêu ban đầu của kẻ địch, hẳn là phối hợp với Baldr: sau khi cậu ta hạ được thủ đô, Ramillies sẽ đánh úp vào lưng quân của ông ta khi họ đang rút lui.
-
+.
 Một đạo quân đang tháo chạy sẽ vô cùng yếu thế trước những đòn truy kích, ngay cả khi có ưu thế về quân số.
-
+.
 Xét cho cùng, chẳng có lính tráng nào có thể giữ vững tinh thần chiến đấu trong lúc đang bỏ chạy.
-
+.
 Chưa kể, quê nhà của họ đang lâm nguy. Mấy ai có thể chiến đấu hết mình, khi lòng còn vướng bận những nỗi lo ngoài trận mạc?
-
+.
 Mưu kế của Baldr là hoàn toàn chính xác nếu chỉ xét trên phương diện chiến lược thuần túy.
-
+.
 Cái tính toán sai lầm duy nhất của Baldr, chính là việc có một kẻ trong hàng ngũ đối phương có thể nhìn thấu kế hoạch này. Một kẻ mà ngay từ đầu, vốn dĩ đã không hề có ý định bảo vệ Vương quốc Nedras.
-
+.
 「──Quân của Vương quốc Trystovy đang tới!」
-
+.
 Ramillies rốt cuộc cũng đã xuất quân.
-
+.
 Đây sẽ không phải một cuộc giao tranh nhỏ lẻ như hôm trước. Mà là một cuộc tổng tấn công.
-
+.
 「Đến đây nào! Ramillies!」
-
 .
-
 Lựu đạn bắn tới tấp về phía những binh sĩ Vương quốc Trystovy đang tiếp cận chiến lũy đất. Những cột lửa thi nhau bùng lên.
-
+.
 Sức mạnh hỏa lực ấy đã chứng tỏ rằng, vũ khí thuốc súng giờ đây không còn là độc quyền của Vương quốc Trystovy nữa.
-
+.
 Lần này, binh lính không ẩn mình trong chiến hào nên phía Vương quốc Trystovy đã phải chịu thương vong đáng kể.
-
+.
 「Ném lựu đạn đáp trả! Đừng chùn bước!」
-
+.
 Barnard dẫn đầu đội tiên phong xông thẳng lên. Với sức mạnh vô biên như một cỗ máy hạng nặng, ông ta gầm vang tiếng xung trận giữa màn bụi mịt mù.
-
+.
 Trong một thế giới chưa có súng trường tự động hay súng máy, thật khó để chặn đứng một chiến thuật gia kiêm chỉ huy tài ba xông pha nơi tiền tuyến như ông ta.
-
+.
 Tuyến phòng thủ đầu tiên của quân đội Vương quốc Answerer nhanh chóng vỡ trận. Vladimir buộc phải rút về trận địa thứ hai sớm hơn dự tính.
-
+.
 「Quả không hổ danh là một nhân vật chủ chốt trong việc kiến quốc.」
-
+.
 Dường như anh ta đã hơi xem nhẹ Ramillies. Hiệu quả của lựu đạn trong việc cầm chân quân địch thấp hơn nhiều so với mong đợi.
-
+.
 Bởi đó là một thứ vũ khí mà địch cũng đã quá quen thuộc, nó không tài nào gieo rắc nổi nỗi kinh hoàng, dù vẫn gây ra được thiệt hại.
-
+.
 「──Nhưng, chuyện này vẫn chưa vượt ngoài dự đoán của tôi!」
-
+.
 Vladimir, sau khi rút về tuyến phòng thủ thứ hai, lập tức ra lệnh tiếp tục dùng lựu đạn, kiên cường chống trả bước tiến của quân địch.
-
+.
 Dù công sự phòng ngự ở đây kém hiệu quả hơn chiến hào, nhưng vẫn đủ sức cầm chân quân địch. Dù địch đông hơn gấp bội, chúng cũng sẽ không dễ dàng bị hạ gục.
-
+.
 Thấy chiến tuyến rơi vào thế giằng co, Vladimir lập tức ra lệnh cho đội quân phục kích khai hỏa hỏa tiễn.
-
+.
 Hàng chục mũi hỏa tiễn ào ạt lao xuống, phát nổ dữ dội, thổi bay binh lính như những mảnh giẻ rách.
-
+.
 Nội tạng bắn tung tóe. Nhiều binh sĩ biến thành những khối thịt cháy đen nhuốm máu. Thế nhưng, quân đội Vương quốc Trystovy vẫn dẫm lên xác đồng đội mà tiếp tục tiến lên.
-
+.
 Ngay cả Vladimir cũng bất ngờ trước cảnh tượng này. Anh không thể tin quân đội Vương quốc Trystovy vẫn có thể duy trì tinh thần chiến đấu cao đến vậy vào lúc này.
-
+.
 「Dùng hết lựu đạn đi! Bằng mọi giá phải cầm chân chúng cho đến khi chủ lực của chúng ta tới!」
-
+.
 Dù tinh thần chiến đấu có cao tới mấy, không thể phủ nhận rằng thiệt hại từ hỏa tiễn và đội quân phục kích xuất hiện từ hai bên sườn đang giày vò quân đội Vương quốc Trystovy.
-
+.
 Tình thế này sẽ dễ dàng được lật ngược ngay khi lực lượng 15.000 quân sung sức kia tới nơi.
-
+.
 Tuy nhiên, vào lúc này, Vladimir không phải người duy nhất đang cầm chân quân địch trong tình thế bế tắc.
-
+.
 「──Nào, cũng sắp đến lúc rồi nhỉ.」
-
+.
 「Có vẻ họ đã đến rồi.」
-
+.
 Phía sau hàng ngũ quân địch, có thể thấy rõ 15.000 quân viện trợ đã tới. Họ cất tiếng hò reo xung trận, bắt đầu ùa về phía quân đội Vương quốc Trystovy.
-
+.
 ──Mọi thứ đều diễn ra như Ramillies đã dự liệu.
-
+.
 「Thắng rồi!」
-
+.
 Vladimir vô thức siết chặt nắm tay.
-
+.
 Hơn một giờ đã trôi qua kể từ khi trận chiến bắt đầu.
-
+.
 Và giờ đây, một lực lượng sung sức đã đến chi viện. Đây là thời điểm không thể tốt hơn để phá vỡ thế bế tắc và giành lấy thắng lợi tức thì.
-
+.
 Anh có thể thấy tiền tuyến của quân đội Vương quốc Trystovy đã bắt đầu tan rã.
-
+.
 Đúng vậy. Họ đã hứng chịu cơn mưa lựu đạn và hỏa tiễn xối xả. Những binh sĩ đã chiến đấu không nghỉ tay đến tận giờ phút này, làm sao có thể trụ vững trước áp lực từ một đạo viện binh sung sức?
-
+.
 Thế nhưng, lời tuyên bố chiến thắng của Vladimir đã bị đập tan thành từng mảnh ngay khoảnh khắc sau đó.
-
+.
 「Loại đạn: đạn chùm! Bắn nhanh, quét ngang! Khai hỏa!」
-
+.
 「KHAI HỎAAAAAAAAAAAAAAAAAAAAAAAAAAAA!」
-
+.
 Việc tiền tuyến sụp đổ chỉ là một sự hiểu lầm.
-
+.
 Tiền tuyến của quân đội Vương quốc Trystovy chỉ tạm thời lùi lại, nhường chỗ cho hàng pháo binh đang dồn lên từ phía sau.
-
+.
 Mũi nhọn quân Answerer, đang bất cẩn lao lên, đã hứng trọn hỏa lực yểm trợ tầm cực gần từ những khẩu pháo nạp vô số đạn bi sắt.
-
+.
 Ba mươi khẩu đại pháo phun ra một cơn mưa bi sắt mang động năng kinh hoàng. Những binh lính Answerer đang xung phong lập tức bị biến thành những khối thịt băm nát, lỗ chỗ vết đạn.
-
+.
 Lựu đạn cũng được ném ra, nhất thời che mờ tầm nhìn. Và rồi, một cơn mưa đạn pháo lại tiếp tục trút xuống từ những khẩu pháo.
-
+.
 Trong chưa đầy một phút, quân Answerer đã phải gánh chịu thiệt hại lên đến 2000 người.
-
+.
 「T-Tôi chưa từng nghe nói về loại vũ khí đó bao giờ!」
-
+.
 Vladimir bàng hoàng.
-
+.
 Dù ở thời đại nào, bộ binh khi hứng chịu hỏa lực trực tiếp từ pháo bắn đạn chùm đều khó lòng duy trì sức chiến đấu.
-
+.
 Điều đó lại càng đúng hơn khi đòn tấn công diễn ra hoàn toàn đột ngột như thế này.
-
+.
 Lực lượng chủ lực mà hắn ngỡ là át chủ bài đã hoàn toàn bị chặn đứng. Cùng lúc đó, quân Trystovy lại tiếp tục tiến công.
-
+.
 Hắn không còn con át chủ bài nào để ngăn chặn quân địch nữa.
-
+.
 「Chết tiệt! Chết tiệt!」
-
+.
 Nhờ sự tinh tường của mình, Vladimir đã có thể nhìn thấy kết cục trận chiến này.
-
+.
 Hắn yếu thế về quân số, thua kém về vũ khí, và giờ đây, ngay cả đội quân dự bị tinh nhuệ cũng đã bị chặn đứng. Vương quốc Answerer không còn bất kỳ cơ hội nào để lật ngược tình thế.
-
+.
 「Chernenko, tôi giao hậu quân lại cho anh. Lực lượng chính, theo tôi.」
-
+.
 Giờ đây, khi thất bại đã gần như chắc chắn, nhiệm vụ của Vladimir chuyển sang giữ thiệt hại ở mức tối thiểu.
-
+.
 Vì mục đích đó, hắn không ngần ngại hy sinh cả người phụ tá đã đồng hành cùng mình bao nhiêu năm.
-
+.
 Rốt cuộc, chừng nào hắn còn nắm trong tay số binh lính sống sót, hắn vẫn còn cơ hội báo thù.
-
 .
-
 「Thật đáng tiếc cho anh. Tôi mà không lập được chút công trạng gì thì cũng chẳng còn mặt mũi nào đâu.」
-
+.
 「A-ai?」
-
+.
 Khi Vladimir quay lại thì đã quá muộn.
-
+.
 Thanh kiếm của Gina vụt qua nhanh đến mức mắt hắn không kịp phản ứng. Đốt sống cổ của Vladimir bị cắt lìa, đầu hắn rơi khỏi thân.
-
+.
 Mất đi chỉ huy, quân Answerer bị tiêu diệt cho đến khi quân số chỉ còn chưa đầy một nửa và đầu hàng khoảng bốn giờ sau đó.
-
 .
-
 Phần 7
-
+.
 Vài ngày sau, lục quân dưới quyền chỉ huy của Baldr đã tiến vào thủ đô Hazuz.
-
+.
 Đội quân chinh phạt xuất phát từ thủ đô, dựa trên thông tin sai lệch, đã bị Baldr và Satsuki – hai chủ nhân của Cổng Vua – xoay sở trong bất lực. Đội quân 5000 người đó đã bị đánh tan tác và thua trận chỉ trong chưa đầy một giờ.
-
+.
 Hiện tại, các quý tộc xung quanh lần lượt tuyên bố quy phục Baldr. Một nửa Vương quốc Nedras đã rơi vào tay cậu mà không cần giao chiến.
-
+.
 Chiến thắng của Baldr gần như đã được định đoạt từ khoảnh khắc cậu đánh bại hải quân Vương quốc Horntbeck và đổ bộ lên Ninliver.
-
+.
 Trước cung điện, Lagunitas và các thuộc hạ đang quỳ gối cúi đầu chào đón Baldr.
-
+.
 Quốc vương Radka III đã bị bắt giữ. Trong khi đó, có tin đồn rằng thái hậu Barbara đã uống rượu độc tự vẫn.
-
+.
 「Chúng thần đã mòn mỏi trông chờ ngài đến, thưa chủ nhân──thưa bệ hạ thú vương.」
-
+.
 Cuối cùng, Lagunitas chỉ nói được đến thế, giọng run rẩy nghẹn ngào.
-
+.
 Lịch sử đang thay đổi.
-
+.
 Luật pháp, kinh tế, chiến tranh, ngoại giao, mọi thứ sẽ không còn như xưa. Một thế giới như vậy đang sắp sửa mở ra.
-
+.
 Được chứng kiến tận mắt những biến chuyển trọng đại này, Lagunitas cảm thấy hạnh phúc khôn tả.
-
+.
 「Ta đã để ông phải chờ lâu rồi, Lagunitas. Tuy nhiên, thời gian chờ đợi của ông đã chấm dứt. Từ nay, một kỷ nguyên của sự đổi thay đang mở ra.」
-
+.
 「……Tuân lệnh!」
-
 .
-
 Phần 8
-
+.
 「Kẻ thù đáng nguyền rủa của thần linh! Lũ thú vật khốn kiếp! Ta sẽ giáng xuống sự phán xét của thần!」
-
+.
 Machiavelli, chỉ huy đội quân viễn chinh của giáo hội bao gồm những tín đồ cuồng tín Europa, đang hừng hực khí thế chiến đấu. Binh lính dưới quyền ông ta cũng không kém cạnh là bao.
-
+.
 Đối với họ, việc đối mặt với thú nhân như Baldr và Lagunitas còn khiến họ sục sôi ý chí chiến đấu mạnh mẽ hơn cả quân đội Vương quốc Trystovy do Ramillies chỉ huy.
-
+.
 Tuy nhiên, Tướng quân Noches, người chỉ huy quân đội Vương quốc Nedras, lại không thể suy nghĩ đơn giản như Machiavelli.
-
+.
 Nếu thông tin là chính xác, vị vua trẻ đã lọt vào tay phe Baldr. Rất có thể ngài sẽ bị dùng làm con tin.
-
+.
 Hơn nữa, nếu trận chiến kéo dài, quê hương yêu dấu của ông──thủ đô──sẽ chìm trong biển lửa chiến tranh.
-
+.
 Mặc dù binh lính vẫn giữ vững tinh thần để bảo vệ quê hương, lòng trung thành của họ đối với nhà vua lại không mấy sâu sắc.
-
+.
 Noches không thể đoán được binh lính sẽ nghiêng về bên nào nếu cuối cùng họ bị buộc phải chọn giữa quê hương và nhà vua.
-
+.
 Và hơn cả thế, bản thân Noches cũng đang hoang mang tột độ.
-
+.
 Liệu tôi có thể bảo vệ quê hương trong tình huống này, khi phải kề vai sát cánh với những kẻ cuồng tín dưới trướng Machiavelli? Dẫn chúng về nơi mình sinh ra, chẳng phải là rước họa vào thân hay sao? Ông không tài nào xua tan được nỗi nghi hoặc ấy.
-
+.
 Trong trường hợp tệ nhất, đội vệ binh thủ đô, những người đồng đội cho đến tận hôm qua, có thể sẽ quay mũi giáo về phía ông và thuộc hạ vì chuyện con tin.
-
+.
 Nếu chuyện đó xảy ra, liệu tôi có thể liều mạng chiến đấu mà không chút do dự?
-
+.
 Giá như nhiệm vụ của tôi chỉ là đẩy lùi quân đội Vương quốc Trystovy tại làng Posada, thì đâu đến nỗi phải đau đầu như bây giờ...
-
+.
 Nỗi lo của Noches đã trở thành sự thật theo một cách không ngờ tới.
-
 .
-
 「──Cái lão già này suýt nữa thì bị bọn giáo hội đó tóm được.」
-
+.
 「Không ngờ một người như ngài lại xuất hiện ở nơi này... thưa Hầu tước Dornebrass.」
-
+.
 Người này trông tiều tụy vì mệt mỏi và lấm lem bụi đường, nhưng ông thực sự là một nhân vật có tầm ảnh hưởng của Vương quốc Nedras. Noches không đời nào có thể nhận nhầm ông được.
-
+.
 Ông đã ngoài 60 tuổi. Có thể nói, ông là nhân vật cốt cán duy nhất của phe trung lập còn lại trong vương quốc. Để bộ máy hành chính của vương quốc vận hành bình thường, sự tồn tại của ông còn quan trọng hơn cả Nhiếp chính Vassily.
-
+.
 「Thật may mắn khi ngài Hầu tước có mặt tại đây. Chúng tôi đang có quá ít thông tin, nên việc có thể gặp được ngài ở đây quả là một ân huệ trời ban.」
-
+.
 「Umu, lão cũng đã liều mạng đến đây vì chuyện đó.」
-
+.
 Dù biết việc mình vắng mặt có nguy cơ khiến bộ máy hành chính của vương quốc đình trệ, nhưng ngoài ông ra không còn ai có khả năng thuyết phục Noches. Hầu tước Dornebrass đã phải gắng gượng tấm thân già này và đích thân đến đây cũng vì lẽ đó.
-
+.
 「Để lão nói thẳng, ngoại trừ bọn chó săn của Vương quốc Answerer, tất cả quý tộc và cả đến bệ hạ cũng đã đầu hàng Vua Baldr rồi. Thủ đô đang ngập tràn viện trợ từ họ, và an ninh trật tự cũng không có bất kỳ vấn đề gì. Hơn thế nữa, còn có sắc lệnh miễn thuế năm nay cho bất cứ ai đầu hàng, nên ngay cả người dân cũng dang tay chào đón họ. Các ngài không còn lý do gì để chiến đấu nữa──không, nói đúng hơn, vẫn còn một lý do để chiến đấu.」
-
+.
 「Đó là gì?」
-
+.
 Hầu tước Dornebrass rút một đạo sắc lệnh từ trong túi. Thấy ngự ấn quốc vương đóng dấu trên đó, Noches, theo phản xạ của một sĩ quan quân đội được huấn luyện bài bản, lập tức khụy gối.
-
+.
 「Nếu Tướng quân đây lo lắng cho tương lai của Vương quốc Nedras, nếu ngài muốn giành lại hòa bình mà không đẩy thủ đô vào biển lửa chiến tranh, thì hãy tấn công binh lính của Giáo hội Europa và quét sạch chúng! Đây là thánh ý của Quốc vương Radka III bệ hạ!」
-
+.
 Một là sắc lệnh chính thức của nhà vua, hai là thông tin từ Hầu tước Dornebrass.
-
+.
 Cả hai đều là những lý do quá sức thuyết phục, khiến Noches khó lòng chống đối. Hầu tước Dornebrass không tiếc thân già, liều mạng đến gặp Noches cũng là để gia tăng trọng lượng cho đạo sắc lệnh này.
-
+.
 「Nếu là vì nền hòa bình của Vương quốc Nedras, thần nhất định sẽ thi hành.」
-
+.
 Tấm lòng vì đất nước của ông là thật. Lòng trung thành với nhà vua cũng chẳng hề lung lay. Tuy nhiên, Noches nhận thức được rằng mình đang che giấu một ý niệm đen tối tận sâu trong tâm khảm.
-
+.
 Thực chất, ông ta chỉ khao khát được giải thoát khỏi ách thống trị của Vương quốc Answerer, những kẻ luôn hành xử cứ như thể chúng là chủ nhân của đất nước này.
-
+.
 Vì lẽ đó, việc tàn sát những kẻ cuồng tín của giáo hội chẳng hề khiến lương tâm ông cắn rứt dù chỉ một chút.
-
 .
-
 ──Phần 9──
-
+.
 Đêm khuya, 2 giờ sáng.
-
+.
 Dù ý chí chiến đấu có sục sôi đến mấy, binh lính giáo hội vẫn vô cùng kiệt sức vì cuộc hành quân thần tốc.
-
+.
 Hơn nữa, không giống như khi phải đối mặt với đại quân địch ở biên giới, kẻ thù lần này vẫn còn cách thủ đô một khoảng xa vời vợi. Lại thêm, quân số của chúng còn ít hơn phe họ một cách áp đảo.
-
+.
 Không thể hoàn toàn trách cứ họ vì đã lơ là cảnh giác.
-
+.
 「Tuần tra vất vả rồi.」
-
+.
 「À, có chuyện gì sao? Doanh trại quân đội Vương quốc Nedras cách đây một quãng mà nhỉ......」
-
+.
 Ngay khi vừa dứt lời, người lính gác giáo hội đã bị bịt miệng, im bặt không thể phát ra dù chỉ một tiếng động.
-
+.
 Việc hoàn toàn mất cảnh giác trước một đồng minh của quân đội Vương quốc Nedras đã hại chính anh ta. Những cảnh tượng tương tự diễn ra khắp nơi, tạo ra những lỗ hổng lớn trong vòng vây an ninh của giáo hội.
-
+.
 「──Phóng hỏa.」
-
+.
 Mưa tên lửa trút xuống như sao băng. Những chiếc lều nơi binh lính đang say ngủ hóa thành những cỗ quan tài rực lửa.
-
+.
 Cuối cùng, những người lính cũng bừng tỉnh nhưng không thể nắm bắt tình hình ngay lập tức. Họ trở thành con mồi cho những mũi tên đang trút xuống như mưa từ bầu trời.
-
+.
 「Tập kích đêm! Lũ man rợ này đúng là nông cạn!」
-
+.
 「Thưa Giám mục! Kẻ địch không phải thú nhân! Mà là quân đội Vương quốc Nedras!」
-
+.
 「Không thể nào! Chúng lại đi liên minh với lũ súc vật đã phản bội Chúa trời sao!?」
-
+.
 Chẳng phải quân đội Vương quốc Trystovy mới là kẻ ác đã chiếm thủ đô Hazuz, bắt giữ hoặc hành quyết nhà vua sao? Lẽ nào quân đội Vương quốc Nedras lại chùn bước vào thời khắc này?
-
+.
 Khi Machiavelli lao ra khỏi lều, ông ta đã chứng kiến cảnh tượng hỗn loạn như địa ngục, nơi hơn một nửa quân đội của mình đã mất khả năng chiến đấu.
-
+.
 Chuỗi chỉ huy đã tan rã. Việc chỉ huy binh lính trở nên bất khả thi, quân số của họ cũng giảm đi nhanh chóng.
-
+.
 「Này, tập hợp các hiệp sĩ giáo hội dưới quyền chỉ huy trực tiếp của tôi lại. Chúng ta sẽ phá vỡ vòng vây và rút lui.」
-
+.
 Quyết định của Machiavelli được đưa ra rất nhanh chóng.
-
+.
 Một là tử chiến đến cùng, kiên định với đức tin vào Chúa trời; hai là không nên chết một cách vô nghĩa ở đây khi hiểm nguy đang cận kề giáo hội của mình. Rốt cuộc, cảm xúc thứ hai đã thắng thế.
-
+.
 Hủy diệt tham vọng của Baldr, kẻ thù của Chúa trời. Đó là mục đích duy nhất Machiavelli đặt chân đến Vương quốc Nedras.
-
+.
 「Ngợi ca danh thánh của Chúa trời! Một ngày nào đó tôi sẽ bù đắp cho cái chết của tất cả các người ở đây tại luyện ngục!」
-
+.
 Machiavelli lợi dụng những thuộc hạ đang chạy tán loạn như gà mất đầu để làm lá chắn, tiếp cận kẻ địch ở cự ly gần nhất có thể, rồi đột phá vòng vây và tẩu thoát thần tốc.
-
+.
 Kế hoạch của Machiavelli hoàn toàn khiến Noches bất ngờ.
-
+.
 Ông cứ ngỡ Machiavelli sẽ hành động như con chuột bị dồn vào chân tường cắn lại mèo, nhưng không ngờ hắn lại hy sinh chính đồng đội của mình để rút lui.
-
+.
 「Nghiền nát chúng! Đừng dừng lại dù có chuyện gì xảy ra! Hãy tiếp tục sống cho đến khi chúng ta tiêu diệt được kẻ thù của Chúa trời! Nếu không thể sống sót, thì ít nhất cũng phải kéo theo ba tên địch chết cùng!」
-
+.
 Đội quân tinh nhuệ mà Machiavelli dẫn đầu ngay lập tức áp đảo quân đội Vương quốc Nedras và mở ra một con đường sống.
-
-Đó là một sức đột phá kinh hoàng khiến Noches nhận ra rằng quân đội của mình chắc chắn sẽ thua nếu đối đầu trực diện với số lượng tương đương.
-
-「Không cần phải truy đuổi quá xa! Tập trung quét sạch những kẻ địch còn lại ở đây!」
-
 .
-
+Đó là một sức đột phá kinh hoàng khiến Noches nhận ra rằng quân đội của mình chắc chắn sẽ thua nếu đối đầu trực diện với số lượng tương đương.
+.
+「Không cần phải truy đuổi quá xa! Tập trung quét sạch những kẻ địch còn lại ở đây!」
+.
 Cuối cùng, lực lượng chiến đấu của quân đội Giáo hội, với chỉ khoảng một nghìn người còn sót lại, đã phá vỡ được vòng vây.
-
-Đạo quân viễn chinh của Giáo hội Europa gần như bị tiêu diệt hoàn toàn khi bình minh ló dạng. Ngay cả Machiavelli, người vừa chật vật thoát thân, cũng mất thêm một nửa binh lực trước khi về được lãnh thổ của Giáo hoàng.
-
-Với tổn thất chưa từng có là 95% binh lính không thể trở về, kỳ vọng của Giáo hoàng khi cử quân đến Vương quốc Nedras đã hoàn toàn sụp đổ.
-
-Cứ như vậy, Baldr đã chiếm được Vương quốc Nedras mà không gặp khó khăn đáng kể nào. Tin tức đó ngay lập tức lan truyền khắp lục địa và báo hiệu cho mọi người về sự khởi đầu của một kỷ nguyên mới──.
-
-Phá hủy tham vọng của Baldr, kẻ thù của Chúa trời. Đó là lý do duy nhất thúc đẩy Machiavelli đến tận Vương quốc Nedras.
-
-「Ngợi ca danh thánh của Chúa trời! Một ngày nào đó, ta sẽ đền đáp cái chết của tất cả các ngươi nơi luyện ngục!」
-
-Machiavelli đã dùng chính những thuộc hạ đang chạy tán loạn như gà mất đầu làm bức bình phong, tiếp cận địch thủ ở cự ly gần nhất, sau đó tìm cách đột phá và tẩu thoát.
-
-Kế hoạch của Machiavelli hoàn toàn khiến Noches bất ngờ.
-
-Ông cứ nghĩ Machiavelli sẽ hành động như con chuột bị dồn vào chân tường cắn lại mèo, nhưng không ngờ hắn lại hy sinh chính đồng đội để mở đường máu rút lui.
-
-「Nghiền nát chúng! Đừng dừng lại dù có chuyện gì xảy ra! Hãy tiếp tục sống cho đến khi chúng ta tiêu diệt được kẻ thù của Chúa trời! Nếu không thể sống sót, thì ít nhất cũng phải kéo theo ba tên địch chết cùng!」
-
-Đội quân tinh nhuệ do Machiavelli dẫn đầu ngay lập tức áp đảo quân đội Vương quốc Nedras và mở được đường máu thoát thân.
-
-Đó là một sức đột phá kinh hoàng khiến Noches nhận ra rằng quân đội của mình chắc chắn sẽ thua nếu đối đầu trực diện với số lượng tương đương.
-
-「Không cần phải truy đuổi quá xa! Tập trung quét sạch những kẻ địch còn lại ở đây!」
-
 .
-
-Cuối cùng, lực lượng Giáo hội phá vỡ được vòng vây, chỉ còn khoảng 1.000 người.
-
-Đạo quân viễn chinh của Giáo hội Europa gần như bị tiêu diệt hoàn toàn khi bình minh ló dạng. Ngay cả Machiavelli, người vừa chật vật thoát thân, cũng mất thêm một nửa lực lượng trước khi về đến lãnh thổ của Giáo hoàng.
-
-Với tổn thất chưa từng có là 95% binh lính không thể trở về, kỳ vọng của Giáo hoàng khi cử quân đến Vương quốc Nedras đã hoàn toàn sụp đổ.
-
-Cứ như vậy, Baldr đã chiếm được Vương quốc Nedras mà không gặp khó khăn đáng kể nào. Tin tức đó ngay lập tức lan truyền khắp lục địa và báo hiệu cho mọi người về sự khởi đầu của một kỷ nguyên mới──.

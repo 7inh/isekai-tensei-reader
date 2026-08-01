@@ -70,7 +70,7 @@
     {
       "id": "vol14",
       "label": "Tập 14",
-      "chapterCount": 1
+      "chapterCount": 2
     }
   ],
   "chapters": [
@@ -1332,11 +1332,11 @@
       "images": [
         {
           "src": "images/vol13/0006.jpeg",
-          "afterParagraph": 190
+          "afterParagraph": 186
         },
         {
           "src": "images/vol13/0007.jpeg",
-          "afterParagraph": 499
+          "afterParagraph": 488
         }
       ]
     },
@@ -1352,11 +1352,11 @@
       "images": [
         {
           "src": "images/vol13/0008.jpeg",
-          "afterParagraph": 80
+          "afterParagraph": 76
         },
         {
           "src": "images/vol13/0009.jpeg",
-          "afterParagraph": 754
+          "afterParagraph": 724
         }
       ]
     },
@@ -1372,11 +1372,11 @@
       "images": [
         {
           "src": "images/vol13/0010.jpeg",
-          "afterParagraph": 334
+          "afterParagraph": 310
         },
         {
           "src": "images/vol13/0011.jpeg",
-          "afterParagraph": 1067
+          "afterParagraph": 991
         }
       ]
     },
@@ -1392,7 +1392,7 @@
       "images": [
         {
           "src": "images/vol13/0012.jpeg",
-          "afterParagraph": 162
+          "afterParagraph": 157
         }
       ]
     },
@@ -1417,6 +1417,30 @@
         {
           "src": "images/vol14/0004.jpeg",
           "placement": "start"
+        }
+      ]
+    },
+    {
+      "id": "vol14-ch03",
+      "vol": "vol14",
+      "volLabel": "Tập 14",
+      "sort": 3,
+      "title": "Chương 1 – Chiến tuyến phương Bắc",
+      "kind": "chapter",
+      "path": "content/vol14/03.txt",
+      "filename": "03_Chapter 1 – Northern Battlefront.txt",
+      "images": [
+        {
+          "src": "images/vol14/0005.jpeg",
+          "afterParagraph": 16
+        },
+        {
+          "src": "images/vol14/0006.jpeg",
+          "afterParagraph": 102
+        },
+        {
+          "src": "images/vol14/0007.jpeg",
+          "afterParagraph": 189
         }
       ]
     }
