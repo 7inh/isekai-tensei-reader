@@ -1,0 +1,738 @@
+{
+  "title": "Isekai Tensei Soudouki",
+  "subtitle": "Bản dịch tiếng Việt",
+  "volumes": [
+    {
+      "id": "vol01",
+      "label": "Tập 1",
+      "chapterCount": 4
+    },
+    {
+      "id": "vol02",
+      "label": "Tập 2",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol03",
+      "label": "Tập 3",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol04",
+      "label": "Tập 4",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol05",
+      "label": "Tập 5",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol06",
+      "label": "Tập 6",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol07",
+      "label": "Tập 7",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol08",
+      "label": "Tập 8",
+      "chapterCount": 7
+    },
+    {
+      "id": "vol09",
+      "label": "Tập 9",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol10",
+      "label": "Tập 10",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol11",
+      "label": "Tập 11",
+      "chapterCount": 4
+    },
+    {
+      "id": "vol12",
+      "label": "Tập 12",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol13",
+      "label": "Tập 13",
+      "chapterCount": 5
+    },
+    {
+      "id": "vol14",
+      "label": "Tập 14",
+      "chapterCount": 1
+    }
+  ],
+  "chapters": [
+    {
+      "id": "vol01-ch02",
+      "vol": "vol01",
+      "volLabel": "Tập 1",
+      "sort": 2,
+      "title": "Mở đầu – Linh hồn tái sinh",
+      "kind": "prologue",
+      "path": "content/vol01/02.txt",
+      "filename": "02_Prologue – Reincarnated Soul.txt"
+    },
+    {
+      "id": "vol01-ch07",
+      "vol": "vol01",
+      "volLabel": "Tập 1",
+      "sort": 7,
+      "title": "Chương 01 – Công việc trong vùng, xuất phát (Gian Lận)",
+      "kind": "chapter",
+      "path": "content/vol01/07.txt",
+      "filename": "07_Chapter 1 – Domestic Affairs Cheat, Start.txt"
+    },
+    {
+      "id": "vol01-ch16",
+      "vol": "vol01",
+      "volLabel": "Tập 1",
+      "sort": 16,
+      "title": "Chương 2 – Khách từ Đông Phương",
+      "kind": "chapter",
+      "path": "content/vol01/16.txt",
+      "filename": "16_Chapter 2 – Visitor From the East.txt"
+    },
+    {
+      "id": "vol01-ch27",
+      "vol": "vol01",
+      "volLabel": "Tập 1",
+      "sort": 27,
+      "title": "Chương 3 – Một Hành Trình Mới",
+      "kind": "chapter",
+      "path": "content/vol01/27.txt",
+      "filename": "27_Chapter 3 – A New Journey.txt"
+    },
+    {
+      "id": "vol02-ch02",
+      "vol": "vol02",
+      "volLabel": "Tập 2",
+      "sort": 2,
+      "title": "Chương 01 – Học viện Hiệp sĩ",
+      "kind": "chapter",
+      "path": "content/vol02/02.txt",
+      "filename": "02_Chapter 1 – Knight Academy.txt"
+    },
+    {
+      "id": "vol02-ch03",
+      "vol": "vol02",
+      "volLabel": "Tập 2",
+      "sort": 3,
+      "title": "Chương 2 – Cơ hội làm ăn đã đến!",
+      "kind": "chapter",
+      "path": "content/vol02/03.txt",
+      "filename": "03_Chapter 2 – Business Chance Arrival!.txt"
+    },
+    {
+      "id": "vol02-ch04",
+      "vol": "vol02",
+      "volLabel": "Tập 2",
+      "sort": 4,
+      "title": "Chương 3 – Cạm Bẫy Hiểm Độc",
+      "kind": "chapter",
+      "path": "content/vol02/04.txt",
+      "filename": "04_Chapter 3 – Malicious Trap.txt"
+    },
+    {
+      "id": "vol02-ch05",
+      "vol": "vol02",
+      "volLabel": "Tập 2",
+      "sort": 5,
+      "title": "Chương 4 – Cơn Bệnh Của Công Chúa",
+      "kind": "chapter",
+      "path": "content/vol02/05.txt",
+      "filename": "05_Chapter 4 – The Princess’s Sickness.txt"
+    },
+    {
+      "id": "vol02-ch06",
+      "vol": "vol02",
+      "volLabel": "Tập 2",
+      "sort": 6,
+      "title": "Ngoại truyện – Bí mật trong Nhật ký của một Thiếu nữ",
+      "kind": "side",
+      "path": "content/vol02/06.txt",
+      "filename": "06_Side Story – A Maiden’s Secret Diary.txt"
+    },
+    {
+      "id": "vol03-ch02",
+      "vol": "vol03",
+      "volLabel": "Tập 3",
+      "sort": 2,
+      "title": "Chương 1 – Người Kế Vị Ngai Vàng",
+      "kind": "chapter",
+      "path": "content/vol03/02.txt",
+      "filename": "02_Chapter 1 – The One Who Will Succeed the Throne.txt"
+    },
+    {
+      "id": "vol03-ch03",
+      "vol": "vol03",
+      "volLabel": "Tập 3",
+      "sort": 3,
+      "title": "Chương 2 – Khế Ước với Ác Quỷ",
+      "kind": "chapter",
+      "path": "content/vol03/03.txt",
+      "filename": "03_Chapter 2 – A Contract With the Devil.txt"
+    },
+    {
+      "id": "vol03-ch04",
+      "vol": "vol03",
+      "volLabel": "Tập 3",
+      "sort": 4,
+      "title": "Chương 3 – Hắc Bão",
+      "kind": "chapter",
+      "path": "content/vol03/04.txt",
+      "filename": "04_Chapter 3 – Black Storm.txt"
+    },
+    {
+      "id": "vol03-ch05",
+      "vol": "vol03",
+      "volLabel": "Tập 3",
+      "sort": 5,
+      "title": "Chương 4 – Hồi kết của bóng tối",
+      "kind": "chapter",
+      "path": "content/vol03/05.txt",
+      "filename": "05_Chapter 4 – The End of Darkness.txt"
+    },
+    {
+      "id": "vol03-ch06",
+      "vol": "vol03",
+      "volLabel": "Tập 3",
+      "sort": 6,
+      "title": "Ngoại truyện – Một Cuộc Náo Động Tình Ái",
+      "kind": "side",
+      "path": "content/vol03/06.txt",
+      "filename": "06_Side Story – A Commotion From Love.txt"
+    },
+    {
+      "id": "vol04-ch02",
+      "vol": "vol04",
+      "volLabel": "Tập 4",
+      "sort": 2,
+      "title": "Chương 1 – Khải hoàn trở về cố hương",
+      "kind": "chapter",
+      "path": "content/vol04/02.txt",
+      "filename": "02_Chapter 1 – Triumphant Return to Homeland.txt"
+    },
+    {
+      "id": "vol04-ch03",
+      "vol": "vol04",
+      "volLabel": "Tập 4",
+      "sort": 3,
+      "title": "Chương 2 – Bình minh của Antrim",
+      "kind": "chapter",
+      "path": "content/vol04/03.txt",
+      "filename": "03_Chapter 2 – The Dawn of Antrim.txt"
+    },
+    {
+      "id": "vol04-ch04",
+      "vol": "vol04",
+      "volLabel": "Tập 4",
+      "sort": 4,
+      "title": "Chương 3 – Những Kẻ Ẩn Mình",
+      "kind": "chapter",
+      "path": "content/vol04/04.txt",
+      "filename": "04_Chapter 3 – Those Who Lurk.txt"
+    },
+    {
+      "id": "vol04-ch05",
+      "vol": "vol04",
+      "volLabel": "Tập 4",
+      "sort": 5,
+      "title": "Chương 4 – Trận chiến phòng thủ tại biên giới",
+      "kind": "chapter",
+      "path": "content/vol04/05.txt",
+      "filename": "05_Chapter 4 – Defensive Battle at the Border.txt"
+    },
+    {
+      "id": "vol04-ch06",
+      "vol": "vol04",
+      "volLabel": "Tập 4",
+      "sort": 6,
+      "title": "Ngoại Truyện – Hồi Ức Của Một Võ Sĩ",
+      "kind": "side",
+      "path": "content/vol04/06.txt",
+      "filename": "06_Side Story – A Warrior’s Reminiscence.txt"
+    },
+    {
+      "id": "vol05-ch02",
+      "vol": "vol05",
+      "volLabel": "Tập 5",
+      "sort": 2,
+      "title": "Chương 1 – Đêm Trước Thềm Trận Chiến",
+      "kind": "chapter",
+      "path": "content/vol05/02.txt",
+      "filename": "02_Chapter 1 – The Night Before the Start of Battle.txt"
+    },
+    {
+      "id": "vol05-ch03",
+      "vol": "vol05",
+      "volLabel": "Tập 5",
+      "sort": 3,
+      "title": "Chương 2 – Trận Sơ Chiến Bất Thường",
+      "kind": "chapter",
+      "path": "content/vol05/03.txt",
+      "filename": "03_Chapter 2 – An Extraordinary First Battle.txt"
+    },
+    {
+      "id": "vol05-ch04",
+      "vol": "vol05",
+      "volLabel": "Tập 5",
+      "sort": 4,
+      "title": "Chương 3 – Quyết định của mỗi người",
+      "kind": "chapter",
+      "path": "content/vol05/04.txt",
+      "filename": "04_Chapter 3 – Each One’s Decision.txt"
+    },
+    {
+      "id": "vol05-ch05",
+      "vol": "vol05",
+      "volLabel": "Tập 5",
+      "sort": 5,
+      "title": "Chương 4 – Trận Chiến Khốc Liệt, Thêm Một Lần Nữa",
+      "kind": "chapter",
+      "path": "content/vol05/05.txt",
+      "filename": "05_Chapter 4 – Fierce Battle, Once More.txt"
+    },
+    {
+      "id": "vol05-ch06",
+      "vol": "vol05",
+      "volLabel": "Tập 5",
+      "sort": 6,
+      "title": "Chương 5 – Khi Trận Chiến Khép Lại",
+      "kind": "chapter",
+      "path": "content/vol05/06.txt",
+      "filename": "06_Chapter 5 – At the End of the Battle.txt"
+    },
+    {
+      "id": "vol06-ch02",
+      "vol": "vol06",
+      "volLabel": "Tập 6",
+      "sort": 2,
+      "title": "Chương 1 – Sinh Mệnh Mới",
+      "kind": "chapter",
+      "path": "content/vol06/02.txt",
+      "filename": "02_Chapter 1 – New Life.txt"
+    },
+    {
+      "id": "vol06-ch07",
+      "vol": "vol06",
+      "volLabel": "Tập 6",
+      "sort": 7,
+      "title": "Chương 2 – Tại Lễ Mừng Chiến Thắng",
+      "kind": "chapter",
+      "path": "content/vol06/07.txt",
+      "filename": "07_Chapter 2 – At the Victory Celebration.txt"
+    },
+    {
+      "id": "vol06-ch25",
+      "vol": "vol06",
+      "volLabel": "Tập 6",
+      "sort": 25,
+      "title": "Chương 3 – Tới Thần Điện Thú Thần",
+      "kind": "chapter",
+      "path": "content/vol06/25.txt",
+      "filename": "25_Chapter 3 – To the Beast God Shrine.txt"
+    },
+    {
+      "id": "vol06-ch31",
+      "vol": "vol06",
+      "volLabel": "Tập 6",
+      "sort": 31,
+      "title": "Chương 4 – Quá khứ ẩn giấu",
+      "kind": "chapter",
+      "path": "content/vol06/31.txt",
+      "filename": "31_Chapter 4 – Hidden Past.txt"
+    },
+    {
+      "id": "vol06-ch37",
+      "vol": "vol06",
+      "volLabel": "Tập 6",
+      "sort": 37,
+      "title": "Chương 5 – Trận Quyết Đấu Bão Táp",
+      "kind": "chapter",
+      "path": "content/vol06/37.txt",
+      "filename": "37_Chapter 5 – Stormy Duel.txt"
+    },
+    {
+      "id": "vol07-ch03",
+      "vol": "vol07",
+      "volLabel": "Tập 7",
+      "sort": 3,
+      "title": "Giới thiệu nhân vật khác",
+      "kind": "intro",
+      "path": "content/vol07/03.txt",
+      "filename": "03_Other Character Introduction.txt"
+    },
+    {
+      "id": "vol07-ch04",
+      "vol": "vol07",
+      "volLabel": "Tập 7",
+      "sort": 4,
+      "title": "Chương 1 – Lời Nói Dối Và Sự Thật",
+      "kind": "chapter",
+      "path": "content/vol07/04.txt",
+      "filename": "04_Chapter 1 – Lie And Truth.txt"
+    },
+    {
+      "id": "vol07-ch05",
+      "vol": "vol07",
+      "volLabel": "Tập 7",
+      "sort": 5,
+      "title": "Chương 2 – Vòng tròn Định mệnh",
+      "kind": "chapter",
+      "path": "content/vol07/05.txt",
+      "filename": "05_Chapter 2 – Circle of Destiny.txt"
+    },
+    {
+      "id": "vol07-ch06",
+      "vol": "vol07",
+      "volLabel": "Tập 7",
+      "sort": 6,
+      "title": "Chương 3 – Giấc Mơ Thú Nhân Tộc",
+      "kind": "chapter",
+      "path": "content/vol07/06.txt",
+      "filename": "06_Chapter 3 – The Dream of Beastman Race.txt"
+    },
+    {
+      "id": "vol07-ch07",
+      "vol": "vol07",
+      "volLabel": "Tập 7",
+      "sort": 7,
+      "title": "Chương 4 – Sức mạnh thay đổi thế giới",
+      "kind": "chapter",
+      "path": "content/vol07/07.txt",
+      "filename": "07_Chapter 4 – The Power to Change the World.txt"
+    },
+    {
+      "id": "vol08-ch02",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 2,
+      "title": "Giới thiệu nhân vật",
+      "kind": "intro",
+      "path": "content/vol08/02.txt",
+      "filename": "02_Character Introduction.txt"
+    },
+    {
+      "id": "vol08-ch03",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 3,
+      "title": "Giới thiệu nhân vật khác",
+      "kind": "intro",
+      "path": "content/vol08/03.txt",
+      "filename": "03_Other Character Introduction.txt"
+    },
+    {
+      "id": "vol08-ch04",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 4,
+      "title": "Chương 1 – Quyết tâm của Công chúa",
+      "kind": "chapter",
+      "path": "content/vol08/04.txt",
+      "filename": "04_Chapter 1 – The Princess’s Resolve.txt"
+    },
+    {
+      "id": "vol08-ch05",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 5,
+      "title": "Chương 2 – Hướng đến ngày khởi hành",
+      "kind": "chapter",
+      "path": "content/vol08/05.txt",
+      "filename": "05_Chapter 2 – Heading for Departure.txt"
+    },
+    {
+      "id": "vol08-ch06",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 6,
+      "title": "Chương 3 – Kịch chiến Nam Hải",
+      "kind": "chapter",
+      "path": "content/vol08/06.txt",
+      "filename": "06_Chapter 3 – Fierce Battle of South Seas.txt"
+    },
+    {
+      "id": "vol08-ch07",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 7,
+      "title": "Chương 4 – Người khổng lồ trên biển",
+      "kind": "chapter",
+      "path": "content/vol08/07.txt",
+      "filename": "07_Chapter 4 – The Giant of the Sea.txt"
+    },
+    {
+      "id": "vol08-ch08",
+      "vol": "vol08",
+      "volLabel": "Tập 8",
+      "sort": 8,
+      "title": "Ngoại truyện – Zirco sinh tồn ký",
+      "kind": "side",
+      "path": "content/vol08/08.txt",
+      "filename": "08_Side Story – Zirco’s Survival.txt"
+    },
+    {
+      "id": "vol09-ch02",
+      "vol": "vol09",
+      "volLabel": "Tập 9",
+      "sort": 2,
+      "title": "Giới thiệu nhân vật",
+      "kind": "intro",
+      "path": "content/vol09/02.txt",
+      "filename": "02_Character Introduction.txt"
+    },
+    {
+      "id": "vol09-ch03",
+      "vol": "vol09",
+      "volLabel": "Tập 9",
+      "sort": 3,
+      "title": "Chương 1 – Sức mạnh của Thánh Vật",
+      "kind": "chapter",
+      "path": "content/vol09/03.txt",
+      "filename": "03_Chapter 1 – The Power of Holy Relic.txt"
+    },
+    {
+      "id": "vol09-ch04",
+      "vol": "vol09",
+      "volLabel": "Tập 9",
+      "sort": 4,
+      "title": "Chương 2 – Sát Thủ",
+      "kind": "chapter",
+      "path": "content/vol09/04.txt",
+      "filename": "04_Chapter 2 – Assassin.txt"
+    },
+    {
+      "id": "vol09-ch05",
+      "vol": "vol09",
+      "volLabel": "Tập 9",
+      "sort": 5,
+      "title": "Chương 3 – Bóng ma của Công quốc",
+      "kind": "chapter",
+      "path": "content/vol09/05.txt",
+      "filename": "05_Chapter 3 – The Dukedom’s Ghost.txt"
+    },
+    {
+      "id": "vol09-ch06",
+      "vol": "vol09",
+      "volLabel": "Tập 9",
+      "sort": 6,
+      "title": "Chương 4 – Hai Kẻ Lập Dị",
+      "kind": "chapter",
+      "path": "content/vol09/06.txt",
+      "filename": "06_Chapter 4 – Two Eccentrics.txt"
+    },
+    {
+      "id": "vol10-ch02",
+      "vol": "vol10",
+      "volLabel": "Tập 10",
+      "sort": 2,
+      "title": "Giới thiệu nhân vật",
+      "kind": "intro",
+      "path": "content/vol10/02.txt",
+      "filename": "02_Character Introduction.txt"
+    },
+    {
+      "id": "vol10-ch03",
+      "vol": "vol10",
+      "volLabel": "Tập 10",
+      "sort": 3,
+      "title": "Chương 1 – Viện binh tới nơi",
+      "kind": "chapter",
+      "path": "content/vol10/03.txt",
+      "filename": "03_Chapter 1 – Reinforcement’s Arrival.txt"
+    },
+    {
+      "id": "vol10-ch04",
+      "vol": "vol10",
+      "volLabel": "Tập 10",
+      "sort": 4,
+      "title": "Chương 2 – Vòng Xoáy Âm Mưu",
+      "kind": "chapter",
+      "path": "content/vol10/04.txt",
+      "filename": "04_Chapter 2 – Whirlpool of Schemes.txt"
+    },
+    {
+      "id": "vol10-ch05",
+      "vol": "vol10",
+      "volLabel": "Tập 10",
+      "sort": 5,
+      "title": "Chương 3 – Cuộc đột kích Riga",
+      "kind": "chapter",
+      "path": "content/vol10/05.txt",
+      "filename": "05_Chapter 3 –Surprise Attack of Riga.txt"
+    },
+    {
+      "id": "vol10-ch06",
+      "vol": "vol10",
+      "volLabel": "Tập 10",
+      "sort": 6,
+      "title": "Chương 4 – Tử Chiến Dưới Ánh Trăng",
+      "kind": "chapter",
+      "path": "content/vol10/06.txt",
+      "filename": "06_Chapter 4 – Deathly Battle of Moonlit Night.txt"
+    },
+    {
+      "id": "vol11-ch02",
+      "vol": "vol11",
+      "volLabel": "Tập 11",
+      "sort": 2,
+      "title": "Chương 1 – Trận Quyết Chiến của Hạm Đội",
+      "kind": "chapter",
+      "path": "content/vol11/02.txt",
+      "filename": "02_Chapter 1 – The Fleet’s Decisive Battle.txt"
+    },
+    {
+      "id": "vol11-ch03",
+      "vol": "vol11",
+      "volLabel": "Tập 11",
+      "sort": 3,
+      "title": "Chương 02 – Công quốc suy tàn",
+      "kind": "chapter",
+      "path": "content/vol11/03.txt",
+      "filename": "03_Chapter 2 – The Declining Dukedom.txt"
+    },
+    {
+      "id": "vol11-ch04",
+      "vol": "vol11",
+      "volLabel": "Tập 11",
+      "sort": 4,
+      "title": "Chương 3 – Tiến Về Tương Lai",
+      "kind": "chapter",
+      "path": "content/vol11/04.txt",
+      "filename": "04_Chapter 3 – Marching Toward the Future.txt"
+    },
+    {
+      "id": "vol11-ch05",
+      "vol": "vol11",
+      "volLabel": "Tập 11",
+      "sort": 5,
+      "title": "Chương 4 – Thủ đô trong biển lửa",
+      "kind": "chapter",
+      "path": "content/vol11/05.txt",
+      "filename": "05_Chapter 4 – The Burning Capital.txt"
+    },
+    {
+      "id": "vol12-ch02",
+      "vol": "vol12",
+      "volLabel": "Tập 12",
+      "sort": 2,
+      "title": "Giới thiệu Nhân vật",
+      "kind": "intro",
+      "path": "content/vol12/02.txt",
+      "filename": "02_Character Introduction.txt"
+    },
+    {
+      "id": "vol12-ch03",
+      "vol": "vol12",
+      "volLabel": "Tập 12",
+      "sort": 3,
+      "title": "Chương 1 – Tuyên cáo Thập tự chinh",
+      "kind": "chapter",
+      "path": "content/vol12/03.txt",
+      "filename": "03_Chapter 1 – Crusade Proclamation.txt"
+    },
+    {
+      "id": "vol12-ch04",
+      "vol": "vol12",
+      "volLabel": "Tập 12",
+      "sort": 4,
+      "title": "Chương 2 – Một Người Đàn Ông Tầm Thường",
+      "kind": "chapter",
+      "path": "content/vol12/04.txt",
+      "filename": "04_Chapter 2 – A Mediocre Man.txt"
+    },
+    {
+      "id": "vol12-ch05",
+      "vol": "vol12",
+      "volLabel": "Tập 12",
+      "sort": 5,
+      "title": "Chương 3 – Khúc Tùy Hứng Hôn Lễ",
+      "kind": "chapter",
+      "path": "content/vol12/05.txt",
+      "filename": "05_Chapter 3 – Wedding Capriccio.txt"
+    },
+    {
+      "id": "vol12-ch06",
+      "vol": "vol12",
+      "volLabel": "Tập 12",
+      "sort": 6,
+      "title": "Chương 4 – Ngày Đăng Quang",
+      "kind": "chapter",
+      "path": "content/vol12/06.txt",
+      "filename": "06_Chapter 4 – The Day of Coronation.txt"
+    },
+    {
+      "id": "vol13-ch02",
+      "vol": "vol13",
+      "volLabel": "Tập 13",
+      "sort": 2,
+      "title": "Giới thiệu Nhân vật",
+      "kind": "intro",
+      "path": "content/vol13/02.txt",
+      "filename": "02_Character Introduction.txt"
+    },
+    {
+      "id": "vol13-ch03",
+      "vol": "vol13",
+      "volLabel": "Tập 13",
+      "sort": 3,
+      "title": "Chương 1 – Tuần trăng mật",
+      "kind": "chapter",
+      "path": "content/vol13/03.txt",
+      "filename": "03_Chapter 1 – Honeymoon.txt"
+    },
+    {
+      "id": "vol13-ch04",
+      "vol": "vol13",
+      "volLabel": "Tập 13",
+      "sort": 4,
+      "title": "Chương 2 – Cách mạng Xanh",
+      "kind": "chapter",
+      "path": "content/vol13/04.txt",
+      "filename": "04_Chapter 2 –Revolution of Green.txt"
+    },
+    {
+      "id": "vol13-ch05",
+      "vol": "vol13",
+      "volLabel": "Tập 13",
+      "sort": 5,
+      "title": "Chương 3 – Hải chiến kiểu mới",
+      "kind": "chapter",
+      "path": "content/vol13/05.txt",
+      "filename": "05_Chapter 3 – The New Sea Battle.txt"
+    },
+    {
+      "id": "vol13-ch06",
+      "vol": "vol13",
+      "volLabel": "Tập 13",
+      "sort": 6,
+      "title": "Chương 4 – Vũ đài của Kẻ Báo Thù",
+      "kind": "chapter",
+      "path": "content/vol13/06.txt",
+      "filename": "06_Chapter 4 – The Avenger’s Stage.txt"
+    },
+    {
+      "id": "vol14-ch02",
+      "vol": "vol14",
+      "volLabel": "Tập 14",
+      "sort": 2,
+      "title": "Giới thiệu Nhân vật",
+      "kind": "intro",
+      "path": "content/vol14/02.txt",
+      "filename": "02_Character Introduction.txt"
+    }
+  ]
+}

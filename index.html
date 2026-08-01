@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7c3aed" />
+  <meta name="description" content="Isekai Tensei Soudouki — đọc bản dịch tiếng Việt" />
+  <title>Isekai Tensei Soudouki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar" id="topbar">
+      <button type="button" class="icon-btn" id="backBtn" aria-label="Quay lại" hidden>←</button>
+      <div class="topbar-title" id="topbarTitle">Isekai Tensei Soudouki</div>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Đổi giao diện">◐</button>
+    </header>
+
+    <main class="main" id="main"></main>
+
+    <nav class="bottombar" id="bottombar" hidden>
+      <button type="button" class="bottom-btn" id="prevBtn" disabled>◀ Trước</button>
+      <button type="button" class="bottom-btn primary" id="tocBtn">Mục lục</button>
+      <button type="button" class="bottom-btn" id="nextBtn" disabled>Sau ▶</button>
+    </nav>
+
+    <div class="reader-tools" id="readerTools" hidden>
+      <button type="button" class="tool-btn" id="fontDownBtn" aria-label="Giảm cỡ chữ">A−</button>
+      <button type="button" class="tool-btn" id="fontUpBtn" aria-label="Tăng cỡ chữ">A+</button>
+      <button type="button" class="tool-btn" id="bookmarkBtn" aria-label="Đánh dấu">🔖</button>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-handle"></div>
+    <div class="drawer-header">
+      <h2 id="drawerTitle">Mục lục</h2>
+      <button type="button" class="icon-btn" id="closeDrawerBtn" aria-label="Đóng">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
