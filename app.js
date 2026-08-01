@@ -57,6 +57,49 @@ function setFontSize(size) {
   const clamped = Math.min(1.4, Math.max(0.85, size));
   document.documentElement.style.setProperty("--font-size", `${clamped}rem`);
   localStorage.setItem(STORAGE_FONT, String(clamped));
+  return clamped;
+}
+
+function getFontSize() {
+  return parseFloat(localStorage.getItem(STORAGE_FONT) || "1.05");
+}
+
+let uiBound = false;
+
+function bindUi() {
+  if (uiBound) return;
+  uiBound = true;
+
+  window.addEventListener("hashchange", () => render());
+
+  els.backBtn.addEventListener("click", () => {
+    if (currentRoute.view === "read") {
+      navigate({ view: "vol", vol: currentRoute.vol, chapterId: null });
+    } else {
+      navigate({ view: "home", vol: null, chapterId: null });
+    }
+  });
+
+  els.themeBtn.addEventListener("click", toggleTheme);
+  els.tocBtn.addEventListener("click", openDrawer);
+  els.closeDrawerBtn.addEventListener("click", closeDrawer);
+  els.overlay.addEventListener("click", closeDrawer);
+
+  els.fontDownBtn.addEventListener("click", () => {
+    setFontSize(getFontSize() - 0.05);
+  });
+
+  els.fontUpBtn.addEventListener("click", () => {
+    setFontSize(getFontSize() + 0.05);
+  });
+
+  els.bookmarkBtn.addEventListener("click", () => {
+    if (currentRoute.chapterId) {
+      localStorage.setItem(STORAGE_LAST, currentRoute.chapterId);
+      els.bookmarkBtn.textContent = "✓";
+      setTimeout(() => { els.bookmarkBtn.textContent = "🔖"; }, 1200);
+    }
+  });
 }
 
 function parseHash() {
@@ -310,6 +353,7 @@ async function render() {
 async function init() {
   loadTheme();
   loadFontSize();
+  bindUi();
 
   const res = await fetch("public/library.json");
   if (!res.ok) throw new Error("Không tải được library.json");
@@ -327,39 +371,6 @@ async function init() {
   }
 
   await render();
-
-  window.addEventListener("hashchange", () => render());
-
-  els.backBtn.addEventListener("click", () => {
-    if (currentRoute.view === "read") {
-      navigate({ view: "vol", vol: currentRoute.vol, chapterId: null });
-    } else {
-      navigate({ view: "home", vol: null, chapterId: null });
-    }
-  });
-
-  els.themeBtn.addEventListener("click", toggleTheme);
-  els.tocBtn.addEventListener("click", openDrawer);
-  els.closeDrawerBtn.addEventListener("click", closeDrawer);
-  els.overlay.addEventListener("click", closeDrawer);
-
-  els.fontDownBtn.addEventListener("click", () => {
-    const cur = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--font-size")) || 1.05;
-    setFontSize(cur - 0.05);
-  });
-
-  els.fontUpBtn.addEventListener("click", () => {
-    const cur = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--font-size")) || 1.05;
-    setFontSize(cur + 0.05);
-  });
-
-  els.bookmarkBtn.addEventListener("click", () => {
-    if (currentRoute.chapterId) {
-      localStorage.setItem(STORAGE_LAST, currentRoute.chapterId);
-      els.bookmarkBtn.textContent = "✓";
-      setTimeout(() => { els.bookmarkBtn.textContent = "🔖"; }, 1200);
-    }
-  });
 }
 
 init().catch((err) => {
