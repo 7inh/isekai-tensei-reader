@@ -1,17 +1,13 @@
 {
-  "name": "reader",
+  "name": "isekai-tensei-soudouki-reader",
   "version": "1.0.0",
-  "description": "Mobile-first static reader for the Vietnamese translation. Chapter text is built from `../text/vi/` and lazy-loaded in the browser.",
-  "main": "app.js",
+  "description": "Mobile-first Vietnamese reader for Isekai Tensei Soudouki",
+  "private": true,
   "scripts": {
-    "build": "python3 build.py",
+    "build:content": "python3 build.py",
     "deploy": "vercel --prod"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
+  "devDependencies": {
     "vercel": "^58.4.4"
   }
 }
