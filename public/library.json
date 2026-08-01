@@ -82,7 +82,25 @@
       "title": "Mở đầu – Linh hồn tái sinh",
       "kind": "prologue",
       "path": "content/vol01/02.txt",
-      "filename": "02_Prologue – Reincarnated Soul.txt"
+      "filename": "02_Prologue – Reincarnated Soul.txt",
+      "images": [
+        {
+          "src": "images/vol01/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol01/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol01/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol01/0004.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol01-ch07",
@@ -92,7 +110,21 @@
       "title": "Chương 01 – Công việc trong vùng, xuất phát (Gian Lận)",
       "kind": "chapter",
       "path": "content/vol01/07.txt",
-      "filename": "07_Chapter 1 – Domestic Affairs Cheat, Start.txt"
+      "filename": "07_Chapter 1 – Domestic Affairs Cheat, Start.txt",
+      "images": [
+        {
+          "src": "images/vol01/0005.jpeg",
+          "afterPart": 1
+        },
+        {
+          "src": "images/vol01/0006.jpeg",
+          "afterPart": 2
+        },
+        {
+          "src": "images/vol01/0007.jpeg",
+          "afterPart": 8
+        }
+      ]
     },
     {
       "id": "vol01-ch16",
@@ -102,7 +134,21 @@
       "title": "Chương 2 – Khách từ Đông Phương",
       "kind": "chapter",
       "path": "content/vol01/16.txt",
-      "filename": "16_Chapter 2 – Visitor From the East.txt"
+      "filename": "16_Chapter 2 – Visitor From the East.txt",
+      "images": [
+        {
+          "src": "images/vol01/0008.jpeg",
+          "afterPart": 4
+        },
+        {
+          "src": "images/vol01/0009.jpeg",
+          "afterPart": 10
+        },
+        {
+          "src": "images/vol01/0010.jpeg",
+          "afterPart": 10
+        }
+      ]
     },
     {
       "id": "vol01-ch27",
@@ -112,7 +158,13 @@
       "title": "Chương 3 – Một Hành Trình Mới",
       "kind": "chapter",
       "path": "content/vol01/27.txt",
-      "filename": "27_Chapter 3 – A New Journey.txt"
+      "filename": "27_Chapter 3 – A New Journey.txt",
+      "images": [
+        {
+          "src": "images/vol01/0011.jpeg",
+          "afterPart": 7
+        }
+      ]
     },
     {
       "id": "vol02-ch02",
@@ -122,7 +174,33 @@
       "title": "Chương 01 – Học viện Hiệp sĩ",
       "kind": "chapter",
       "path": "content/vol02/02.txt",
-      "filename": "02_Chapter 1 – Knight Academy.txt"
+      "filename": "02_Chapter 1 – Knight Academy.txt",
+      "images": [
+        {
+          "src": "images/vol02/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol02/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol02/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol02/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol02/0005.jpeg",
+          "afterParagraph": 213
+        },
+        {
+          "src": "images/vol02/0006.jpeg",
+          "afterParagraph": 432
+        }
+      ]
     },
     {
       "id": "vol02-ch03",
@@ -132,7 +210,21 @@
       "title": "Chương 2 – Cơ hội làm ăn đã đến!",
       "kind": "chapter",
       "path": "content/vol02/03.txt",
-      "filename": "03_Chapter 2 – Business Chance Arrival!.txt"
+      "filename": "03_Chapter 2 – Business Chance Arrival!.txt",
+      "images": [
+        {
+          "src": "images/vol02/0007.jpeg",
+          "afterParagraph": 36
+        },
+        {
+          "src": "images/vol02/0008.jpeg",
+          "afterParagraph": 303
+        },
+        {
+          "src": "images/vol02/0009.jpeg",
+          "afterParagraph": 994
+        }
+      ]
     },
     {
       "id": "vol02-ch04",
@@ -142,7 +234,13 @@
       "title": "Chương 3 – Cạm Bẫy Hiểm Độc",
       "kind": "chapter",
       "path": "content/vol02/04.txt",
-      "filename": "04_Chapter 3 – Malicious Trap.txt"
+      "filename": "04_Chapter 3 – Malicious Trap.txt",
+      "images": [
+        {
+          "src": "images/vol02/0010.jpeg",
+          "afterParagraph": 428
+        }
+      ]
     },
     {
       "id": "vol02-ch05",
@@ -152,7 +250,13 @@
       "title": "Chương 4 – Cơn Bệnh Của Công Chúa",
       "kind": "chapter",
       "path": "content/vol02/05.txt",
-      "filename": "05_Chapter 4 – The Princess’s Sickness.txt"
+      "filename": "05_Chapter 4 – The Princess’s Sickness.txt",
+      "images": [
+        {
+          "src": "images/vol02/0011.jpeg",
+          "afterParagraph": 289
+        }
+      ]
     },
     {
       "id": "vol02-ch06",
@@ -162,7 +266,8 @@
       "title": "Ngoại truyện – Bí mật trong Nhật ký của một Thiếu nữ",
       "kind": "side",
       "path": "content/vol02/06.txt",
-      "filename": "06_Side Story – A Maiden’s Secret Diary.txt"
+      "filename": "06_Side Story – A Maiden’s Secret Diary.txt",
+      "images": []
     },
     {
       "id": "vol03-ch02",
@@ -172,7 +277,33 @@
       "title": "Chương 1 – Người Kế Vị Ngai Vàng",
       "kind": "chapter",
       "path": "content/vol03/02.txt",
-      "filename": "02_Chapter 1 – The One Who Will Succeed the Throne.txt"
+      "filename": "02_Chapter 1 – The One Who Will Succeed the Throne.txt",
+      "images": [
+        {
+          "src": "images/vol03/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol03/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol03/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol03/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol03/0005.jpeg",
+          "afterParagraph": 259
+        },
+        {
+          "src": "images/vol03/0006.jpeg",
+          "afterParagraph": 550
+        }
+      ]
     },
     {
       "id": "vol03-ch03",
@@ -182,7 +313,13 @@
       "title": "Chương 2 – Khế Ước với Ác Quỷ",
       "kind": "chapter",
       "path": "content/vol03/03.txt",
-      "filename": "03_Chapter 2 – A Contract With the Devil.txt"
+      "filename": "03_Chapter 2 – A Contract With the Devil.txt",
+      "images": [
+        {
+          "src": "images/vol03/0007.jpeg",
+          "afterParagraph": 35
+        }
+      ]
     },
     {
       "id": "vol03-ch04",
@@ -192,7 +329,21 @@
       "title": "Chương 3 – Hắc Bão",
       "kind": "chapter",
       "path": "content/vol03/04.txt",
-      "filename": "04_Chapter 3 – Black Storm.txt"
+      "filename": "04_Chapter 3 – Black Storm.txt",
+      "images": [
+        {
+          "src": "images/vol03/0008.jpeg",
+          "afterParagraph": 133
+        },
+        {
+          "src": "images/vol03/0009.jpeg",
+          "afterParagraph": 584
+        },
+        {
+          "src": "images/vol03/0010.jpeg",
+          "afterParagraph": 819
+        }
+      ]
     },
     {
       "id": "vol03-ch05",
@@ -202,7 +353,13 @@
       "title": "Chương 4 – Hồi kết của bóng tối",
       "kind": "chapter",
       "path": "content/vol03/05.txt",
-      "filename": "05_Chapter 4 – The End of Darkness.txt"
+      "filename": "05_Chapter 4 – The End of Darkness.txt",
+      "images": [
+        {
+          "src": "images/vol03/0011.jpeg",
+          "afterParagraph": 542
+        }
+      ]
     },
     {
       "id": "vol03-ch06",
@@ -212,7 +369,8 @@
       "title": "Ngoại truyện – Một Cuộc Náo Động Tình Ái",
       "kind": "side",
       "path": "content/vol03/06.txt",
-      "filename": "06_Side Story – A Commotion From Love.txt"
+      "filename": "06_Side Story – A Commotion From Love.txt",
+      "images": []
     },
     {
       "id": "vol04-ch02",
@@ -222,7 +380,29 @@
       "title": "Chương 1 – Khải hoàn trở về cố hương",
       "kind": "chapter",
       "path": "content/vol04/02.txt",
-      "filename": "02_Chapter 1 – Triumphant Return to Homeland.txt"
+      "filename": "02_Chapter 1 – Triumphant Return to Homeland.txt",
+      "images": [
+        {
+          "src": "images/vol04/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol04/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol04/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol04/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol04/0005.jpeg",
+          "afterParagraph": 550
+        }
+      ]
     },
     {
       "id": "vol04-ch03",
@@ -232,7 +412,17 @@
       "title": "Chương 2 – Bình minh của Antrim",
       "kind": "chapter",
       "path": "content/vol04/03.txt",
-      "filename": "03_Chapter 2 – The Dawn of Antrim.txt"
+      "filename": "03_Chapter 2 – The Dawn of Antrim.txt",
+      "images": [
+        {
+          "src": "images/vol04/0006.jpeg",
+          "afterParagraph": 12
+        },
+        {
+          "src": "images/vol04/0007.jpeg",
+          "afterParagraph": 229
+        }
+      ]
     },
     {
       "id": "vol04-ch04",
@@ -242,7 +432,13 @@
       "title": "Chương 3 – Những Kẻ Ẩn Mình",
       "kind": "chapter",
       "path": "content/vol04/04.txt",
-      "filename": "04_Chapter 3 – Those Who Lurk.txt"
+      "filename": "04_Chapter 3 – Those Who Lurk.txt",
+      "images": [
+        {
+          "src": "images/vol04/0009.jpeg",
+          "afterParagraph": 516
+        }
+      ]
     },
     {
       "id": "vol04-ch05",
@@ -252,7 +448,17 @@
       "title": "Chương 4 – Trận chiến phòng thủ tại biên giới",
       "kind": "chapter",
       "path": "content/vol04/05.txt",
-      "filename": "05_Chapter 4 – Defensive Battle at the Border.txt"
+      "filename": "05_Chapter 4 – Defensive Battle at the Border.txt",
+      "images": [
+        {
+          "src": "images/vol04/0010.jpeg",
+          "afterParagraph": 339
+        },
+        {
+          "src": "images/vol04/0011.jpeg",
+          "afterParagraph": 443
+        }
+      ]
     },
     {
       "id": "vol04-ch06",
@@ -262,7 +468,8 @@
       "title": "Ngoại Truyện – Hồi Ức Của Một Võ Sĩ",
       "kind": "side",
       "path": "content/vol04/06.txt",
-      "filename": "06_Side Story – A Warrior’s Reminiscence.txt"
+      "filename": "06_Side Story – A Warrior’s Reminiscence.txt",
+      "images": []
     },
     {
       "id": "vol05-ch02",
@@ -272,7 +479,29 @@
       "title": "Chương 1 – Đêm Trước Thềm Trận Chiến",
       "kind": "chapter",
       "path": "content/vol05/02.txt",
-      "filename": "02_Chapter 1 – The Night Before the Start of Battle.txt"
+      "filename": "02_Chapter 1 – The Night Before the Start of Battle.txt",
+      "images": [
+        {
+          "src": "images/vol05/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol05/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol05/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol05/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol05/0005.jpeg",
+          "afterParagraph": 559
+        }
+      ]
     },
     {
       "id": "vol05-ch03",
@@ -282,7 +511,13 @@
       "title": "Chương 2 – Trận Sơ Chiến Bất Thường",
       "kind": "chapter",
       "path": "content/vol05/03.txt",
-      "filename": "03_Chapter 2 – An Extraordinary First Battle.txt"
+      "filename": "03_Chapter 2 – An Extraordinary First Battle.txt",
+      "images": [
+        {
+          "src": "images/vol05/0006.jpeg",
+          "afterParagraph": 580
+        }
+      ]
     },
     {
       "id": "vol05-ch04",
@@ -292,7 +527,13 @@
       "title": "Chương 3 – Quyết định của mỗi người",
       "kind": "chapter",
       "path": "content/vol05/04.txt",
-      "filename": "04_Chapter 3 – Each One’s Decision.txt"
+      "filename": "04_Chapter 3 – Each One’s Decision.txt",
+      "images": [
+        {
+          "src": "images/vol05/0007.jpeg",
+          "afterParagraph": 162
+        }
+      ]
     },
     {
       "id": "vol05-ch05",
@@ -302,7 +543,17 @@
       "title": "Chương 4 – Trận Chiến Khốc Liệt, Thêm Một Lần Nữa",
       "kind": "chapter",
       "path": "content/vol05/05.txt",
-      "filename": "05_Chapter 4 – Fierce Battle, Once More.txt"
+      "filename": "05_Chapter 4 – Fierce Battle, Once More.txt",
+      "images": [
+        {
+          "src": "images/vol05/0008.jpeg",
+          "afterParagraph": 238
+        },
+        {
+          "src": "images/vol05/0009.jpeg",
+          "afterParagraph": 435
+        }
+      ]
     },
     {
       "id": "vol05-ch06",
@@ -312,7 +563,17 @@
       "title": "Chương 5 – Khi Trận Chiến Khép Lại",
       "kind": "chapter",
       "path": "content/vol05/06.txt",
-      "filename": "06_Chapter 5 – At the End of the Battle.txt"
+      "filename": "06_Chapter 5 – At the End of the Battle.txt",
+      "images": [
+        {
+          "src": "images/vol05/0010.jpeg",
+          "afterParagraph": 237
+        },
+        {
+          "src": "images/vol05/0011.jpeg",
+          "afterParagraph": 619
+        }
+      ]
     },
     {
       "id": "vol06-ch02",
@@ -322,7 +583,29 @@
       "title": "Chương 1 – Sinh Mệnh Mới",
       "kind": "chapter",
       "path": "content/vol06/02.txt",
-      "filename": "02_Chapter 1 – New Life.txt"
+      "filename": "02_Chapter 1 – New Life.txt",
+      "images": [
+        {
+          "src": "images/vol06/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol06/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol06/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol06/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol06/0005.jpeg",
+          "afterPart": 4
+        }
+      ]
     },
     {
       "id": "vol06-ch07",
@@ -332,7 +615,21 @@
       "title": "Chương 2 – Tại Lễ Mừng Chiến Thắng",
       "kind": "chapter",
       "path": "content/vol06/07.txt",
-      "filename": "07_Chapter 2 – At the Victory Celebration.txt"
+      "filename": "07_Chapter 2 – At the Victory Celebration.txt",
+      "images": [
+        {
+          "src": "images/vol06/0006.jpeg",
+          "afterPart": 6
+        },
+        {
+          "src": "images/vol06/0007.jpeg",
+          "afterPart": 13
+        },
+        {
+          "src": "images/vol06/0008.jpeg",
+          "afterPart": 16
+        }
+      ]
     },
     {
       "id": "vol06-ch25",
@@ -342,7 +639,13 @@
       "title": "Chương 3 – Tới Thần Điện Thú Thần",
       "kind": "chapter",
       "path": "content/vol06/25.txt",
-      "filename": "25_Chapter 3 – To the Beast God Shrine.txt"
+      "filename": "25_Chapter 3 – To the Beast God Shrine.txt",
+      "images": [
+        {
+          "src": "images/vol06/0009.jpeg",
+          "afterPart": 5
+        }
+      ]
     },
     {
       "id": "vol06-ch31",
@@ -352,7 +655,13 @@
       "title": "Chương 4 – Quá khứ ẩn giấu",
       "kind": "chapter",
       "path": "content/vol06/31.txt",
-      "filename": "31_Chapter 4 – Hidden Past.txt"
+      "filename": "31_Chapter 4 – Hidden Past.txt",
+      "images": [
+        {
+          "src": "images/vol06/0010.jpeg",
+          "afterPart": 1
+        }
+      ]
     },
     {
       "id": "vol06-ch37",
@@ -362,7 +671,13 @@
       "title": "Chương 5 – Trận Quyết Đấu Bão Táp",
       "kind": "chapter",
       "path": "content/vol06/37.txt",
-      "filename": "37_Chapter 5 – Stormy Duel.txt"
+      "filename": "37_Chapter 5 – Stormy Duel.txt",
+      "images": [
+        {
+          "src": "images/vol06/0011.jpeg",
+          "afterPart": 3
+        }
+      ]
     },
     {
       "id": "vol07-ch03",
@@ -372,7 +687,25 @@
       "title": "Giới thiệu nhân vật khác",
       "kind": "intro",
       "path": "content/vol07/03.txt",
-      "filename": "03_Other Character Introduction.txt"
+      "filename": "03_Other Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol07/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol07/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol07/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol07/0004.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol07-ch04",
@@ -382,7 +715,25 @@
       "title": "Chương 1 – Lời Nói Dối Và Sự Thật",
       "kind": "chapter",
       "path": "content/vol07/04.txt",
-      "filename": "04_Chapter 1 – Lie And Truth.txt"
+      "filename": "04_Chapter 1 – Lie And Truth.txt",
+      "images": [
+        {
+          "src": "images/vol07/0005.jpeg",
+          "afterParagraph": 289
+        },
+        {
+          "src": "images/vol07/0006.jpeg",
+          "afterParagraph": 670
+        },
+        {
+          "src": "images/vol07/0007.jpeg",
+          "afterParagraph": 1386
+        },
+        {
+          "src": "images/vol07/0008.jpeg",
+          "afterParagraph": 1645
+        }
+      ]
     },
     {
       "id": "vol07-ch05",
@@ -392,7 +743,8 @@
       "title": "Chương 2 – Vòng tròn Định mệnh",
       "kind": "chapter",
       "path": "content/vol07/05.txt",
-      "filename": "05_Chapter 2 – Circle of Destiny.txt"
+      "filename": "05_Chapter 2 – Circle of Destiny.txt",
+      "images": []
     },
     {
       "id": "vol07-ch06",
@@ -402,7 +754,17 @@
       "title": "Chương 3 – Giấc Mơ Thú Nhân Tộc",
       "kind": "chapter",
       "path": "content/vol07/06.txt",
-      "filename": "06_Chapter 3 – The Dream of Beastman Race.txt"
+      "filename": "06_Chapter 3 – The Dream of Beastman Race.txt",
+      "images": [
+        {
+          "src": "images/vol07/0009.jpeg",
+          "afterParagraph": 31
+        },
+        {
+          "src": "images/vol07/0010.jpeg",
+          "afterParagraph": 467
+        }
+      ]
     },
     {
       "id": "vol07-ch07",
@@ -412,7 +774,13 @@
       "title": "Chương 4 – Sức mạnh thay đổi thế giới",
       "kind": "chapter",
       "path": "content/vol07/07.txt",
-      "filename": "07_Chapter 4 – The Power to Change the World.txt"
+      "filename": "07_Chapter 4 – The Power to Change the World.txt",
+      "images": [
+        {
+          "src": "images/vol07/0011.jpeg",
+          "afterParagraph": 352
+        }
+      ]
     },
     {
       "id": "vol08-ch02",
@@ -422,7 +790,25 @@
       "title": "Giới thiệu nhân vật",
       "kind": "intro",
       "path": "content/vol08/02.txt",
-      "filename": "02_Character Introduction.txt"
+      "filename": "02_Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol08/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol08/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol08/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol08/0004.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol08-ch03",
@@ -432,7 +818,8 @@
       "title": "Giới thiệu nhân vật khác",
       "kind": "intro",
       "path": "content/vol08/03.txt",
-      "filename": "03_Other Character Introduction.txt"
+      "filename": "03_Other Character Introduction.txt",
+      "images": []
     },
     {
       "id": "vol08-ch04",
@@ -442,7 +829,17 @@
       "title": "Chương 1 – Quyết tâm của Công chúa",
       "kind": "chapter",
       "path": "content/vol08/04.txt",
-      "filename": "04_Chapter 1 – The Princess’s Resolve.txt"
+      "filename": "04_Chapter 1 – The Princess’s Resolve.txt",
+      "images": [
+        {
+          "src": "images/vol08/0005.jpeg",
+          "afterParagraph": 410
+        },
+        {
+          "src": "images/vol08/0006.jpeg",
+          "afterParagraph": 802
+        }
+      ]
     },
     {
       "id": "vol08-ch05",
@@ -452,7 +849,17 @@
       "title": "Chương 2 – Hướng đến ngày khởi hành",
       "kind": "chapter",
       "path": "content/vol08/05.txt",
-      "filename": "05_Chapter 2 – Heading for Departure.txt"
+      "filename": "05_Chapter 2 – Heading for Departure.txt",
+      "images": [
+        {
+          "src": "images/vol08/0007.jpeg",
+          "afterParagraph": 294
+        },
+        {
+          "src": "images/vol08/0008.jpeg",
+          "afterParagraph": 788
+        }
+      ]
     },
     {
       "id": "vol08-ch06",
@@ -462,7 +869,13 @@
       "title": "Chương 3 – Kịch chiến Nam Hải",
       "kind": "chapter",
       "path": "content/vol08/06.txt",
-      "filename": "06_Chapter 3 – Fierce Battle of South Seas.txt"
+      "filename": "06_Chapter 3 – Fierce Battle of South Seas.txt",
+      "images": [
+        {
+          "src": "images/vol08/0009.jpeg",
+          "afterParagraph": 534
+        }
+      ]
     },
     {
       "id": "vol08-ch07",
@@ -472,7 +885,17 @@
       "title": "Chương 4 – Người khổng lồ trên biển",
       "kind": "chapter",
       "path": "content/vol08/07.txt",
-      "filename": "07_Chapter 4 – The Giant of the Sea.txt"
+      "filename": "07_Chapter 4 – The Giant of the Sea.txt",
+      "images": [
+        {
+          "src": "images/vol08/0010.jpeg",
+          "afterParagraph": 96
+        },
+        {
+          "src": "images/vol08/0011.jpeg",
+          "afterParagraph": 251
+        }
+      ]
     },
     {
       "id": "vol08-ch08",
@@ -482,7 +905,8 @@
       "title": "Ngoại truyện – Zirco sinh tồn ký",
       "kind": "side",
       "path": "content/vol08/08.txt",
-      "filename": "08_Side Story – Zirco’s Survival.txt"
+      "filename": "08_Side Story – Zirco’s Survival.txt",
+      "images": []
     },
     {
       "id": "vol09-ch02",
@@ -492,7 +916,17 @@
       "title": "Giới thiệu nhân vật",
       "kind": "intro",
       "path": "content/vol09/02.txt",
-      "filename": "02_Character Introduction.txt"
+      "filename": "02_Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol09/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol09/0002.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol09-ch03",
@@ -502,7 +936,21 @@
       "title": "Chương 1 – Sức mạnh của Thánh Vật",
       "kind": "chapter",
       "path": "content/vol09/03.txt",
-      "filename": "03_Chapter 1 – The Power of Holy Relic.txt"
+      "filename": "03_Chapter 1 – The Power of Holy Relic.txt",
+      "images": [
+        {
+          "src": "images/vol09/0003.jpeg",
+          "afterParagraph": 466
+        },
+        {
+          "src": "images/vol09/0004.jpeg",
+          "afterParagraph": 819
+        },
+        {
+          "src": "images/vol09/0005.jpeg",
+          "afterParagraph": 949
+        }
+      ]
     },
     {
       "id": "vol09-ch04",
@@ -512,7 +960,17 @@
       "title": "Chương 2 – Sát Thủ",
       "kind": "chapter",
       "path": "content/vol09/04.txt",
-      "filename": "04_Chapter 2 – Assassin.txt"
+      "filename": "04_Chapter 2 – Assassin.txt",
+      "images": [
+        {
+          "src": "images/vol09/0006.jpeg",
+          "afterParagraph": 291
+        },
+        {
+          "src": "images/vol09/0007.jpeg",
+          "afterParagraph": 1120
+        }
+      ]
     },
     {
       "id": "vol09-ch05",
@@ -522,7 +980,13 @@
       "title": "Chương 3 – Bóng ma của Công quốc",
       "kind": "chapter",
       "path": "content/vol09/05.txt",
-      "filename": "05_Chapter 3 – The Dukedom’s Ghost.txt"
+      "filename": "05_Chapter 3 – The Dukedom’s Ghost.txt",
+      "images": [
+        {
+          "src": "images/vol09/0008.jpeg",
+          "afterParagraph": 369
+        }
+      ]
     },
     {
       "id": "vol09-ch06",
@@ -532,7 +996,13 @@
       "title": "Chương 4 – Hai Kẻ Lập Dị",
       "kind": "chapter",
       "path": "content/vol09/06.txt",
-      "filename": "06_Chapter 4 – Two Eccentrics.txt"
+      "filename": "06_Chapter 4 – Two Eccentrics.txt",
+      "images": [
+        {
+          "src": "images/vol09/0009.jpeg",
+          "afterParagraph": 421
+        }
+      ]
     },
     {
       "id": "vol10-ch02",
@@ -542,7 +1012,21 @@
       "title": "Giới thiệu nhân vật",
       "kind": "intro",
       "path": "content/vol10/02.txt",
-      "filename": "02_Character Introduction.txt"
+      "filename": "02_Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol10/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol10/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol10/0003.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol10-ch03",
@@ -552,7 +1036,17 @@
       "title": "Chương 1 – Viện binh tới nơi",
       "kind": "chapter",
       "path": "content/vol10/03.txt",
-      "filename": "03_Chapter 1 – Reinforcement’s Arrival.txt"
+      "filename": "03_Chapter 1 – Reinforcement’s Arrival.txt",
+      "images": [
+        {
+          "src": "images/vol10/0004.jpeg",
+          "afterParagraph": 120
+        },
+        {
+          "src": "images/vol10/0005.jpeg",
+          "afterParagraph": 625
+        }
+      ]
     },
     {
       "id": "vol10-ch04",
@@ -562,7 +1056,13 @@
       "title": "Chương 2 – Vòng Xoáy Âm Mưu",
       "kind": "chapter",
       "path": "content/vol10/04.txt",
-      "filename": "04_Chapter 2 – Whirlpool of Schemes.txt"
+      "filename": "04_Chapter 2 – Whirlpool of Schemes.txt",
+      "images": [
+        {
+          "src": "images/vol10/0006.jpeg",
+          "afterParagraph": 176
+        }
+      ]
     },
     {
       "id": "vol10-ch05",
@@ -572,7 +1072,13 @@
       "title": "Chương 3 – Cuộc đột kích Riga",
       "kind": "chapter",
       "path": "content/vol10/05.txt",
-      "filename": "05_Chapter 3 –Surprise Attack of Riga.txt"
+      "filename": "05_Chapter 3 –Surprise Attack of Riga.txt",
+      "images": [
+        {
+          "src": "images/vol10/0007.jpeg",
+          "afterParagraph": 192
+        }
+      ]
     },
     {
       "id": "vol10-ch06",
@@ -582,7 +1088,21 @@
       "title": "Chương 4 – Tử Chiến Dưới Ánh Trăng",
       "kind": "chapter",
       "path": "content/vol10/06.txt",
-      "filename": "06_Chapter 4 – Deathly Battle of Moonlit Night.txt"
+      "filename": "06_Chapter 4 – Deathly Battle of Moonlit Night.txt",
+      "images": [
+        {
+          "src": "images/vol10/0008.jpeg",
+          "afterParagraph": 130
+        },
+        {
+          "src": "images/vol10/0009.jpeg",
+          "afterParagraph": 295
+        },
+        {
+          "src": "images/vol10/0010.jpeg",
+          "afterParagraph": 572
+        }
+      ]
     },
     {
       "id": "vol11-ch02",
@@ -592,7 +1112,33 @@
       "title": "Chương 1 – Trận Quyết Chiến của Hạm Đội",
       "kind": "chapter",
       "path": "content/vol11/02.txt",
-      "filename": "02_Chapter 1 – The Fleet’s Decisive Battle.txt"
+      "filename": "02_Chapter 1 – The Fleet’s Decisive Battle.txt",
+      "images": [
+        {
+          "src": "images/vol11/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol11/0002.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol11/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol11/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol11/0005.jpeg",
+          "afterParagraph": 343
+        },
+        {
+          "src": "images/vol11/0006.jpeg",
+          "afterParagraph": 746
+        }
+      ]
     },
     {
       "id": "vol11-ch03",
@@ -602,7 +1148,13 @@
       "title": "Chương 02 – Công quốc suy tàn",
       "kind": "chapter",
       "path": "content/vol11/03.txt",
-      "filename": "03_Chapter 2 – The Declining Dukedom.txt"
+      "filename": "03_Chapter 2 – The Declining Dukedom.txt",
+      "images": [
+        {
+          "src": "images/vol11/0007.jpeg",
+          "afterParagraph": 311
+        }
+      ]
     },
     {
       "id": "vol11-ch04",
@@ -612,7 +1164,17 @@
       "title": "Chương 3 – Tiến Về Tương Lai",
       "kind": "chapter",
       "path": "content/vol11/04.txt",
-      "filename": "04_Chapter 3 – Marching Toward the Future.txt"
+      "filename": "04_Chapter 3 – Marching Toward the Future.txt",
+      "images": [
+        {
+          "src": "images/vol11/0008.jpeg",
+          "afterParagraph": 9
+        },
+        {
+          "src": "images/vol11/0009.jpeg",
+          "afterParagraph": 274
+        }
+      ]
     },
     {
       "id": "vol11-ch05",
@@ -622,7 +1184,17 @@
       "title": "Chương 4 – Thủ đô trong biển lửa",
       "kind": "chapter",
       "path": "content/vol11/05.txt",
-      "filename": "05_Chapter 4 – The Burning Capital.txt"
+      "filename": "05_Chapter 4 – The Burning Capital.txt",
+      "images": [
+        {
+          "src": "images/vol11/0010.jpeg",
+          "afterParagraph": 70
+        },
+        {
+          "src": "images/vol11/0011.jpeg",
+          "afterParagraph": 258
+        }
+      ]
     },
     {
       "id": "vol12-ch02",
@@ -632,7 +1204,21 @@
       "title": "Giới thiệu Nhân vật",
       "kind": "intro",
       "path": "content/vol12/02.txt",
-      "filename": "02_Character Introduction.txt"
+      "filename": "02_Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol12/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol12/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol12/0005.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol12-ch03",
@@ -642,7 +1228,13 @@
       "title": "Chương 1 – Tuyên cáo Thập tự chinh",
       "kind": "chapter",
       "path": "content/vol12/03.txt",
-      "filename": "03_Chapter 1 – Crusade Proclamation.txt"
+      "filename": "03_Chapter 1 – Crusade Proclamation.txt",
+      "images": [
+        {
+          "src": "images/vol12/0006.jpeg",
+          "afterParagraph": 303
+        }
+      ]
     },
     {
       "id": "vol12-ch04",
@@ -652,7 +1244,17 @@
       "title": "Chương 2 – Một Người Đàn Ông Tầm Thường",
       "kind": "chapter",
       "path": "content/vol12/04.txt",
-      "filename": "04_Chapter 2 – A Mediocre Man.txt"
+      "filename": "04_Chapter 2 – A Mediocre Man.txt",
+      "images": [
+        {
+          "src": "images/vol12/0007.jpeg",
+          "afterParagraph": 81
+        },
+        {
+          "src": "images/vol12/0008.jpeg",
+          "afterParagraph": 369
+        }
+      ]
     },
     {
       "id": "vol12-ch05",
@@ -662,7 +1264,13 @@
       "title": "Chương 3 – Khúc Tùy Hứng Hôn Lễ",
       "kind": "chapter",
       "path": "content/vol12/05.txt",
-      "filename": "05_Chapter 3 – Wedding Capriccio.txt"
+      "filename": "05_Chapter 3 – Wedding Capriccio.txt",
+      "images": [
+        {
+          "src": "images/vol12/0009.jpeg",
+          "afterParagraph": 120
+        }
+      ]
     },
     {
       "id": "vol12-ch06",
@@ -672,7 +1280,21 @@
       "title": "Chương 4 – Ngày Đăng Quang",
       "kind": "chapter",
       "path": "content/vol12/06.txt",
-      "filename": "06_Chapter 4 – The Day of Coronation.txt"
+      "filename": "06_Chapter 4 – The Day of Coronation.txt",
+      "images": [
+        {
+          "src": "images/vol12/0010.jpeg",
+          "afterParagraph": 155
+        },
+        {
+          "src": "images/vol12/0011.jpeg",
+          "afterParagraph": 528
+        },
+        {
+          "src": "images/vol12/0012.jpeg",
+          "afterParagraph": 762
+        }
+      ]
     },
     {
       "id": "vol13-ch02",
@@ -682,7 +1304,21 @@
       "title": "Giới thiệu Nhân vật",
       "kind": "intro",
       "path": "content/vol13/02.txt",
-      "filename": "02_Character Introduction.txt"
+      "filename": "02_Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol13/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol13/0004.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol13/0005.jpeg",
+          "placement": "start"
+        }
+      ]
     },
     {
       "id": "vol13-ch03",
@@ -692,7 +1328,17 @@
       "title": "Chương 1 – Tuần trăng mật",
       "kind": "chapter",
       "path": "content/vol13/03.txt",
-      "filename": "03_Chapter 1 – Honeymoon.txt"
+      "filename": "03_Chapter 1 – Honeymoon.txt",
+      "images": [
+        {
+          "src": "images/vol13/0006.jpeg",
+          "afterParagraph": 190
+        },
+        {
+          "src": "images/vol13/0007.jpeg",
+          "afterParagraph": 499
+        }
+      ]
     },
     {
       "id": "vol13-ch04",
@@ -702,7 +1348,17 @@
       "title": "Chương 2 – Cách mạng Xanh",
       "kind": "chapter",
       "path": "content/vol13/04.txt",
-      "filename": "04_Chapter 2 –Revolution of Green.txt"
+      "filename": "04_Chapter 2 –Revolution of Green.txt",
+      "images": [
+        {
+          "src": "images/vol13/0008.jpeg",
+          "afterParagraph": 80
+        },
+        {
+          "src": "images/vol13/0009.jpeg",
+          "afterParagraph": 754
+        }
+      ]
     },
     {
       "id": "vol13-ch05",
@@ -712,7 +1368,17 @@
       "title": "Chương 3 – Hải chiến kiểu mới",
       "kind": "chapter",
       "path": "content/vol13/05.txt",
-      "filename": "05_Chapter 3 – The New Sea Battle.txt"
+      "filename": "05_Chapter 3 – The New Sea Battle.txt",
+      "images": [
+        {
+          "src": "images/vol13/0010.jpeg",
+          "afterParagraph": 334
+        },
+        {
+          "src": "images/vol13/0011.jpeg",
+          "afterParagraph": 1067
+        }
+      ]
     },
     {
       "id": "vol13-ch06",
@@ -722,7 +1388,13 @@
       "title": "Chương 4 – Vũ đài của Kẻ Báo Thù",
       "kind": "chapter",
       "path": "content/vol13/06.txt",
-      "filename": "06_Chapter 4 – The Avenger’s Stage.txt"
+      "filename": "06_Chapter 4 – The Avenger’s Stage.txt",
+      "images": [
+        {
+          "src": "images/vol13/0012.jpeg",
+          "afterParagraph": 162
+        }
+      ]
     },
     {
       "id": "vol14-ch02",
@@ -732,7 +1404,21 @@
       "title": "Giới thiệu Nhân vật",
       "kind": "intro",
       "path": "content/vol14/02.txt",
-      "filename": "02_Character Introduction.txt"
+      "filename": "02_Character Introduction.txt",
+      "images": [
+        {
+          "src": "images/vol14/0001.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol14/0003.jpeg",
+          "placement": "start"
+        },
+        {
+          "src": "images/vol14/0004.jpeg",
+          "placement": "start"
+        }
+      ]
     }
   ]
 }

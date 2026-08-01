@@ -20,7 +20,7 @@ cd isekai-tensei-soudouki
 python reader/build.py
 ```
 
-This regenerates `public/library.json` and `public/content/volNN/*.txt` from `text/vi/`.
+This regenerates `public/library.json`, `public/content/volNN/*.txt`, and copies referenced images into `public/images/volNN/` from `../images/`.
 
 ## Deploy to Vercel
 
@@ -65,6 +65,7 @@ npx vercel --prod
 | `build.py` | Generates `public/` from `../text/vi/` |
 | `public/library.json` | Volume + chapter metadata |
 | `public/content/` | Chapter bodies (plain text) |
+| `public/images/` | Chapter illustrations (from `../images/`) |
 | `vercel.json` | Static hosting + cache headers |
 
 ## Routes

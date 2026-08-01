@@ -89,15 +89,41 @@ function chapterIndex(chapterId) {
   return library.chapters.findIndex((c) => c.id === chapterId);
 }
 
-function textToHtml(text) {
+function imageFigure(src) {
+  return `<figure class="illus"><img loading="lazy" decoding="async" src="public/${escapeHtml(src)}" alt="Minh họa"></figure>`;
+}
+
+function renderWithImages(text, images = []) {
   const lines = text.split("\n");
+  const imagesByStart = images.filter((i) => i.placement === "start");
+  const imagesByPart = new Map();
+  const imagesByPara = new Map();
+
+  for (const img of images) {
+    if (img.afterPart != null) {
+      if (!imagesByPart.has(img.afterPart)) imagesByPart.set(img.afterPart, []);
+      imagesByPart.get(img.afterPart).push(img);
+    } else if (img.afterParagraph != null) {
+      if (!imagesByPara.has(img.afterParagraph)) imagesByPara.set(img.afterParagraph, []);
+      imagesByPara.get(img.afterParagraph).push(img);
+    }
+  }
+
   const parts = [];
+  for (const img of imagesByStart) parts.push(imageFigure(img.src));
+
   let buf = [];
+  let unitIdx = 0;
 
   function flushParagraph() {
     const joined = buf.join(" ").trim();
     if (joined) parts.push(`<p>${escapeHtml(joined)}</p>`);
     buf = [];
+  }
+
+  function maybeInsertAfterUnit() {
+    const imgs = imagesByPara.get(unitIdx);
+    if (imgs) for (const img of imgs) parts.push(imageFigure(img.src));
   }
 
   for (const line of lines) {
@@ -106,20 +132,33 @@ function textToHtml(text) {
       flushParagraph();
       continue;
     }
-    if (/^Phần\s+\d+/i.test(t)) {
+    if (/^Phần\s+(\d+)/i.test(t)) {
       flushParagraph();
       parts.push(`<h3>${escapeHtml(t)}</h3>`);
+      unitIdx += 1;
+      maybeInsertAfterUnit();
+      const partNum = parseInt(t.match(/^Phần\s+(\d+)/i)[1], 10);
+      const partImgs = imagesByPart.get(partNum);
+      if (partImgs) for (const img of partImgs) parts.push(imageFigure(img.src));
       continue;
     }
     if (t === "──" || t.startsWith("──")) {
       flushParagraph();
       parts.push(`<p class="scene-break">${escapeHtml(t)}</p>`);
+      unitIdx += 1;
+      maybeInsertAfterUnit();
       continue;
     }
     buf.push(t);
+    unitIdx += 1;
+    maybeInsertAfterUnit();
   }
   flushParagraph();
   return parts.join("\n");
+}
+
+function textToHtml(text) {
+  return renderWithImages(text, []);
 }
 
 function escapeHtml(s) {
@@ -135,7 +174,7 @@ async function fetchChapterContent(chapter) {
   const res = await fetch(`public/${chapter.path}`);
   if (!res.ok) throw new Error(`Không tải được: ${chapter.path}`);
   const text = await res.text();
-  const html = textToHtml(text);
+  const html = renderWithImages(text, chapter.images || []);
   contentCache.set(chapter.id, html);
   return html;
 }

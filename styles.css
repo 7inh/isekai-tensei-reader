@@ -236,6 +236,17 @@ body {
   margin: 1.5rem 0;
 }
 
+.illus {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.illus img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
 .reader-loading, .reader-error {
   text-align: center;
   color: var(--text-muted);
