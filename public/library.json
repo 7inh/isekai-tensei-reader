@@ -70,7 +70,7 @@
     {
       "id": "vol14",
       "label": "Tập 14",
-      "chapterCount": 2
+      "chapterCount": 5
     }
   ],
   "chapters": [
@@ -1432,17 +1432,68 @@
       "images": [
         {
           "src": "images/vol14/0005.jpeg",
-          "afterParagraph": 16
+          "afterParagraph": 113
         },
         {
           "src": "images/vol14/0006.jpeg",
-          "afterParagraph": 102
+          "afterParagraph": 570
         },
         {
           "src": "images/vol14/0007.jpeg",
-          "afterParagraph": 189
+          "afterParagraph": 1035
         }
       ]
+    },
+    {
+      "id": "vol14-ch04",
+      "vol": "vol14",
+      "volLabel": "Tập 14",
+      "sort": 4,
+      "title": "Chương 2 – Bá Chủ Đại Dương",
+      "kind": "chapter",
+      "path": "content/vol14/04.txt",
+      "filename": "04_Chapter 2 – Supreme Ruler of the Sea.txt",
+      "images": [
+        {
+          "src": "images/vol14/0008.jpeg",
+          "afterParagraph": 117
+        },
+        {
+          "src": "images/vol14/0009.jpeg",
+          "afterParagraph": 657
+        }
+      ]
+    },
+    {
+      "id": "vol14-ch05",
+      "vol": "vol14",
+      "volLabel": "Tập 14",
+      "sort": 5,
+      "title": "Chương 3 – Dạ Tập của Thú Vương",
+      "kind": "chapter",
+      "path": "content/vol14/05.txt",
+      "filename": "05_Chapter 3 – The Beast King’s Night Attack.txt",
+      "images": [
+        {
+          "src": "images/vol14/0010.jpeg",
+          "afterParagraph": 427
+        },
+        {
+          "src": "images/vol14/0011.jpeg",
+          "afterParagraph": 634
+        }
+      ]
+    },
+    {
+      "id": "vol14-ch06",
+      "vol": "vol14",
+      "volLabel": "Tập 14",
+      "sort": 6,
+      "title": "Ngoại truyện – Thường Nhật của Ác Nữ",
+      "kind": "side",
+      "path": "content/vol14/06.txt",
+      "filename": "06_Side Story – The Daily Life of Villainess.txt",
+      "images": []
     }
   ]
 }

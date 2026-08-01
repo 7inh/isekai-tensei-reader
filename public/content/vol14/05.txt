@@ -1,0 +1,1325 @@
+.
+Part 1
+.
+Hai ngày sau trận chiến Angelholm.
+.
+Đại quân 100.000 người dưới quyền chỉ huy của Isaac Valberg đang tiến đánh doanh trại dã chiến của Ramillies, đóng tại Siracusa, phía bắc Trystovy.
+.
+「Hỡi các binh sĩ của Vương quốc Answerer vinh quang! Các ngươi là những chiến binh của Thần, được Đức Giáo hoàng ban phước. Dù có tử trận, linh hồn các ngươi chắc chắn sẽ được Thần nghênh đón về thiên đàng!」
+.
+Binh lính Vương quốc Answerer, vốn gần như toàn bộ là tín đồ của Europa giáo, hân hoan hưởng ứng.
+.
+「Đức vua của chúng ta, Bệ hạ Alexei Đệ Tam, đã được Thần ban cho sứ mệnh mang lại sự thống nhất và trật tự cho lục địa này. Bệ hạ đã phán rằng, vào buổi bình minh của ngày lục địa thống nhất, một phần thưởng hậu hĩnh chắc chắn sẽ chờ đợi tất cả các ngươi!」
+.
+Đáp lại lời đó là những tiếng reo hò còn lớn hơn cả lúc trước.
+.
+Từ ngàn xưa, chính nghĩa và phần thưởng luôn là những yếu tố quan trọng nhất để nâng cao sĩ khí binh lính.
+.
+Dù hơi trần trụi, nhưng hiệu quả đúng như Isaac mong muốn.
+.
+「Toàn quân tiến lên!」
+.
+「UOOOOOOOOOOOOOOOOOOOOOOOOOOOOH!」
+.
+Với sĩ khí ngút trời, quân đội Vương quốc Answerer cuối cùng cũng ào xuống dãy núi Dyatlov, tiến về Siracusa.
+.
+「……Mấy tên ngốc đó ngây thơ thật.」
+.
+Ramillies, người đã nhận được thông tin từ đội trinh sát bằng khinh khí cầu, đã cần mẫn đặt bẫy trên tuyến đường của chúng.
+.
+Vốn dĩ, đường núi đâu phải được tạo ra để cho một đội quân 100.000 người đi qua.
+.
+Phía trước Siracusa là một vùng đất canh tác rộng lớn, nơi một đại quân chỉ vừa đủ chỗ đóng trại. Tuy nhiên, để đến được đó, quân đội trước hết phải hành quân thành một hàng dài tựa một con rắn.
+.
+Họ cũng có thể gắng gượng đi qua những con đường không có lối mòn, tuy nhiên, ngoại trừ bộ binh trang bị nhẹ, thì bộ binh trang bị thương dài, kỵ binh và pháo binh không thể nào đi qua những con đường như vậy.
+.
+Thật may mắn là quân đội của Europa Giáo đang đi một tuyến đường khác ở phía bắc.
+.
+Cái khó của việc hành quân một đại quân chính là áp lực khổng lồ không ngừng nghỉ từ phía sau. Nếu một điểm bị tắc nghẽn, binh lính phía sau sẽ không hay biết mà vẫn tiếp tục tiến lên.
+.
+Kết quả là nếu có vấn đề gì đó xảy ra, những người lính ở điểm đó sẽ bị kẹp cứng từ cả phía trước lẫn phía sau.
+.
+「Chúng cứ đủng đỉnh hành quân chậm chạp như thế...... bộ chúng nghĩ chúng ta sẽ đứng yên quan sát cho đến khi chúng đến tấn công chúng ta sao?」
+.
+Gerhart, người đang mặc một lớp ngụy trang bằng cây cỏ, cười gượng với khuôn mặt lấm lem bùn đất.
+.
+「Chà, có trong tay một đội quân 100.000 người, thì cũng khó tránh khỏi việc trở nên tự mãn, phải không?」
+.
+「Đó là điều duy nhất tôi thấy ghen tị đấy. Đất nước chúng ta sẽ lụn bại mất nếu huy động ngần ấy binh lính.」
+.
+Vương quốc Trystovy vẫn chưa hồi phục sau vết thương từ cuộc nội chiến kéo dài. Bởi vậy, nếu họ bất cẩn huy động quá nhiều quân, năng suất lương thực và cơ sở hạ tầng sẽ sụp đổ.
+.
+Nhờ giống lúa mì mới M-10 do Masaharu phát triển, một ngày nào đó sự bùng nổ dân số sẽ xảy ra, nhưng đó vẫn là chuyện của hơn mười năm sau. Ít nhất là trong cuộc chiến này, Vương quốc Trystovy sẽ phải xoay xở với một đội quân ít ỏi.
+.
+Dù vậy, họ không hề có chút cảm giác bi tráng nào.
+.
+Họ tin rằng chỉ cần chiến đấu thì chắc chắn sẽ giành chiến thắng.
+.
+Lòng trung thành và sự sùng bái mà họ dành cho Baldr lớn đến mức đó.
+.
+「Haiz, bọn chúng cũng thật hết vận khi phải đối đầu với lão Ramillies nhà ta.」Gerhart cười đầy vẻ thương hại chân thành.
+.
+Trong quá khứ, Ramillies được mệnh danh là một kỵ sĩ kiểu mẫu, nhưng đồng thời, ông cũng là một lão binh từng sống sót qua những chiến trường khốc liệt nhất với tư cách lính đánh thuê.
+.
+Ông am tường mọi chiến thuật trên sa trường cũng như các điểm yếu của đối phương.
+.
+Không chỉ vậy, gần đây ông còn nhận được sự chỉ dạy của Baldr và dốc sức tiếp thu những kỹ thuật, chiến thuật mới.
+.
+Gerhart tự hỏi không biết lão già đó còn định tiếp tục chinh chiến đến bao giờ.
+.
+「Dĩ nhiên──cho đến lúc chết.」
+.
+Vừa rồi cậu có cảm giác như nghe thấy câu nói của đội trưởng đội 3 Shinsengumi từ đâu đó vọng lại, nhưng chắc chắn đó chỉ là cậu tưởng tượng thôi.
+.
+Gerhart trấn tĩnh lại và quan sát đoàn quân của Vương quốc Answerer từ trong lùm cây.
+.
+Khi đội tiên phong sắp tiến vào đồng bằng Siracusa, Gerhart bắt đầu hành động.
+.
+「Châm lửa.」
+.
+Gerhart ra lệnh cho các vị trí ẩn nấp qua bộ đàm.
+.
+Không một chút chậm trễ, dầu chảy ra từ những đường ống đã được chôn sẵn dưới lòng đất, và những ngọn lửa bùng lên kẹp chặt quân đội Vương quốc Answerer vào giữa.
+.
+「Phục kích?」
+.
+「Nhìn vào quy mô của đám cháy, chắc chắn phải có đến vài nghìn tên quân địch quanh đây.」
+.
+「Thật là một hành động hèn hạ! Bảo pháo binh và xạ thủ lùi lại! Điều bộ binh đi nghiền nát quân phục kích!」
+.
+「Ngọn lửa rất dữ dội. Nếu hành động bất cẩn, binh lính có thể sẽ bị biển lửa nuốt chửng mất...」
+.
+「Chúng ta không thể để cho vài nghìn quân phục kích tự do tung hoành được!」
+.
+Isaac giận dữ gào lên trước sự nhút nhát của viên cố vấn.
+.
+Chắc chắn việc điều binh lính về phía nguồn lửa quy mô lớn là cực kỳ nguy hiểm.
+.
+Tuy nhiên, họ tuyệt đối không thể cho phép đội quân phục kích mà kẻ địch đã điều động được tự do hành động.
+.
+Dù vậy, rõ ràng là Vương quốc Answerer cũng đã cảnh giác trước khả năng bị phục kích.
+.
+Lẽ ra họ đã phải bố trí càng nhiều bộ binh càng tốt dọc đường để tìm kiếm bất kỳ dấu hiệu nào của quân địch.
+.
+Việc không thể phát hiện ra vài nghìn quân địch là một sự bất cẩn không thể tin nổi.
+.
+Tuy nhiên, số lượng của Gerhart và người của cậu thực ra còn chưa đến một trăm.
+.
+Chỉ cần một lượng nhân sự tối thiểu để điều khiển những cái bẫy đã được cài đặt sẵn. Một người lành nghề sẽ không khó để lọt qua vòng giám sát của địch.
+.
+「Nào, giờ thì té khẩn cấp khỏi đây thôi. Xin chia buồn nhé!」
+.
+Lượng dầu thực chất không nhiều, nhưng một khi khu rừng đã bắt đầu bén lửa, sẽ phải mất một thời gian ngọn lửa mới được dập tắt.
+.
+Hơn nữa, dãy núi Dyatlov là biên giới giữa Đại công quốc Tenedora và Vương quốc Trystovy. Từ góc nhìn của Vương quốc Answerer, khu vực này đã là lãnh thổ ngoại quốc.
+.
+Đương nhiên Vương quốc Trystovy có địa lợi. Họ đã nắm rõ tất cả những lối mòn của thú vật và các nguồn nước trong rừng.
+.
+Ngược lại, trong số những đội bộ binh được lệnh đi điều tra một cách liều lĩnh bên trong biển lửa, liên tục có những toán lính bị lạc và chết cháy xuất hiện.
+.
+Hơn nữa, dù đã phải chịu tổn thất như vậy, họ vẫn không thể tìm thấy dù chỉ là bóng dáng của đội quân phục kích.
+.
+「Các ngươi đang làm cái quái gì vậy!? Toàn một lũ vô dụng!」
+.
+Mặt Isaac đỏ bừng, gã gào lên vì quân đội của mình đã bất ngờ vấp ngã ngay từ lúc khởi đầu.
+.
+「……Thế này không ổn rồi. Chúng ta đã bị tách khỏi hậu quân.」
+.
+Khoảng 30000 quân Vương quốc Answerer đi tiên phong đã lập phương trận tại đồng bằng trước Siracusa và chờ chủ lực tới nơi.
+.
+Họ biết quân số của Vương quốc Trystovy vào khoảng 30000, nhưng Tướng quân Simeon, người được giao phó nhiệm vụ tiên phong, lại không đủ can đảm để tấn công một kẻ địch có quân số tương đương.
+.
+Trong quá khứ, ông từng có mối quan hệ cấp trên với Isaac và được xem là một lão tướng gạo cội trong quân đội Vương quốc Answerer.
+.
+Ông là một lão tướng luôn trung thành tuân thủ mệnh lệnh đến từng li từng tí. Tóc ông đã bạc phơ, và đuôi mắt hằn sâu vết chân chim.
+.
+Thú thật, ông có đôi chút hoài nghi về công tác nhân sự của vương quốc.
+.
+Isaac chắc chắn là một sĩ quan xuất chúng, nhưng Simeon lại thấy hắn là kiểu người dễ bị quyền lực làm cho mờ mắt.
+.
+Dù có thể làm một chỉ huy tại chỗ, nhưng giao phó cho một người như hắn vai trò Tổng chỉ huy quân viễn chinh thì quá nguy hiểm.
+.
+"Ước gì tham vọng không đẩy hắn vào con đường lầm lạc," Simeon thầm nghĩ. Vậy mà chẳng mấy chốc, vụ hỏa hoạn này đã xảy ra.
+.
+Rõ ràng đây là một cái bẫy do quân đội Vương quốc Trystovy giăng ra.
+.
+Và không đời nào cái bẫy của quân đội Vương quốc Trystovy lại chỉ dừng lại ở mấy đám cháy đó.
+.
+「Cảnh giác toàn bộ xung quanh! Lấy pháp sư làm trung tâm, chuẩn bị nghênh địch!」
+.
+Rất có thể mục đích của địch là tiêu diệt từng cánh quân của họ trong lúc bị chia cắt thế này.
+.
+Kẻ địch sẽ muốn tiêu diệt quân của Simeon trước khi chủ lực phía sau tới nơi.
+.
+Bằng không, địch đã chẳng liều lĩnh phóng hỏa trên quy mô lớn đến thế.
+.
+「Tôi không thể để lại vết nhơ tại nơi này được.」
+.
+Ramillies đã bị ấn tượng bởi sự điềm tĩnh của Simeon khi duy trì đội hình và chờ đợi đòn tấn công của hắn.
+.
+「Xem ra gã già đó cũng chẳng phải sống phí đời đến ngần này tuổi.」
+.
+Đúng như dự đoán, ngay cả Ramillies cũng sẽ gặp khó khăn nếu 30000 binh sĩ kiên cố phòng thủ để chờ đợi đòn tấn công của hắn.
+.
+Tuy nhiên, đó là khi hắn chiến đấu trực diện.
+.
+「Lịch sử đã thay đổi. Thời của những lão tướng đã qua rồi, dù nói thế cũng không hẳn là đúng.」
+.
+Bộ binh sẽ dồn vào đội hình, dựng lên một bức tường khiên kiên cố. Họ bắt đầu tiến lên với pháp sư và cung thủ yểm trợ. Và rồi khi thời cơ đến, kỵ binh sẽ xung phong, giày xéo lên những toán bộ binh đang kịch chiến.
+.
+Những trận chiến từ ngàn đời nay trên lục địa này vẫn diễn ra như thế.
+.
+Nhưng điều đó đã thay đổi hoàn toàn bởi sự xuất hiện của một nhân tố ngoại lai, chính là Baldr.
+.
+Nhờ có súng phun lửa và vũ khí thuốc súng, những đòn tấn công gián tiếp mạnh mẽ đã trở thành nòng cốt của chiến trận, thay vì hỏa lực yểm trợ lạc hậu từ ma thuật.
+.
+Điều này đã dẫn đến kết quả còn tàn khốc hơn cả thời kỳ trước khi Vô hiệu Ma thuật được phát minh.
+.
+Đội hình kiểu dày đặc trở nên lỗi thời. Và hỏa lực ngày càng được tăng cường với sự xuất hiện của đại bác.
+.
+Cùng với đó là sự cơ động của tộc thú nhân. Một đội quân của kỷ nguyên mới, chiến đấu bằng hỏa lực, sự cơ động và thông tin, dần được hình thành.
+.
+Là một lão tướng sống trong thời đại ấy, đối với Ramillies đó là một cơ duyên, nhưng với Simeon thì──.
+.
+「Khai hỏa!」
+.
+Tổng cộng 20 khẩu đại bác đã được chĩa sẵn vào đồng bằng từ trước bắt đầu lần lượt khai hỏa.
+.
+Vì khoảng cách quá xa, loại đạn được sử dụng không phải đạn ghém hay đạn chùm mà chỉ là một khối sắt đặc. Nhưng đối với bộ binh đang xếp thành đội hình dày đặc, thì khối sắt này còn đáng sợ hơn cả ác quỷ.
+.
+Khi tiếng nổ vang rền, những tiếng la hét và gào thét cũng đồng loạt vang lên.
+.
+Viên đạn đại bác cỡ nòng 10 cm được bắn từ tầm bắn tối đa 700 mét đã biến toàn bộ động năng thành sức công phá khủng khiếp.
+.
+Thân thể một người lính mặc giáp nát bét từng mảnh, tứ chi văng vãi khắp nơi. Máu thịt và nội tạng bắn tung tóe như một cơn mưa.
+.
+Số thương vong không nhiều. Cùng lắm, đợt pháo kích này chỉ cướp đi sinh mạng vài chục người. Với một đạo quân 30.000 người, con số này chẳng khác nào một sai số nhỏ nhoi.
+.
+Thế nhưng, số binh lính bị máu tươi và nội tạng của đồng đội văng dính đầy người lại lên tới hơn một ngàn.
+.
+Những người lính đó rít lên những tiếng thét lạc giọng rồi bỏ chạy thục mạng, cố gắng thoát khỏi cảnh tượng kinh hoàng đó càng xa càng tốt.
+.
+「Lũ khốn! Không được chạy!」
+.
+「Kẻ nào còn lùi bước nữa, ta sẽ chém!」
+.
+Để dẹp loạn, Simeon tuốt gươm và hét vang hết cỡ.
+.
+Tuy nhiên, nỗi hoảng loạn của binh lính chẳng hề thuyên giảm.
+.
+Bị giáo đâm hay tên bắn, họ có thể chấp nhận. Đó là những gì họ còn có thể thấu hiểu.
+.
+Thế nhưng, họ không thể nào thấu hiểu nổi khi bị một thứ gì đó bay từ tít trên trời cao giáng xuống, bắn trúng rồi vỡ tan tành như búp bê, biến thành một thứ không còn ra hình dạng con người.
+.
+Những viên đạn đại bác lại một lần nữa trút xuống từ trên cao, nhắm vào họ – những người đang kinh hoàng và hỗn loạn trước một hiện tượng khó lòng lý giải.
+.
+「Tay của tôi……tay của tôi đâu mất rồi……」
+.
+「Ai đó cứu tôi với……tôi không tìm thấy nửa thân dưới của mình……」
+.
+Vương quốc Answerer cũng trang bị đại bác. Và cũng có một vài người biết về nó, đơn thuần chỉ là một kiến thức.
+.
+Tuy nhiên, chẳng một ai có thể biết được điều gì sẽ xảy đến với cơ thể con người khi trúng đạn đại bác.
+.
+Ngay cả bản thân Simeon cũng không biết về điều đó.
+.
+Chuỗi chỉ huy sẽ không thể duy trì nếu họ cứ tiếp tục cố thủ thế này. Simeon hạ quyết tâm.
+.
+「Khoảng cách đến kẻ địch không xa nữa! Hãy nghiền nát chúng! Toàn quân, theo ta!」
+.
+Khoảng cách giữa họ và những khẩu đại bác là khoảng 700 mét.
+.
+Nếu dốc sức chạy nước rút không ngừng nghỉ, họ sẽ đến nơi chỉ trong chưa đầy hai phút.
+.
+Chỉ cần tiếp cận và ném lựu đạn, những khẩu đại bác kia sẽ dễ dàng bị phá hủy.
+.
+Xưa nay, cách hiệu quả nhất để khôi phục tinh thần binh sĩ chính là người chỉ huy phải xông pha đi đầu.
+.
+Miễn là người chỉ huy thể hiện sự dũng cảm không biết sợ hãi, binh lính sẽ không đánh mất ý chí chiến đấu.
+.
+Việc đứng ở hàng đầu và xông lên là con đường duy nhất còn lại để ngăn chặn sự sụp đổ tinh thần của đội quân tiên phong này.
+.
+Quả nhiên, ngay cả Simeon cũng không nghĩ rằng mình có thể chiến thắng quân đội của Vương quốc Trystovy với một cuộc tấn công hỗn loạn như thế này.
+.
+Nhưng nếu ít nhất ông có thể phá hủy được những khẩu đại bác kia bằng lựu đạn thì……
+.
+Hơn nữa, những khẩu đại bác đó sẽ còn là mối đe dọa lớn hơn khi quân chủ lực đến.
+.
+Rốt cuộc, số đại bác mà quân chủ lực sở hữu không quá mười khẩu, chỉ vỏn vẹn một nửa số của kẻ địch.
+.
+「Đừng ngừng chạy! Cứ coi như cái chết sẽ đến nếu các ngươi dừng lại!」
+.
+Simeon lao lên, nhanh nhẹn đến khó tin đối với một người đã có tuổi.
+.
+Binh lính thường có xu hướng nghĩ vậy khi xung quanh mình là vô số đồng đội trông có vẻ thiện chiến. Mặc dù vậy, điều đó đương nhiên chẳng thể đảm bảo rằng số phận sẽ bỏ qua họ.
+.
+「……Đúng là tướng tài, binh tinh. Nếu là ba năm về trước, e rằng ta đã phải chịu thua rồi.」
+.
+Vị tướng quân ấy thật sự dũng cảm và quyết đoán. Binh lính cũng hưởng ứng tinh thần của ông ta một cách mau lẹ.
+.
+Lão tướng tên Simeon đó đã thu phục lòng quân một cách sâu sắc.
+.
+Thế nhưng, đâu đó trong thâm tâm, Ramillies lại không khỏi cảm thấy thương cảm cho họ. Bởi lẽ, thứ đang chờ đợi họ là một sự vô lý vượt xa mọi tinh thần chiến đấu.
+.
+Dù vậy, phần lớn trái tim hắn lại tràn ngập niềm phấn khích trước thảm kịch sắp sửa giáng xuống.
+.
+「Súng phóng lựu, chuẩn bị khai hỏa!」
+.
+Baldr không thể tái tạo súng cối, nhưng cậu cũng vừa kịp hoàn thành việc sản xuất súng phóng lựu.
+.
+Dù vậy, loại lựu đạn họ sở hữu vẫn còn rất sơ khai. Họ chỉ vừa mới cải tiến được lớp vỏ từ sứ sang sắt, nên tầm bắn vẫn còn hạn chế.
+.
+Tầm bắn tối đa của chúng rơi vào khoảng 100 mét. Tuy nhiên, nếu xét đến việc tầm ném lựu đạn hiệu quả bằng sức người chỉ vỏn vẹn 20 mét, thì vũ khí này sẽ mang lại cho họ một lợi thế cực kỳ mạnh mẽ.
+.
+Hàng trăm quả lựu đạn đồng loạt phát nổ. Một mảnh đạn sắt đã xé toạc sườn của Simeon.
+.
+「Ự!」
+.
+Gương mặt Simeon méo mó vì cơn đau dữ dội, cảm giác như thể một chiếc móc sắt nung đỏ vừa đâm sâu vào cơ thể ông.
+.
+Chỉ trong vài giây, hàng trăm thương vong đã xuất hiện ở đội tiên phong. Điều đó khiến toàn quân dao động mạnh.
+.
+Mặc dù tính sát thương của lựu đạn không cao, nhưng chỉ một vết thương nhỏ cũng có thể ảnh hưởng lớn đến sức chiến đấu của một người lính.
+.
+Về cơ bản, mục tiêu chính của lựu đạn là gây thương tích cho đối phương chứ không phải tiêu diệt họ.
+.
+「Không được nao núng!」
+.
+Simeon vẫn tiếp tục lao về phía trước với một ý chí bất khuất không tưởng. Điều đó khiến người ta phải tự hỏi lão tướng này đã giấu giếm sức mạnh ấy ở đâu.
+.
+── Chỉ một chút nữa thôi.
+.
+Khoảng cách giữa ông và vị trí đặt pháo của kẻ địch đã được rút ngắn xuống chỉ còn chưa đầy 50 mét.
+.
+Nếu có thể rút ngắn thêm một chút nữa, ông sẽ có thể ném lựu đạn và phản công.
+.
+Dù tình thế có khắc nghiệt đến đâu, con người vẫn có thể tiếp tục nỗ lực nếu có hy vọng ngay trước mắt.
+.
+Kể cả có thua trận chiến này, chỉ cần phá hủy được những khẩu pháo đó thì với riêng Simeon, đó cũng đã là một chiến thắng vẻ vang rồi.
+.
+Với niềm tin ấy, Simeon tiếp tục lao lên. Cuối cùng ông cũng tiếp cận được vị trí đặt pháo trong phạm vi ba mươi mét với một khí thế kinh hồn.
+.
+「──Đạn ria, khai hỏa.」
+.
+「Khai hỏa──!」
+.
+Đạn ria, loại đạn từng được sử dụng để đàn áp cuộc nổi dậy Vendemiaire và trở thành tử thần trong Chiến tranh Napoleon. Đó là một loại đạn nổ phân mảnh sơ khai.
+.
+Bên trong nó chứa mười hai viên đạn nhỏ hơn, và khi bắn ra, các viên đạn sẽ tỏa rộng, hạ sát binh lính trên một diện tích lớn.
+.
+「Xạ thủ, khai hỏa!」
+.
+Sau khi dụ kẻ địch đến đủ gần và thời cơ đã chín muồi, những viên đạn súng trường được bắn ra. Simeon đã được giải thoát khỏi thế giới hiểm ác này mà không kịp nhận ra điều gì đã xảy đến.
+.
+Đây chính là khoảnh khắc thảm kịch hỏa lực tầm gần từng xảy ra tại Vương quốc Nedras một lần nữa tái diễn.
+.
+「Súng phóng lựu, khai hỏa!」
+.
+「Đạn ria, khẩn trương nạp lại!」
+.
+「Xạ thủ, gắn lưỡi lê! Xung phong ngay khi cuộc pháo kích kết thúc!」
+.
+Binh lính mất đi chỉ huy và phải phơi mình trước hỏa lực áp đảo mà một cơ thể bằng xương bằng thịt tuyệt đối không thể chống chọi. Tinh thần của họ đã hoàn toàn lung lay.
+.
+Nếu tiền tuyến bị đánh sập vào lúc này, ngay cả quân dự bị phía sau chưa hề hấn gì cũng sẽ tan rã theo.
+.
+Ramillies đã hoàn toàn nắm bắt được hơi thở của chiến trường.
+.
+Ba mươi nghìn quân tiên phong của Vương quốc Answerer tiến vào Đồng bằng Siracusa đã bị quân đội Vương quốc Trystovy tổng tấn công, hoàn toàn bị tiêu diệt mà không thể làm nên trò trống gì.
+.
+「Vẫn chưa tìm ra quân phục kích sao!?」
+.
+Isaac bực mình ra mặt, bởi chẳng có lấy một báo cáo nào từ đội bộ binh trinh sát về việc phát hiện ra quân phục kích.
+.
+Ngọn lửa bùng lên không ngừng nghỉ, tách biệt hoàn toàn lực lượng chủ lực khỏi đội tiên phong.
+.
+Gửi viện binh đến tiền tuyến cũng là điều bất khả thi khi ngọn lửa vẫn chưa được dập tắt.
+.
+Cuối cùng, nỗi lo của Isaac đã thành sự thật. Đội tiên phong vừa triển khai đội hình chiến đấu tại điểm tập kết đã bị kẻ địch tấn công phủ đầu. Tiếng pháo kích vang dội đến nhức óc.
+.
+「Chết tiệt! Bọn chúng đã ra tay rồi!」
+.
+Chia để trị là một binh pháp cũ rích.
+.
+Isaac không thể chấp nhận sự thật rằng mình lại hoàn toàn mắc bẫy một chiến thuật sáo rỗng đến thế.
+.
+Hắn trút mọi trách nhiệm của thất bại này lên đầu Cyril, chỉ huy tiểu đoàn bộ binh có nhiệm vụ trinh sát.
+.
+「Cyril đang làm cái quái gì vậy? Để quân phục kích lọt qua đã là một sai lầm lớn rồi, đến giờ vẫn không tìm ra chúng lại càng khiến mọi chuyện tồi tệ hơn gấp bội!」
+.
+Dù Isaac có giận dữ đến mấy, Gerhart và người của ông ta cũng chỉ là một đơn vị bí mật với số lượng ít ỏi. Vài nghìn lính phục kích mà quân của Isaac đang ráo riết tìm kiếm hoàn toàn không hề tồn tại.
+.
+Hơn nữa, ngọn lửa đã bùng cháy dữ dội. Hắn không thể gửi bất kỳ sự trợ giúp nào đến tiền tuyến được nữa.
+.
+Isaac, kẻ đang mơ về vinh quang chói lọi, không thể nào chấp nhận được sự thật nghiệt ngã này.
+.
+「Ta sẽ không cho phép bất cứ thất bại nào, Simeon. Vương quốc Answerer của chúng ta tuyệt đối không được phép nếm mùi thất bại.」
+.
+Isaac nghiến răng, trừng mắt nhìn lên bầu trời.
+.
+Hắn thấy những đốm lửa đỏ lập lòe nhảy múa, lách tách trên ngọn cây của khu rừng u tối.
+.
+Nếu những ngọn lửa hai bên đường rừng có thể tắt đi, hắn sẽ thúc quân tiến lên bất chấp phải dùng vũ lực.
+.
+Ngay lúc đó, Isaac chợt nhận ra một điều đáng kinh ngạc.
+.
+「Đội quân tình nguyện của Giáo hội Europa tình hình thế nào rồi?」
+.
+Giáo hội Europa đang hành quân về phía nam từ một con đường xa hơn về phía bắc Vương quốc Answerer, lẽ ra không bị ảnh hưởng bởi ngọn lửa này.
+.
+Nếu họ nhanh chóng, có thể phối hợp với quân tiên phong tạo thế gọng kìm, kẹp chặt quân đội Vương quốc Trystovy.
+.
+Đúng như Isaac dự đoán, năm mươi nghìn quân của Giáo hội dưới sự chỉ huy của Machiavelli sắp sửa đến nơi.
+.
+「Đám súc sinh vô thần kia!」
+.
+Machiavelli thề sẽ báo thù.
+.
+Sinh mạng của hàng vạn huynh đệ, những người đã đứng lên giải phóng Vương quốc Nedras, đã phải bỏ mạng vô ích trên đất khách quê người.
+.
+Bọn dị giáo đã hèn hạ bắt Vương quốc Nedras làm con tin, ép buộc quân đội nước này phản bội từ phía sau lưng. Đó là một hành vi tàn ác mà con người không thể nào tha thứ.
+.
+Rốt cuộc thì chúng chẳng thể nào chấp nhận công lý của Giáo hội, và thậm chí còn không có tư cách để nhận được lòng thương xót của Chúa.
+.
+Ông ta tin rằng đã đến lúc thực thi sự trừng phạt của Chúa.
+.
+「Giờ thì, hãy biết đến cơn thịnh nộ của Chúa đi. Hãy nhận ra rằng, ngay cả sự tồn tại của các ngươi trên thế giới này cũng là một tội lỗi khôn cùng!」
+.
+Chính Đức Giáo hoàng đã ban bố lệnh Thập tự chinh này.
+.
+Và cuối cùng, chính ngài còn cho phép phân phát thư mời lên thiên đàng──những lá giáo hoàng xá tội mà các đời giáo hoàng trước chưa từng ban hành.
+.
+Đối với các tín đồ Europa, chẳng có vinh dự hay phúc lành nào vĩ đại hơn thế.
+.
+Ngay cả khi tử trận, Chúa vẫn đảm bảo họ sẽ được đón về thiên đường.
+.
+Họ chẳng có lý do gì để sợ hãi cái chết.
+.
+Dường như quân đội Vương quốc Answerer đã bị chặn đứng bởi quân mai phục, nhưng vùng núi phía bắc họ đang hành quân là một dãy núi đá, nên có rất ít chỗ ẩn nấp. Kẻ địch cũng không thể dùng hỏa công.
+.
+Đây có lẽ cũng là phước lành của Chúa trời.
+.
+Machiavelli thẫn thờ bật cười, nhưng chẳng bao lâu sau, có thứ gì đó xé ngang bầu trời từ trại quân của Vương quốc Trystovy.
+.
+「Pháo ma thuật đã nhắm chuẩn.」
+.
+「Khai hỏa!」
+.
+Khẩu pháo được nâng lên một góc, nhắm thẳng vào mục tiêu cách xa 1500 mét. Đó là một khoảng cách vượt xa tầm bắn của những khẩu pháo đang biến quân đội Vương quốc Answerer thành thịt băm lúc này.
+.
+Pháo ma thuật là vũ khí mà Baldr đã coi là vũ khí thế hệ mới. Nó là một loại pháo mới lạ, kết hợp giữa ma thuật và khoa học.
+.
+Có vô vàn lý do khiến ma thuật không thể trở thành vũ khí chủ lực trong thế giới này, nhưng nhìn chung có ba lý do chính.
+.
+Thứ nhất, sức mạnh của ma thuật sẽ giảm sút nghiêm trọng tỉ lệ thuận với khoảng cách. Ví dụ, sức mạnh của một quả cầu lửa sẽ chỉ còn một phần mười so với ban đầu nếu nó được bắn xa một trăm mét.
+.
+Thứ hai, ngay cả những ma thuật được bắn đi xa sau bao công sức cũng sẽ bị Phép Giải Trừ Ma Thuật vô hiệu hóa, mà phép này chỉ tốn một phần mười mana để thi triển phép tấn công tương ứng.
+.
+Vì lý do này, việc tung ra một phép tấn công ma thuật từ xa có thể vượt qua Phép Giải Trừ Ma Thuật của đối phương đã trở nên vô cùng khó khăn.
+.
+Thứ ba, hiệu ứng của ma thuật không thể được tích trữ như điện năng.
+.
+Không thể dùng ma thuật một cách bền bỉ như máy móc, thứ vốn là một điều kiện cần cho cuộc cách mạng công nghiệp.
+.
+Nhưng Baldr nghĩ sẽ thật lãng phí nếu cứ để những khuyết điểm ấy mãi mãi là khuyết điểm.
+.
+Nếu khoảng cách không quá xa, thì độ suy giảm của ma lực có thể được duy trì ở mức tối thiểu.
+.
+Và từ ý tưởng đó đã phát triển nên phép ngụy trang quang học đang được dùng để che giấu khinh khí cầu hiện tại.
+.
+Và rồi có thêm một ý tưởng nữa. Liệu có thể dùng ma thuật để đẩy đạn pháo ra khỏi nòng không? Dựa trên ý tưởng ấy, khẩu pháo ma thuật này đã được phát triển.
+.
+Vũ khí sử dụng thuốc súng buộc phải có độ bền vững để chịu đựng sức công phá từ vụ nổ của chính nó.
+.
+Chính vì vũ khí đủ vững chãi đến mức không hề suy chuyển khi thuốc súng phát nổ, nên năng lượng của vụ nổ mới có thể tập trung vào một hướng duy nhất.
+.
+Do đó, vũ khí thuốc súng càng lớn thì càng nặng. Và giới hạn về độ bền vững sẽ quyết định cỡ nòng của nó.
+.
+Vậy sẽ ra sao nếu có thể bắn đạn pháo bằng ma thuật có khả năng kiểm soát hoàn toàn phương hướng?
+.
+Trong một cuộc thử nghiệm, viên đạn pháo được bắn ra bởi bốn pháp sư đã thực sự đạt đến tầm xa không tưởng: ba kilomet.
+.
+Tầm xa đó gần gấp năm lần tầm bắn tối đa 700 mét của các loại pháo đang được dùng hiện nay.
+.
+Sau đó, rất nhiều thử nghiệm đã được tiến hành. Sau khi xem xét đến sức hao tổn của các pháp sư và độ ổn định của đường đạn, pháo ma thuật cuối cùng đã thành hình như hiện tại.
+.
+Đó là một ý tưởng chỉ có thể đến từ Baldr, người có hiểu biết sâu rộng về khoa học.
+.
+Nếu nắm được nguyên lý, ngay cả Vương quốc Answerer cũng có thể bắt chước.
+.
+Dù vậy, họ sẽ không kịp chế tạo thứ vũ khí đó để sử dụng trong cuộc chiến này.
+.
+Vả lại, cũng chẳng ai biết liệu ở Vương quốc Answerer có người nào hiểu được nguyên lý này hay không.
+.
+Machiavelli tin rằng hắn vẫn còn đứng ngoài tầm bắn của pháo binh. Chính vào lúc ấy, những quả đạn từ các khẩu pháo ma thuật, lần đầu tiên được sử dụng trong thực chiến, đã trút xuống như mưa ngay trên đầu hắn.
+.
+「K-không thể nào……! Chỗ này vẫn còn quá xa mà!」
+.
+Phần lớn những viên đạn pháo, lao xuống với góc nhọn khoảng 70 độ, cắm phập vào sườn núi và chỉ tạo ra những đám mây bụi vô ích.
+.
+Thế nhưng, vài quả khác lại biến con người thành những đống thịt bầy nhầy gớm ghiếc, cứ như bị một chiếc búa khổng lồ giáng xuống nghiền nát.
+.
+Quả nhiên, tầm bắn 1500 mét là một cự ly vượt xa mọi lẽ thường của bất kỳ ai trong thế giới này.
+.
+Binh lính giáo hội từ trước tới giờ chỉ quen với tầm giao chiến vài chục mét của cung tên hay nỏ. Thế nên, việc họ rơi vào hoảng loạn cũng là điều khó tránh.
+.
+Ngay cả Machiavelli, một kẻ cuồng tín hạng nặng, cũng có lúc đầu óc trống rỗng trong giây lát.
+.
+「──Không ổn rồi!」
+.
+Machiavelli cuối cùng cũng đã thấu rõ tình hình.
+.
+Cự ly 1500 mét không còn an toàn nữa. Nói đúng hơn, họ đã nằm gọn trong tầm tấn công của kẻ địch.
+.
+Nói cách khác, hắn buộc phải đưa ra quyết định: rút lui hay tấn công.
+.
+Đương nhiên, lựa chọn rút lui hoàn toàn không tồn tại đối với Machiavelli vào lúc này.
+.
+Vậy thì hắn chỉ còn cách tấn công.
+.
+Bất kể phải trả giá bằng bao nhiêu hy sinh đi nữa.
+.
+「Cứ đứng chôn chân ở đây thì chỉ có nước chết một cách vô ích. Xung phong!」
+.
+「UOOOOOOOOOOOOOOOOOO!」
+.
+Một khi đã hạ quyết tâm, Machiavelli đưa ra quyết định vô cùng nhanh chóng.
+.
+Quân của hắn đồng loạt xông lên, bất chấp mọi thiệt hại.
+.
+Thế nhưng, vào lúc này, có lẽ hắn cũng đã đánh mất sự bình tĩnh của mình.
+.
+Sự mệt mỏi do đi bộ vượt qua Dãy núi Dyatlov vẫn chưa hoàn toàn hồi phục.
+.
+Hơn nữa, liệu một người lính trang bị đầy đủ có thể chịu đựng được việc chạy nước rút hết sức trong 1500 mét không?
+.
+Rốt cuộc, thể lực của họ đã tụt dốc nhanh chóng khi còn chưa chạy nổi một kilomet.
+.
+Quân đội giáo hội bắt đầu giảm tốc độ rõ rệt. Trong khi đó, những viên đạn pháo vẫn không ngừng trút xuống một cách tàn nhẫn.
+.
+Cuộc pháo kích từ ba mươi khẩu pháo đó không thể gây ra quá nhiều thiệt hại, nhưng áp lực tinh thần khi không biết bao giờ đến lượt mình bị trúng đạn đang bào mòn thể lực của binh lính một cách vô thức.
+.
+Mệnh lệnh vừa vô lý vừa đầy cảm xúc của Machiavelli, đáng ngạc nhiên thay, lại được đáp lại bằng những tiếng reo hò vang dội.
+.
+「Vinh quang cho thánh danh Europa!」
+.
+「Hỡi Thần Europa, xin hãy chứng giám trận chiến của chúng con!」
+.
+「Chúng con sẽ hoàn thành nghĩa vụ với Thần cho đến hơi thở cuối cùng!」
+.
+Thật may mắn khi các thành viên của đội quân này được tuyển chọn từ những tín đồ Europa dựa trên lòng mộ đạo thay vì kinh nghiệm thực chiến. Họ đang cố gắng vượt qua giới hạn thể lực bằng ý chí của mình.
+.
+「Hừ, chỉ có thế thì vẫn nằm trong tính toán.」
+.
+Hiện tượng ý chí vượt qua giới hạn thể lực không phải là chuyện hiếm trên chiến trường.
+.
+Ramillies, người đã sống sót qua vô số chiến trường và được mệnh danh là kẻ không biết chết, hiểu rõ điều đó hơn bất kỳ ai.
+.
+Tuy nhiên, ông ta cũng hoàn toàn nhận thức được rằng ngay cả sức mạnh đó cũng có giới hạn, rằng sức mạnh cá nhân không thể bù đắp cho sức mạnh tập thể.
+.
+Chắc chắn quân đội giáo hội là một mối đe dọa. Tinh thần không sợ chết của họ là điều mà không đội quân nào khác có thể bắt chước được.
+.
+Nhưng họ không phải là một đội quân.
+.
+Để thể hiện đủ sức mạnh của một tập thể, điều quan trọng không phải là niềm tin mù quáng, mà là sự huấn luyện và mối liên kết với đồng đội. Những yếu tố đó là không thể thiếu.
+.
+Nói tóm lại, binh lính giáo hội chỉ là một tập hợp những cá nhân liều lĩnh. Họ không thể nào hoạt động như một đơn vị quân đội.
+.
+Trong trường hợp đó, không có lý do gì để Ramillies phải sợ họ cả.
+.
+「Nạp đạn chùm! Thương binh, vào đội hình, giương thương lên! Xiên chết chúng rồi tiễn chúng về với vị Thần của chúng đi!」
+.
+Tiền quân của Vương quốc Answerer đã chấp nhận cái chết của Simeon và tan rã. Các khẩu pháo giờ đây chuyển mục tiêu sang quân đội giáo hội.
+.
+Kết hợp với pháo ma thuật, tổng cộng năm mươi khẩu pháo đang bắn đạn chùm. Ngoài ra còn có cả súng phóng lựu.
+.
+Khi khoảng cách cũng đã được rút ngắn, quân đội giáo hội đồng loạt hứng chịu một hỏa lực không thể so sánh được với trước đó.
+.
+So với đạn pháo thông thường, phạm vi sát thương của đạn chùm rộng hơn đáng kể.
+.
+Súng phóng lựu cũng vậy. Độ sát thương của chúng thấp, nhưng chúng lại là một thứ vũ khí đáng sợ, vượt qua cả đạn pháo trong việc gây thương tích cho kẻ địch.
+.
+Số người bị thương của quân đội giáo hội ngay lập tức tăng lên hơn 2000 người.
+.
+Nhưng ngay cả vậy, họ vẫn không dừng lại.
+.
+Họ bước qua xác đồng đội, vừa hét vang tên Europa vừa lao về phía trại của Vương quốc Trystovy.
+.
+Những tiếng nổ đinh tai lại một lần nữa vang lên. Những thứ từng là người giờ chỉ còn là những vệt máu đỏ trên mặt đất, văng tung tóe khắp nơi.
+.
+Thế nhưng, cảnh tượng tàn khốc đó vẫn không đủ để ngăn họ lại.
+.
+「Giết kẻ địch trước mắt! Kẻ nào sợ chết sẽ bị thần linh trừng phạt!」
+.
+Nếu là quân đội của Vương quốc Answerer, với thương vong lớn đến thế này, hẳn họ đã tháo chạy từ lâu. Vậy mà, cuối cùng thì đám quân giáo hội cũng đã lao đến được tận trại địch.
+.
+Đội thương binh hạ thấp trọng tâm, dồn toàn bộ sức nặng vào đốc giáo để nghênh đón những người lính giáo hội đang tràn tới như sóng dữ.
+.
+Nếu đón địch bằng một cú đâm, họ sẽ bị cuốn phăng bởi thế tấn công của chúng.
+.
+Họ giữ vững ngọn giáo, dùng bức tường giáo như một con đê chắn sóng để hãm lại đà tiến công của quân giáo hội.
+.
+「Lũ kẻ thù đáng nguyền rủa của thần linh! Hãy biết đến sức mạnh của thần!」
+.
+Bức tường giáo dần bị đẩy lùi bởi một áp lực kinh hoàng.
+.
+Trong số 50000 quân giáo hội, chỉ khoảng một nửa đã đến được chiến trường. Gần 5000 người trong số đó đã bị thương và rời khỏi trận chiến.
+.
+Dù vậy, họ vẫn tiếp tục xông lên, hệt như một trò chen lấn của trẻ con. Những người lính giáo hội phía sau không ngừng xô đẩy những kẻ đi đầu. Bức tường giáo sắp sửa vỡ tan. Đúng lúc đó,
+.
+「C-cái gì? Dầu?」
+.
+Dầu đổ như mưa từ trên trời, trút xuống đầu quân giáo hội.
+.
+Trên đường quay về, đội khinh khí cầu đã rải xuống số dầu dùng làm vật dằn.
+.
+Khi dầu bén lửa từ những vụ nổ lựu đạn, đám lính giáo hội đang chen chúc nhau liền rơi vào cảnh hỗn loạn tột độ.
+.
+Dù ý chí có mạnh mẽ đến đâu, dù đã vượt qua mệt mỏi như thế nào, họ vẫn sẽ cảm thấy nóng rát khi cơ thể bị lửa bao trùm.
+.
+Đó là phản xạ tự nhiên của cơ thể: lăn lộn trên mặt đất vì sức nóng khủng khiếp.
+.
+Và rồi ngọn lửa đó lại lan sang quần áo của đồng đội họ.
+.
+Đây chính là lý do một khoảng trống lớn được tạo ra giữa đội thương binh và đội tiên phong của địch bằng bức tường giáo.
+.
+Ramillies đã chờ đợi khoảnh khắc này.
+.
+「Xem nào, có lẽ đã đến lúc ra tay rồi nhỉ.」
+.
+「Ngài nói được câu đó kể cũng tài, trong khi nãy giờ ngài đã nóng lòng muốn xuất trận lắm rồi.」
+.
+Barnard mỉa mai nói với Ramillies, người đang tỏ ra hào hứng như thể sắp được vui chơi.
+.
+Lão tướng này dù đã có tuổi nhưng vẫn thật sung sức.
+.
+3000 kỵ binh dưới trướng Ramillies lao ra từ bên sườn đội thương binh để gặt đầu đám lính giáo hội. Barnard nhìn theo ông với ánh mắt bất lực.
+.
+Anh vẫn chưa cảm thấy mình có thể vượt qua được người sư phụ đó.
+.
+Cho dù tinh thần có cao đến đâu, cho dù được huấn luyện kỹ lưỡng thế nào, con người không được sinh ra để có thể chống lại một mối đe dọa từ bên sườn.
+.
+Hơn nữa, họ vẫn đang trong một trận chiến sinh tử với đội thương binh ở phía trước. Gần như toàn bộ lính giáo hội bị tấn công từ bên hông đều bị kỵ binh của Ramillies chém đầu mà không thể kháng cự.
+.
+「Không cần phải kết liễu chúng! Cứ thế xuyên qua, không được dừng lại, để chặn đứng đà tiến của chúng!」
+.
+Ý đồ của Ramillies rất đơn giản.
+.
+Lính giáo hội đã chiến đấu liên tục cho đến khi vượt xa giới hạn thể lực của mình.
+.
+Não bộ họ tràn ngập adrenaline, ép cơ thể phải liên tục tiến về phía trước.
+.
+Nếu đà tiến của họ bị chặn lại và sức mạnh tấn công suy yếu, sự mệt mỏi mà họ đã quên đi cho đến giờ sẽ bùng phát cùng một lúc.
+.
+Một khi họ nhận ra sự mệt mỏi của mình dù chỉ trong thoáng chốc, cơ thể họ sẽ không thể di chuyển được nữa, bất kể lòng tin của họ vào Chúa có mãnh liệt đến đâu.
+.
+Ramillies biết điều đó sau vô số lần vượt qua lằn ranh sinh tử.
+.
+「Hèn hạ làm sao. Đúng như ta nghĩ, lũ chó ghẻ phục tùng con thú đó chỉ biết chiến đấu theo kiểu này thôi!」
+.
+「Một con rối đã phó mặc hoàn toàn suy nghĩ của mình cho Chúa thì sẽ không hiểu được đâu.」
+.
+Machiavelli, thân mình đẫm máu từ những binh sĩ giáo hội bị giày xéo, bất lực đứng chặn đường Ramillies.
+.
+Machiavelli không hề cảm thấy sợ hãi dù đã chứng kiến cái kết bi thảm của đồng đội.
+.
+Điều hắn cảm nhận chỉ là sự căm phẫn tột độ đối với kẻ thù của Chúa.
+.
+Theo một nghĩa nào đó, đó có lẽ là trạng thái lý tưởng của một người lính phụng sự Chúa.
+.
+Nhưng dù đức tin của hắn có sâu đậm đến đâu, dù tinh thần chiến đấu cuồng tín của hắn có dồi dào thế nào, một kẻ nghiệp dư về chiến tranh cũng không thể thắng được một người lính chuyên nghiệp đã cống hiến toàn bộ con người mình cho chiến trận.
+.
+Chiến trường là một nơi như vậy.
+.
+「KIIIIIIIIIIIIIIH!」
+.
+Machiavelli hét lên một tiếng kỳ dị rồi giơ kiếm. Ramillies thản nhiên đâm kiếm vào trái tim không phòng bị của Machiavelli và bật cười.
+.
+「Đừng có coi thường chiến tranh quá, tên linh mục.」
+.
+Như một con rối bị cắt dây, *rầm*, cơ thể Machiavelli ngã xuống.
+.
+Điều này đã trở thành một tín hiệu. Sự cuồng loạn của lính giáo hội cuối cùng cũng đã đạt đến cực điểm.
+.
+Khi đội lính cầm thương bắt đầu tiến công, lính giáo hội thậm chí không còn sức kháng cự và dần bị dồn ép. Những kẻ kiệt sức bị bỏ lại phía sau liền bị lính cầm thương giết sạch.
+.
+Nhiều người thậm chí còn không đủ sức để bỏ chạy.
+.
+Sau cùng, lính giáo hội phải chịu gần 20.000 thương vong và rút lui về Dãy núi Dyatlov.
+.
+Khi cuộc hỗn chiến lắng xuống, Isaac cuối cùng cũng tiếp tục tiến quân đến Siracusa. Cảnh tượng đập vào mắt ông là đội tiền quân của mình đã bị tiêu diệt hoàn toàn, cùng với những lính giáo hội đang mất dần ý chí chiến đấu, chạy tán loạn hòng thoát thân.
+.
+Ngược lại, quân đội Vương quốc Trystovy dường như không hề chịu bất kỳ tổn thất đáng kể nào.
+.
+Thậm chí, pháo ma thuật còn chuyển mục tiêu sang Isaac và binh lính của ông ta, những kẻ vừa mới đặt chân đến chiến trường.
+.
+Theo tính toán, Isaac đã mất 30.000 quân từ đội tiền quân và 50.000 lính giáo hội, tổng cộng 80.000 người.
+.
+Ông tự hỏi liệu có thể giành chiến thắng với 70.000 quân còn lại hay không.
+.
+Nhưng trước hết, cái thứ vũ khí có thể bắn đạn pháo từ khoảng cách xa đến vậy rốt cuộc là cái quái gì?
+.
+Một khẩu pháo thông thường đã được coi là cực kỳ hiệu quả nếu có thể bắn xa 700 mét, trong khi tầm bắn thực tế chỉ khoảng 500 mét. Chẳng phải mọi loại pháo đều thế sao?
+.
+Thất bại bất ngờ, tấn công chớp nhoáng, vũ khí vô lý, đội quân phục kích bí ẩn—quá nhiều thứ dồn nén khiến não Isaac hoàn toàn ngừng hoạt động.
+.
+「Rút lui! Chúng ta sẽ tổ chức lại quân đội ngay bây giờ!」
+.
+Ông không hiểu gì cả.
+.
+Tại sao mọi chuyện lại thành ra thế này?
+.
+Ông chỉ muốn thoát khỏi thực tại khó hiểu này, ít nhất là ngay lúc này. Đó là suy nghĩ duy nhất ngự trị trong tâm trí Isaac.
+.
+Phần 2
+.
+Tại căn cứ dã chiến được dựng lên bên trong Dãy núi Dyatlov.
+.
+Sau khi tiếp nhận những binh sĩ dù bị thương vẫn cố gắng trở về, quân đội Vương quốc Đáp Lời bằng cách nào đó đã phục hồi được quân số lên khoảng 85.000 người.
+.
+Họ hoàn toàn không thể liên lạc với lực lượng giáo hội, mặc dù ước tính vẫn còn khoảng 20.000 đến 30.000 quân của họ đang an toàn.
+.
+Vấn đề là những khẩu đại bác mà giáo hội cung cấp cho họ đã hoàn toàn vô dụng trước loại đại bác kiểu mới của kẻ địch.
+.
+Suy nghĩ ban đầu rằng hai bên có hỏa lực ngang hàng đã là một tính toán sai lầm tai hại.
+.
+Cứ đà này, lựa chọn duy nhất sẽ là dồn hết lực vào một cuộc tổng tấn công đối đầu với kẻ thù.
+.
+Isaac cũng đã cân nhắc việc xây dựng doanh trại dã chiến để kéo dài giao tranh. Tuy nhiên, đó không phải là một phương án mà quân đội Vương quốc Đáp Lời có thể áp dụng, bởi lẽ họ phải duy trì tuyến đường tiếp tế xuyên qua Dãy núi Dyatlov.
+.
+Chưa kể, họ đã thất bại thảm hại trong trận mở màn. Chẳng có gì đảm bảo rằng Đại Công quốc Tenedora sẽ tiếp tục hợp tác từ giờ trở đi.
+.
+「Ít nhất thì mình cũng muốn liên lạc và phối hợp với giáo hội.」
+.
+Khí thế hăng hái của Isaac khi vừa mới xuất quân đã không còn một dấu vết. Ông đã hoàn toàn mất hết tự tin.
+.
+Ông đã phải cay đắng nhận ra rằng việc dùng một đội quân khổng lồ để nghiền nát quân đội Vương quốc Trystovy chỉ là một giấc mơ hão huyền.
+.
+Ông không thể nào yêu cầu thêm viện binh vào lúc này, sau khi đã được giao phó một đội quân lên đến 150.000 người.
+.
+Để giành chiến thắng với lực lượng hiện tại, cần phải chờ đợi những người bị thương hồi phục, và thực hiện mọi công tác chuẩn bị thật kỹ lưỡng trước khi hành động.
+.
+Ông phải quét sạch quân mai phục và tận dụng kỵ binh tối đa để yểm trợ bộ binh tiến công.
+.
+Để làm được điều đó, ông sẽ phải ra lệnh cho Đại Công quốc Tenedora cung cấp quân mã.
+.
+Suy tính đến đó, Isaac tự nhủ phải xua đi nỗi đau thất bại bằng một giấc ngủ yên bình.
+.
+Dù quân của ông đã kiệt quệ vì thất bại bất ngờ, họ vẫn là binh lính chuyên nghiệp.
+.
+Họ chia ba ca trực, đề phòng địch tập kích đêm và thiết lập vòng an ninh nghiêm ngặt.
+.
+Tuy nhiên, đúng như dự đoán, sự tập trung của binh lính sụt giảm khi đêm về khuya.
+.
+Trong khu đóng quân đã chìm vào giấc ngủ say, nhiều bóng đen lẩn khuất trong màn đêm chỉ lờ mờ ánh lửa canh gác.
+.
+Từ những điểm mù ẩn giữa các lều trại, những bóng người vụt ra và hạ gục lính gác đang ngáp ngủ. Từng người lính một bị hạ gục không kịp phát ra tiếng động.
+.
+Khu đóng quân này đã hoàn toàn bị quân đoàn thú nhân dưới sự chỉ huy của Baldr bao vây.
+.
+Baldr, sau khi đổ bộ tại Nergal, nhanh chóng di chuyển theo tuyến đường ngắn nhất, được Lagunitas dẫn lối – người am hiểu địa lý Vương quốc Nedras.
+.
+Vì hoạt động bí mật, họ ngủ ngày chạy đêm. Nhưng ngay cả với cuộc hành quân thần tốc ấy, quân đoàn thú nhân vẫn hành quân với tốc độ chẳng kém gì kỵ binh, xuyên qua Vương quốc Nedras.
+.
+Đó là một tốc độ thần sầu như thường lệ.
+.
+Ngay cả khi Vương quốc Đáp Lời có tai mắt trong Vương quốc Nedras, họ vẫn sẽ đến nơi trước cả khi tin tức kịp truyền về.
+.
+Khu đóng quân đương nhiên có hàng rào đơn sơ bảo vệ khỏi tấn công của kẻ thù. Các tháp canh đơn sơ được dựng lên, nhưng suy cho cùng, chúng cũng chỉ để canh chừng từ phía Vương quốc Trystovy.
+.
+Hơn nữa, thời điểm này lại cực kỳ tồi tệ.
+.
+Quân đội Vương quốc Đáp Lời đã tháo chạy tán loạn khỏi kẻ thù. Họ mệt mỏi cả về thể xác lẫn tinh thần. Vì thế, lúc này, họ đang trong trạng thái gần như tê liệt.
+.
+Nói cách khác, họ không hề có sự chuẩn bị về mặt tinh thần trước một cuộc tấn công.
+.
+「Đi thôi, Satsuki.」
+.
+「Cứ giao cho tôi nya.」
+.
+Một cơn gió lốc thổi qua màn đêm.
+.
+Cơn gió đó là một cơn gió tử thần, với độ sắc bén còn hơn cả gươm đao.
+.
+Hàng chục người ngã gục chỉ trong chớp mắt. Đến nước này, ngay cả binh lính đang lơ là nhất cũng nhận ra điều bất thường.
+.
+「Đ-ĐỊCH TẤN CÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔÔNG!」
+.
+「Không thể nào, làm sao... Đại Công quốc Tenedora đã phản bội chúng ta ư?」
+.
+Cuộc tập kích hoàn toàn bất ngờ từ Đại Công quốc Tenedora đã nhấn chìm quân đội Vương quốc Đáp Lời vào hỗn loạn tức thì.
+.
+Lẽ ra họ đã phải lường trước được cuộc tập kích này.
+.
+Baldr đã có chiến tích đổ bộ lên Ninliver và đánh úp, hạ gục thủ đô ngay sau lưng địch.
+.
+Thế nên họ cũng phải tính đến khả năng Baldr đang bày mưu tính kế gì đó từ phía Vương quốc Nedras.
+.
+Nhưng họ không thể làm vậy vì suy nghĩ chủ quan rằng Vương quốc Trystovy, vốn đang bị áp đảo quân số hoàn toàn, sẽ không đời nào chia quân ra.
+.
+Họ cũng cho rằng không đời nào Baldr lại vượt một chặng đường dài đến đây, xuyên qua không chỉ Vương quốc Nedras mà còn cả Đại Công quốc Tenedora.
+.
+Cái giá phải trả cho sự bất cẩn đó giờ đây đã quá đắt, đến mức không thể nào bù đắp nổi.
+.
+「Có chuyện gì vậy-!」
+.
+Isaac vì quá mệt mỏi mà ngủ say. Nhưng không hổ danh là một vị tướng, ngay khi nghe tiếng la hét, ông lập tức bật dậy.
+.
+「Là một cuộc tập kích đêm. Chúng thần đã thấy bóng dáng thú nhân.」
+.
+「Đội canh gác đã làm cái quái gì vậy-!」
+.
+Tập kích đêm vốn là sở trường của thú nhân.
+.
+Cho dù binh lính có sa sút tinh thần vì bại trận, cũng không đời nào họ lại chểnh mảng đến mức để bị tập kích ngay trước mũi như vậy.
+.
+Isaac tự tin rằng mình đã làm tất cả những gì cần làm.
+.
+「Đội canh gác đã phản ứng chậm vì cuộc tấn công đến từ phía Tenedora.」
+.
+「Chẳng lẽ... Tenedora đã phản bội chúng ta?」
+.
+Isaac không hề hay biết về tốc độ di chuyển phi thường của thú nhân, cũng như việc họ chỉ hành quân vào ban đêm.
+.
+Theo một nghĩa nào đó, việc ông nghi ngờ có sự nhúng tay của Đại Công quốc Tenedora là điều hoàn toàn tự nhiên.
+.
+「Quân số của chúng là bao nhiêu?」
+.
+「Thần không rõ. Tuy nhiên, thần tin rằng quân số của chúng không hề đông đảo.」
+.
+Viên phụ tá nói vậy vì cách tiếp cận của kẻ địch quá đỗi im ắng.
+.
+Baldr và binh lính của cậu đã cố tình không dùng ngựa để đảm bảo tính bí mật.
+.
+Đó là một chiến thuật chỉ có thể thực hiện được nhờ vào thể lực và sự nhanh nhẹn của thú nhân.
+.
+「Ra lệnh cho các pháp sư kích hoạt phép thuật ánh sáng! Chúng ta sẽ xoay chuyển tình thế!」
+.
+Isaac lấy lại bình tĩnh khi nghe rằng quân số của địch không đông.
+.
+Đây là nơi đóng quân của một đại quân 85.000 người.
+.
+Đối phó với một cuộc tập kích đêm tuy phiền phức, nhưng thiệt hại sẽ không quá lớn nếu họ không mắc sai lầm khi ứng phó.
+.
+──Dù vậy, đó là trong trường hợp đây là một cuộc tập kích đêm của một đội quân thông thường.
+.
+Baldr đang chỉ huy 5.000 thú nhân tinh nhuệ. Hơn nữa, các phó chỉ huy của cậu là Gitze, Tổng thanh tra Kỵ binh quân đội Đế quốc Nordland, và Lagunitas, Đại tướng mới của quân đội Vương quốc Nedras.
+.
+Và trên hết, còn có hai chủ nhân của King's Gate, những người đủ sức địch lại hàng ngàn quân.
+.
+Đây hoàn toàn không phải là một đội quân nhỏ bé.
+.
+Đúng hơn, nó còn khó nhằn hơn cả một cuộc tấn công của hàng vạn quân.
+.
+Trước cả khi Isaac kịp nhận ra sự thật đó, quân đội Vương quốc Đáp Lời đã bị nanh vuốt của quân đoàn thú nhân xé nát.
+.
+「Trời đất ơi...」
+.
+Đôi mắt Lagunitas sáng lên như một cậu bé lần đầu tiên thấy Baldr chiến đấu trên sa trường.
+.
+Tốc độ, khả năng kiểm soát cơ thể, những chuyển động không chút thừa thãi, kỹ thuật hô hấp để duy trì sức mạnh Cổng Vua ở mức vừa đủ.
+.
+Tất cả những điều đó đều là thứ mà một người chỉ biết dựa vào sức mạnh thể chất như ông không tài nào bắt chước nổi.
+.
+Vậy ra đây là sức mạnh của người đã chiến thắng con quái vật đó──Mikhail Kalashnikov.
+.
+Ngay cả Lagunitas cũng là người từng chỉ huy đội quân thú nhân ít ỏi hơn đáng kể, tiến hành chiến tranh du kích, xuất quỷ nhập thần. Điều đó đã mang lại cho ông biệt danh Huyễn Ảnh Lagunitas.
+.
+Nếu đối thủ là binh lính thông thường của Vương quốc Đáp Lời, ông tự tin rằng mình sẽ không thua dù phải đối mặt với cả trăm người cùng lúc.
+.
+Tuy nhiên, ông không cảm thấy mình có thể đứng vững dù chỉ một phút trước Baldr đó.
+.
+Trước hết, tốc độ và phản xạ của họ quá khác biệt.
+.
+Ông thậm chí còn cảm thấy thật vô lý khi dường như chỉ mình Baldr đang di chuyển trong một dòng thời gian khác biệt hoàn toàn.
+.
+「Thú vương của chúng ta thật uy nghiêm.」
+.
+Lagunitas bắt đầu xông lên, lòng kính trọng và trung thành với Baldr lại được củng cố.
+.
+Ông phải lập được chiến công lớn hơn nữa. Lòng trung thành của ông với Baldr không cho phép điều gì khác.
+.
+「Chết đi, vì danh dự dâng lên đức vua của tôi.」
+.
+Gần ba phút trôi qua trước khi Isaac nhận ra tình hình đã khác với báo cáo ông nhận được.
+.
+Các đơn vị đang nghỉ ngơi đã triển khai để nghênh địch. Tuy nhiên, không có dấu hiệu nào cho thấy trận chiến dịu đi. Ngược lại, nó còn đang gia tăng cấp độ.
+.
+Nếu quân tấn công có số lượng ít ── chỉ vài trăm du kích, thì chúng đã phải rút lui khi yếu tố bất ngờ không còn hiệu nghiệm.
+.
+Thực tế, một cuộc đột kích đã được xem là đủ thành công nếu gây ra được một mức độ thiệt hại nhất định. Đó không phải là trận chiến quyết định để phân định thắng bại của cả cuộc chiến.
+.
+Thay vào đó, nỗi lo của Isaac là quân đội Vương quốc Trystovy có thể lợi dụng sự hỗn loạn này để hành quân đến đây từ Siracusa.
+.
+「Chắc chắn cuộc tấn công bất ngờ đến từ hướng Tenedora chứ?」
+.
+「Số lượng của chúng cũng nhiều hơn dự kiến... dường như có đến vài ngàn tên, thưa ngài.」
+.
+「Một con số... khó hiểu...」
+.
+Sau khi đơn vị pháp sư kích hoạt ma pháp ánh sáng lên trời, tình hình cuối cùng cũng trở nên rõ ràng hơn.
+.
+Mắt Isaac mở to kinh ngạc trước những thông tin đang dồn dập truyền đến.
+.
+「Cậu nói thương vong của chúng ta đã hơn mười ngàn rồi sao!?」
+.
+Hắn còn có thể hiểu được nếu đó là do binh lính của mình tự giết lẫn nhau trong hỗn loạn.
+.
+Thế nhưng, không hề có chuyện đó. Cũng chẳng có đại bác hay súng ống. Vậy làm thế quái nào mà thương vong lại có thể lớn đến nhường này?
+.
+「Việc này… có người nói chỉ cần một làn gió nhẹ thổi qua là đã gục ngã…」
+.
+Viên phụ tá cũng bối rối, tầm hiểu biết của anh ta không thể theo kịp tình hình.
+.
+Trên thực tế, thương vong đã không dừng lại ở con số 10.000 nữa. Thậm chí đã gần chạm mốc 20.000. Ngoại trừ khu vực xung quanh tổng hành dinh được các pháp sư và pháo thủ bảo vệ vững chắc, quân đội Vương quốc Đáp Lời đang dần mất đi khả năng chống cự có tổ chức trước kẻ thù.
+.
+「Cái quái gì, rốt cuộc chuyện quái gì đang xảy ra ở ngoài kia!」
+.
+Hắn không thể tin rằng 10.000 quân của Vương quốc Đáp Lời lại có thể bị nghiền nát chỉ với một cuộc tập kích đêm.
+.
+Isaac run rẩy vì sợ hãi trước những gì hắn tưởng tượng ra.
+.
+Nếu sự thật đúng là như vậy, thì chức vị, tham vọng, vinh quang, tất cả mọi thứ của hắn sẽ đổ sông đổ bể.
+.
+Isaac không hề hay biết, nhưng ngay lúc này đây, hắn cũng đang nếm trải nỗi tuyệt vọng của sự hủy diệt mà đối thủ của hắn, Boris, từng cảm thấy.
+.
+(Không… không không không không không!)
+.
+Thất bại ngay khi vinh quang đang ở trong tầm tay đau đớn hơn bội phần so với việc từ bỏ từ ban đầu.
+.
+Hắn đã nếm mùi thất bại thảm hại dưới tay Ramillies, một thất bại đủ để khiến nhà vua phải cân nhắc trừng phạt hắn. Nếu hắn cũng bị đánh bại trong cuộc tấn công đêm nay và không thể cứu vãn được nữa, hắn sẽ không chỉ bị giáng chức, mà còn có thể bị xử tử.
+.
+Thứ quỷ quái gì thế này. Hắn tuyệt đối sẽ không chấp nhận một cái chết nhục nhã ở nơi đây!
+.
+「Vẫn chưa có thông tin gì về kẻ địch sao!?」
+.
+Thông tin mới nhất đúng lúc đó được truyền đến tai Isaac.
+.
+「Kẻ địch là toàn bộ quân đoàn thú nhân! Quân số của chúng khoảng 5000! Chỉ huy của chúng không ai khác chính là Vua Baldr!」
+.
+「Ngươi nói gì-!」
+.
+Có câu nói rằng nơi đâu có ánh sáng, nơi đó ắt có bóng tối. Nhưng với Isaac lúc này, mọi chuyện dường như đảo ngược. Cảm xúc hắn đang dâng trào giờ đây là niềm hân hoan tột độ.
+.
+Hắn cảm thấy như cơ hội lật ngược ván cờ chỉ trong tích tắc vừa rơi xuống ngay trước mắt mình.
+.
+Mặc kệ bao nhiêu binh lính đã bỏ mạng, Isaac vẫn sẽ được phong thành anh hùng, chỉ cần hắn diệt được Baldr, dù chỉ là một mình Baldr.
+.
+「Hãy lôi cổ con thú đó đến trước mặt ta! Dùng pháp sư hay pháo thủ mà nã tới tấp cho nó chết! Ta không cần biết các ngươi làm cách nào!」
+.
+Trong mắt hắn, hoàn toàn không mảy may nhận ra rằng mình đang đưa ra một yêu cầu vô lý cho binh lính.
+.
+「Rốt cuộc chúng cũng hành động rồi.」
+.
+「Chúng chẳng giỏi giang chút nào nya. So với thế này, lão già Olten bên công quốc còn đáng gờm hơn nhiều nya.」
+.
+Ngay cả Baldr và Satsuki cũng thấy rõ binh lính của Vương quốc Đáp Lời đang tìm cách gài bẫy họ.
+.
+Động thái của địch tố cáo chúng đã nhận ra ngọn gió tử thần kia chính là Baldr.
+.
+Dù vậy, sức mạnh của Vương Môn không hề tầm thường đến mức chủ nhân của nó có thể dễ dàng bị gài bẫy chỉ vì đã lộ thân phận.
+.
+Trái lại, vì các đợt tấn công của chúng càng tập trung vào Baldr, thiệt hại chúng phải gánh chịu lại càng lan rộng.
+.
+「Tên chỉ huy chắc mẩm rằng sinh mạng quân lính có bao nhiêu cũng chẳng là gì.」
+.
+Baldr sẽ không phản đối chính sách hy sinh số ít để cứu số đông. Nhưng hắn lại dùng binh lính của mình như những con tốt thí, đơn thuần vì tham vọng cá nhân.
+.
+「Thật ghê tởm.」
+.
+Đối với thứ đối thủ này, chỉ có một cách: đánh tan tác chúng cho đến khi không còn mảy may hy vọng.
+.
+「Baldr, cậu đang làm cái mặt đáng sợ đó nya.」
+.
+「Cậu không thích tôi thế này à?」
+.
+「Tớ thích lắm nya!」
+.
+Có vẻ như Satsuki cũng ghê tởm Isaac không kém.
+.
+Dù vậy, Satsuki cũng đã trưởng thành thực sự. Cô bé dám bạo dạn tỏ tình với Baldr ngay giữa trận chiến khốc liệt này.
+.
+Nếu Sakuya ở đây, cô nàng hẳn sẽ hoang mang 「Đ-đây thực sự là Satsuki sao?」 và không thể tin vào mắt mình.
+.
+Isaac đã nhầm.
+.
+Hắn không hề hiểu bản chất của Vương Môn từ tận gốc rễ.
+.
+Đó không phải con người, mà là một thảm họa.
+.
+Không có thánh tích để phong ấn Vương Môn, hắn chỉ có thể chờ thảm họa qua đi.
+.
+Trớ trêu thay, thánh tích quý giá phong ấn Vương Môn lại đang nằm trong tay đội quân giáo hội dưới trướng Machiavelli.
+.
+Baldr với tay nhấc khối thuốc nổ khổng lồ đang lủng lẳng bên hông.
+.
+Nó nặng khoảng 12 kilogram. Người thường khó lòng nhấc nổi.
+.
+Baldr thản nhiên tung hứng nó như một túi đậu, rồi ném vút nó lên trời cao.
+.
+「NHẬN LẤY NÀYYYYYYYYYYYY!」
+.
+Khối thuốc nổ vẽ một đường vòng cung trên không, rồi nổ tung dữ dội, xé toạc hàng ngũ xạ thủ đang nấp sau các binh sĩ khác để mai phục cậu.
+.
+Phi lý thay, cơ thể của Baldr đã là một vũ khí ném, mạnh hơn cả đại bác hay ma pháo.
+.
+「Tuyệt vời quá nya. Lại là một kỷ lục mới nya.」
+.
+Satsuki tròn mắt nhìn Baldr. Lập tức, cô bé cũng tràn đầy động lực.
+.
+「Unyah!」
+.
+Thể lực yếu hơn Baldr, cô bé lấy đà chạy, dùng lực quán tính để bù đắp cho cú ném.
+.
+Cảnh tượng Satsuki nhỏ bé ném một khối thuốc nổ khổng lồ vút bay như một mũi tên trông thật siêu thực.
+.
+Dĩ nhiên, những kẻ bị nhắm đến sao có thể chịu đựng nổi?
+.
+「Từ đâu? Thứ đó rốt cuộc từ đâu bay tới?」
+.
+「Là từ đại bác à? Đừng nói là quân đội Vương quốc Trystovy đã áp sát tới đây rồi sao?」
+.
+Thông thường, đạn đại bác chỉ có thể bắn ra từ đại bác.
+.
+Sẽ không một ai nghĩ rằng đạn đại bác lại bị con người ném đi dễ dàng như ném sỏi.
+.
+Khi đợt tấn công thứ hai và thứ ba giáng xuống, các pháp sư và xạ thủ dưới quyền tổng hành dinh trực tiếp chỉ huy, những kẻ vốn dĩ vẫn giữ được bình tĩnh và trật tự, cũng không khỏi hoảng loạn.
+.
+「Bình tĩnh! Tất cả bình tĩnh lại! Kể cả khi kẻ địch có đại bác, chúng không có nhiều đâu! Bộ binh sẽ nghiền nát chúng ngay lập tức!」
+.
+Trong mắt Isaac, kể cả khi địch có đại bác đi chăng nữa, thì nhiều nhất cũng chỉ hai khẩu mà thôi.
+.
+Hắn không biết chúng làm cách nào mang được tới đây, nhưng binh lính của hắn chắc chắn sẽ trấn áp được ngay.
+.
+「──Thưa ngài!」
+.
+「Có chuyện gì? Đã tìm ra tung tích của mấy khẩu đại bác chưa?」
+.
+「Đó không phải đại bác! Chúng là do Vua Baldr và một cô gái khác ném đi bằng chính sức lực của mình!」
+.
+「Cậu đang nói cái gì thế?」
+.
+Isaac cần một lúc mới có thể hiểu được ý nghĩa của những lời đó.
+.
+Viên sĩ quan phụ tá báo cáo, dường như chính anh ta cũng hiểu rõ lời mình vừa nói hoang đường đến mức nào.
+.
+「Có thể khó tin nhưng đó là sự thật! Hơn một nửa bộ binh đã bị đánh tan tác, bỏ chạy tán loạn! Không thể nào ngăn họ lại được nữa rồi.」
+.
+Hơn 40.000 quân trong tổng số 85.000 binh lính của Vương quốc Answerer đã mất đi khả năng chiến đấu.
+.
+"Không thể nào..." Isaac gần như thốt lên lời đó, trước khi một quả thuốc nổ rơi xuống ngay cạnh hắn.
+.
+「Uwah!」
+.
+Isaac bị sóng xung kích từ vụ nổ hất văng về phía sau.
+.
+Khi hắn gượng dậy, thứ Isaac nhìn thấy là viên sĩ quan phụ tá đã chết, nửa dưới thân mình bị thổi bay.
+.
+「Hết rồi!」
+.
+Vài binh lính chứng kiến cảnh Isaac bị vụ nổ thổi bay đã mất hết ý chí chiến đấu và tháo chạy vào rừng.
+.
+Một khi sự sụp đổ đã bắt đầu, không còn cách nào có thể ngăn lại được nữa.
+.
+「Dừng lại! Tôi chưa chết!」
+.
+Dù Isaac có gào thét đến đâu, với tư cách một chỉ huy, hắn không thể nào kiềm chế được số quân lính đã tuột khỏi tầm kiểm soát.
+.
+「Đừng chạy! Các anh sẽ có được bất cứ phần thưởng nào mình muốn chỉ cần giết được Vua Baldr!」
+.
+「──Hou, vậy sao chính ngài không thử tự mình chiến đấu một chút vì cái gọi là 'phần thưởng' đó?」
+.
+Isaac giật nảy mình, sống lưng run rẩy.
+.
+Chân hắn run rẩy. Mồ hôi lạnh túa ra khắp người, từng giọt lớn nhỏ thi nhau rơi xuống đất.
+.
+Hắn không muốn quay lại.
+.
+Bởi hắn biết rằng nếu quay lại, những điều hắn không muốn thừa nhận sẽ trở thành sự thật.
+.
+「Sao thế? Ngài muốn được ban thưởng mà, phải không?」
+.
+Bỏ chạy ư? Liệu có thoát được không? Đầu hàng ư? Nực cười làm sao. Nếu làm vậy, không chỉ một mình hắn, mà cả gia đình hắn cũng sẽ gặp nguy hiểm.
+.
+──Chỉ còn cách giết hắn. Không phải vấn đề có làm được hay không. Lựa chọn duy nhất của hắn là phải tự tay tiêu diệt tên nghịch thần này.
+.
+「Hỡi Thần linh! Xin hãy ban cho con sự bảo hộ của Người!」
+.
+Isaac mơ tưởng mình sẽ nhận được sự bảo hộ thần thánh một cách kỳ diệu và đánh bại con rồng như người anh hùng trong truyện. Đoạn, hắn quay người lại, tay nắm chặt thanh kiếm.
+.
+Ở đó, hắn thấy chính Baldr đang đứng ung dung.
+.
+「Ngài nghĩ rằng thần linh sẽ đứng về phía một kẻ bỏ rơi thuộc hạ của mình sao?」
+.
+Trong những trường hợp vô cùng hiếm hoi, một anh hùng dường như được thần linh ưu ái sẽ xuất hiện.
+.
+Tuy nhiên, đó là điều mà một vị thần chỉ làm tùy hứng, sau khi kẻ đó đã cố gắng hết sức, dùng cạn kiệt mọi thứ mình có.
+.
+Một kẻ không thể lay động trái tim của thần linh sẽ không bao giờ được ban phước lành kỳ diệu.
+.
+「Thật đáng tiếc. Gánh nặng của một anh hùng là quá sức đối với ngài.」
+.
+「Guhah!」
+.
+Một cơn đau bỏng rát chạy dọc qua bụng Isaac trước cả khi hắn kịp bước lên một bước.
+.
+Chuyện này không thể xảy ra được.
+.
+Hắn sẽ trở thành một anh hùng. Hắn là người sẽ gánh vác quân đội của Vương quốc Answerer trong tương lai.
+.
+Không thể nào hắn lại có thể chết ở đây được.
+.
+Đây chắc hẳn là một giấc mơ... một cơn ác mộng mà hắn đang thấy do quá mệt mỏi từ trận chiến...
+.
+Ngay cả đến giây phút cuối cùng vẫn không thể chấp nhận thực tại, Isaac biến mất giữa khói lửa chiến trường, giống hệt đối thủ Boris của hắn, dù chỉ chậm hơn chút đỉnh.
+.
+Dù quân lính của mình đã cho rằng hắn đã bỏ mạng, cái chết đích thực của Isaac đồng nghĩa với việc giờ đây không còn ai có thể dập tắt sự hỗn loạn này.
+.
+Quân đội Vương quốc Answerer hỗn loạn tháo chạy. Hàng vạn quân đã thương vong trong trận tập kích đêm này.
+.
+Số quân còn sót lại cũng tháo chạy khỏi dãy núi Dyatlov. Họ không còn giữ được đội hình chiến đấu nữa.
+.
+Nghe tin này, binh lính của Giáo hội Europa cũng nhận thấy không thể tự mình xâm lược Trystovy và bắt đầu rút quân.
+.
+Cuộc đại tấn công chưa từng thấy mà Vương quốc Answerer và Giáo hội Europa đã phát động, đặt cược cả thanh danh, đã kết thúc trong một thất bại thảm hại.
+.
+Phần 3
+.
+Số quân Vương quốc Answerer thiệt hại trong trận chiến Siracusa rốt cuộc lên đến 50.000, bằng một nửa quân số ban đầu của họ.
+.
+Đó là bởi vì những thương binh nặng không đủ sức vượt qua dãy núi Dyatlov để trở về nước.
+.
+Đó là một tổn thất to lớn mà Vương quốc Answerer chưa từng gánh chịu dù chỉ một lần kể từ khi lập quốc.
+.
+Tuy nhiên, đối với Vương quốc Answerer, tổn thất này không hề chí mạng.
+.
+Ngay cả trận chiến Angelholm hay trận chiến trên biển Galeares, nếu những thất bại đó xảy ra độc lập, Vương quốc Answerer vẫn có đủ sức mạnh dự bị để vực dậy dù bao nhiêu lần chăng nữa.
+.
+Nhưng câu chuyện lại khác khi cả ba thất bại này ập đến cùng lúc. Ngay cả đối với một siêu cường như Vương quốc Answerer, việc thành lập một đội quân viễn chinh với quy mô 100.000 người hoàn toàn không hề dễ dàng.
+.
+Hơn nữa, việc họ đánh mất hoàn toàn quyền kiểm soát Biển Galeares là một đòn chí mạng.
+.
+Do đó, Vương quốc Answerer buộc phải bố trí một lượng binh lực đáng kể dọc theo bờ biển để đề phòng kẻ địch tiến hành chiến dịch đổ bộ.
+.
+Vừa phải cảnh giác với Vương quốc Nedras, vừa phải điều động một lượng quân tương đương đến Nordland và Trystovy trong tình thế đó là điều bất khả thi ngay cả đối với Vương quốc Answerer.
+.
+Đây là lý do tại sao Baldr đã lên kế hoạch phát động cả ba trận chiến gần như cùng một lúc.
+.
+Và rồi, sự thật rằng Vương quốc Answerer đã bị đánh bại đồng thời trong ba trận chiến đã gây chấn động đến tất cả các quốc gia trên lục địa này, không trừ một ai.
+.
+「──Công sức của chúng ta đổ sông đổ bể rồi.」
+.
+「Dù vậy, chúng ta không thể làm ngơ chuyện này được.」
+.
+Welkin gật đầu một cách không mấy hài lòng.
+.
+Ông đã tuyên bố thoái vị để củng cố quyền lực của nhà vua và loại bỏ những ung nhọt trong quốc gia cùng với bản thân mình.
+.
+Và rồi, để đất nước này không bị đẩy ra chiến trường tuyến đầu trong cuộc chiến chống lại Vương quốc Answerer nguy hiểm, ông đã lên kế hoạch để quốc gia này không thực sự tham chiến cho đến khi lễ đăng quang của Richard diễn ra. Đó là kế hoạch ban đầu của ông.
+.
+「Thật không ngờ Vương quốc Answerer lại bị đánh bại nặng nề đến vậy mà không thể xoay chuyển tình thế……」
+.
+Vương quốc Answerer là một gã khổng lồ. Nó có đủ sức mạnh để nhanh chóng lật ngược một thất bại đơn lẻ.
+.
+Đó là lý do tại sao, dù cảm thấy có lỗi với Baldr, ông vẫn định sẽ quan sát tình hình từ xa trước. Trong trường hợp xấu nhất, ông có thể đích thân chịu trách nhiệm cho quyết định đó. Nhờ vậy, danh tiếng của Richard trước Vương quốc Trystovy và Vương quốc Answerer sẽ được vẹn toàn.
+.
+Chiến thắng vĩ đại này đã hoàn toàn phá tan kế hoạch đó.
+.
+「Thất bại này, dù thế nào đi chăng nữa, cũng thật là...」
+.
+「Ừm, ngay cả đối với Vương quốc Answerer, cũng khó lòng bù đắp được cho thất bại này. Điều quan trọng nhất không phải là liệu họ có thực sự làm được hay không, mà là rất nhiều quốc gia sẽ nghĩ rằng họ không thể.」
+.
+Hiện tại, những quốc gia trực tiếp tham chiến chống lại Vương quốc Answerer chỉ bao gồm Vương quốc Trystovy, Vương quốc Sanjuan, Vương quốc Majorca, Đế quốc Nordland, Vương quốc Gartlake và Vương quốc Horntbeck.
+.
+Tuy nhiên, các quốc gia đang giữ thái độ trung lập chắc chắn sẽ rục rịch hành động để đứng về phe chiến thắng.
+.
+Ngay cả Vương quốc Mauricia cũng sẽ không là ngoại lệ.
+.
+Các quốc gia trung lập chỉ đơn giản là đi theo con đường an toàn vì chưa rõ bên nào sẽ thắng thế. Nhưng một khi thời khắc phải đứng về phe chiến thắng tới, họ sẽ không ngần ngại mà chọn lựa một cách lạnh lùng.
+.
+「Mattis, chúng ta có thể huy động được bao nhiêu quân?」
+.
+Mattis, người đã được đề nghị không chính thức giữ chức Bộ trưởng Quân đội trong chính quyền tương lai của Richard, liền tức khắc đáp lời Welkin.
+.
+「Ba vạn quân đã sẵn sàng chiến đấu bất cứ lúc nào. Nếu cần thiết, có thể bổ sung thêm ba vạn nữa.」
+.
+「Ừm, vậy thì kể từ giờ phút này, Vương quốc Mauricia của ta sẽ tuyên chiến với Vương quốc Answerer và xuất quân. Mattis, hãy nắm quyền chỉ huy quân đội.」
+.
+「Thần tuân lệnh bệ hạ!」
+.
+「Cậu ta lần nào cũng vượt quá dự liệu của ta. Vậy thì ít nhất, hãy để ta hớt lấy phần ngon.」
+.
+Một bữa tiệc thịnh soạn với đầy sơn hào hải vị đã được bày sẵn. Vậy thì làm sao ông có thể đứng ngoài, khi không biết liệu sau này có còn cơ hội nào như thế này nữa hay không.
+.
+Vương quốc Mauricia, vốn vẫn án binh bất động cho đến tận bây giờ, cuối cùng đã bước lên vũ đài rộng lớn của chiến tranh.
+.
+Vương quốc Mauricia không phải là quốc gia duy nhất quyết định tham gia vào cuộc tổng chiến.
+.
+「Xin hãy chuyển bức thư này đến Onee-sama.」
+.
+Margaret trao một lá thư cho người vệ binh hoàng gia đang hộ tống cô.
+.
+「Thưa điện hạ, ý ngài là *Onee-sama*...」
+.
+「Dĩ nhiên là Onee-sama Rachel rồi! Vị Vương phi thứ hai của Vua Trystovy! Vận mệnh quốc gia đang ngàn cân treo sợi tóc đấy! Nhanh lên!」
+.
+「V-vâng thưa điện hạ──!」
+.
+Margaret ngả người ra ghế sofa và thở dài thườn thượt.
+.
+「May mà cuối cùng nhạc phụ cũng đã hạ quyết tâm.」
+.
+Margaret, người đã kết hôn với thái tử của Vương quốc Haurelia, đã đối mặt không ít khó khăn với hoàng gia. Họ vốn rất ngần ngại ra tay tương trợ Baldr vì e ngại hậu quả của cuộc chiến.
+.
+Hoàng gia đó cuối cùng đã quyết định gia nhập Đại Đồng Minh sau trận đại bại của Vương quốc Answerer vừa rồi.
+.
+Trong Chiến tranh Antrim, Vương quốc Haurelia đã mất đi binh lính, tiền bạc và một số lãnh thổ.
+.
+Nếu họ mất thêm bất cứ thứ gì nữa, có lẽ lần này quốc gia sẽ khó lòng gượng dậy nổi.
+.
+Đó là lý do tại sao việc đứng về phe kẻ thắng cuộc là điều tối cần thiết. Đây là một vấn đề ở một cấp độ hoàn toàn khác so với việc có hay không có niềm tin vào tín ngưỡng Europa.
+.
+Về phần Margaret, với vị thế của mình, lựa chọn duy nhất của cô là chung tay với hai người chị gái và ủng hộ Đại Đồng Minh.
+.
+Cô biết rằng những người chồng mà hai người phụ nữ mạnh mẽ ấy đã chọn không thể nào thất bại được.
+.
+「Trái lại, chồng mình thì…」
+.
+Chồng cô tốt bụng thật đấy, nhưng lại quá thiếu sót với tư cách là một chính trị gia lãnh đạo đất nước trong tương lai.
+.
+Cô ghét chính bản thân mình vì lại thấy khía cạnh đó của chồng thật đáng yêu.
+.
+「Haa… không ngờ mình lại có sở thích thế này… thật không thể tin nổi.」
+.
+Có một người chồng không đáng tin cậy, rồi đá đít thúc giục hành động, quất vào mông cho biết mặt chủ, sau đó làm… 〇×△ lên mông ảnh. Nghĩ mà xem, chuyện này vui đến bất ngờ…
+.
+Margaret không đời nào chịu để Vương quốc Haurelia mãi là một quốc gia hạng hai, chốn tỉnh lẻ như thế này.
+.
+Nhất là khi cô may mắn có được những mối quan hệ vàng nhờ có các chị gái mình. Cô sẽ tận dụng chúng hết mức có thể để đem lại một tương lai tươi sáng hơn cho ngôi nhà thứ hai này.
+.
+Và rồi cô sẽ âm thầm phò tá phu quân mình, vị thái tử, trong công cuộc cai trị.
+.
+Cô yêu chồng mình theo cái cách rất riêng của mình.
+.
+Dù cho thứ tình yêu của cô lại kỳ cục đến lạ.
+.
+Ba ngày sau, một đội quân viễn chinh mới thành lập với quân số 10.000 người đã khởi hành từ Vương quốc Haurelia.
+.
+Bức thư mà Margaret gửi cho Rachel chứa đựng lời thỉnh cầu giúp Vương quốc Haurelia gia nhập Đại Đồng Minh, và cả những tâm tình về chuyện tình cảm kỳ lạ, không thể công khai của mình. Nó khiến Rachel đỏ mặt tía tai khi đọc đến đoạn đó.
+.
+### Part 4
+.
+Tất cả mọi người đều đã lường trước sự thất bại của Vương quốc Answerer và Giáo hội Europa.
+.
+Kỷ nguyên cũ đã thống trị lục địa này bấy lâu nay sắp kết thúc. Điều đó càng thổi bùng cảm giác khủng hoảng cận kề của Giáo hội Europa, khiến nó trở nên dữ dội hơn.
+.
+Nếu không có sự hỗ trợ của Vương quốc Answerer, lãnh thổ của Giáo hoàng chẳng khác gì một quốc gia bé nhỏ đến đáng thương. Hơn nữa, quân đội của họ đã bị giảm xuống còn một nửa.
+.
+Cứ đà này, họ có thể là kẻ đầu tiên bị tiêu diệt.
+.
+Họ loan báo về cuộc khủng hoảng đức tin và khuyến khích các tín đồ của tôn giáo Europa ở mọi quốc gia nổi dậy, nhưng chẳng mấy hiệu quả. Chẳng ai muốn đứng về phe thất bại.
+.
+Lãnh thổ của Giáo hoàng, nằm ở trung tâm lục địa, là một vị trí chiến lược trọng yếu, không thể bỏ qua về mặt địa lý.
+.
+Cũng cần phải ngăn chặn nguồn cung thánh vật từ nơi đó.
+.
+Baldr cân nhắc những tác động chính trị khi hủy diệt một tổ chức tôn giáo cùng các hệ quả liên đới khác, và cậu quyết định sẽ tấn công lãnh thổ Giáo hoàng trước tiên.
+.
+Tổng quân số dưới trướng cậu, gồm quân đội Vương quốc Trystovy làm chủ lực, cùng với quân của Đế quốc Nordland và Vương quốc Mauricia, tổng cộng là 70.000 người.
+.
+Ngoài ra, quân đội Vương quốc Sanjuan và Vương quốc Nedras đang đóng tại Vương quốc Nedras để kìm chân Vương quốc Answerer.
+.
+Số phận của Giáo hội Europa trong mắt mọi người thực sự đã ngàn cân treo sợi tóc.
+.
+「Sứ giả từ Vương quốc Kadiros?」
+.
+Baldr giao lại công việc chuẩn bị chiến tranh và phối hợp với các nước khác cho August để cậu có thể đến thăm Silk. Đúng lúc đó, một thị thần đến báo cậu một việc khẩn.
+.
+Nghe thấy cái tên lạ tai này, Baldr liền bất giác quay sang nhìn August, hỏi lại.
+.
+「Ngay cả tôi cũng không đoán được mục đích của họ là gì. Cứ nghe xem họ muốn nói gì đã.」
+.
+「Ừm, cũng phải.」
+.
+Vương quốc Kadiros là một vương quốc nằm ở phía nam Vương quốc Nedras. Đó là một vương quốc theo đuổi chính sách bế quan tỏa cảng cực đoan.
+.
+Hơn nữa, phía bắc và phía đông quốc gia này bị chắn bởi một dãy núi khổng lồ, nên nơi đó giống như một vùng đất biệt lập, với lượng thông tin ít ỏi nhất trên Lục địa Aurelia.
+.
+Quốc gia đó chưa từng một lần cố gắng liên lạc với Trystovy cho đến tận lúc này. Họ cũng không hề can thiệp khi Trystovy xâm lược Vương quốc Nedras.
+.
+Xét về quy mô, nó cũng chỉ tương đương với Vương quốc Nedras. Không phải nhỏ bé, nhưng cũng chẳng thể gọi là lớn.
+.
+Thật tình, Baldr không biết nên ứng xử ra sao với họ.
+.
+Nhưng Baldr biết, dại dột biến Kadiros thành kẻ thù chắc chắn không phải một nước cờ hay.
+.
+Nếu Vương quốc Kadiros trở mặt, quân đội Vương quốc Sanjuan đóng tại Nedras sẽ rơi vào thế nguy hiểm.
+.
+Không thể cho Vương quốc Answerer quá nhiều thời gian, bởi với quốc lực dồi dào, chúng sẽ nhanh chóng phục hồi sau thất bại. Baldr muốn kết thúc cuộc chiến này mà không tốn quá nhiều thời gian.
+.
+Sứ giả của Vương quốc Kadiros được dẫn vào đại sảnh yết kiến. Đó là một thiếu nữ xinh đẹp, chỉ tầm cuối độ tuổi thiếu niên.
+.
+Cô có mái tóc đen, đôi mắt đen và một vẻ thanh lịch trang nghiêm, gợi nhớ đến những búp bê truyền thống Nhật Bản. Cô còn toát lên một khí chất rắn rỏi, kiên cường.
+.
+「Thần rất vinh hạnh khi được bệ hạ ban cho cơ hội yết kiến. Thần là nhị công chúa của Vương quốc Kadiros, tên là Shue.」
+.
+「Rất cảm kích vì cô đã cất công đến tận đây. Tôi là vua của Trystovy, Baldr Trystovy.」
+.
+Baldr cảm nhận được một khí chất võ học phi thường từ vị công chúa tự xưng là Shue. Cậu lập tức nâng cao cảnh giác.
+.
+Cô gái này, dù là trong trường hợp xấu nhất, không, cô ta chắc chắn mạnh hơn cả Satsuki.
+.
+Bản năng của Baldr mách bảo cậu điều đó. Rồi cậu chợt giật mình nhận ra.
+.
+(──Cô ta, mạnh hơn cả chủ nhân của Vương Môn ư?)
+.
+Chuyện như vậy có thể xảy ra sao?
+.
+「Thần đến đây hôm nay là vì có một thỉnh cầu muốn gửi đến bệ hạ.」
+.
+「Tôi hy vọng đó là một yêu cầu nằm trong khả năng của mình.」
+.
+Shue nhìn thẳng vào mắt Baldr và nói bằng một giọng rõ ràng, dứt khoát.
+.
+「Xin bệ hạ hãy hòa giải với giáo hội. Đất nước của thần sẽ không tiếc công sức để làm trung gian hòa giải giữa hai bên.」
+.
+「Tín ngưỡng Europa là quốc giáo của Vương quốc Kadiros sao?」
+.
+「Không, hầu hết người dân của chúng thần không theo tín ngưỡng Europa.」
+.
+「Vậy thì thật kỳ lạ. Dù đó còn chẳng phải quốc giáo, tại sao một đất nước biệt lập như quý quốc lại phải nhọc công ra mặt giúp đỡ họ như vậy?」
+.
+Baldr nói bằng giọng điệu đầy mỉa mai. Đáp lại, Shue lắc đầu với vẻ mặt buồn bã.
+.
+「Chúng thần không hề có ý đồ như vậy. Nếu bệ hạ cho phép, thần có thể yêu cầu những người khác rời đi được không ạ?」
+.
+「Ta sẽ cho lính canh lui ra, nhưng không thể bảo Tể tướng rời đi được. Rốt cuộc, nếu chỉ có hai chúng ta ở riêng với nhau, thiên hạ sẽ đồn đại những gì đây.」
+.
+「Kể cả khi những lời thần sắp nói sẽ tiết lộ một bí mật quan trọng của bệ hạ sao?」
+.
+「Ta không còn sợ bất cứ điều gì nữa, dù cho người đàn ông này có biết được bí mật gì đi chăng nữa!」
+.
+Bất kỳ bí mật nào khác cũng chẳng là gì so với cái bí mật khỏa thân lặn ngụp trong núi tiền vàng của tôi!
+.
+Dường như Shue đã diễn giải những lời đó theo một nghĩa tích cực, rằng hai người họ thân thiết đến độ không còn gì để che giấu.
+.
+「Vậy thì thần cũng sẽ nói thẳng mà không giấu giếm điều gì. Vấn đề không phải là bảo vệ giáo hội. Mà là vì bóng tối mà giáo hội và Vương quốc Kadiros đang gìn giữ là cần thiết cho thế giới.」
+.
+「Thế giới ư, cô nói chuyện to tát quá nhỉ.」
+.
+Chính tôi sẽ là người quyết định liệu nó có thực sự cần thiết cho thế giới hay không.
+.
+Nếu bóng tối mà Shue đề cập đến chỉ là bóng tối trong lòng người, tôi sẽ ngay lập tức dừng cuộc trò chuyện này lại. Suy cho cùng, Baldr đang chiến đấu để thay đổi thế giới.
+.
+「Thần nói điều này bởi vì thần sở hữu Vương Môn và ký ức tiền kiếp. Thần tin rằng bệ hạ biết thần đang nói về điều gì.」
+.
+──Vương Môn.
+.
+──Ký ức tiền kiếp.
+.
+Mặt Baldr tái đi và cậu bật đứng dậy khi nghe thấy hai điều đó.
+.
+Cậu không thể phớt lờ những lời của cô gái này được nữa.
+.
+──Vương Môn.
+.
