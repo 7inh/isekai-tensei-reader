@@ -114,6 +114,31 @@ body {
   font-size: 0.9rem;
 }
 
+.resume-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.resume-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.resume-btn-bookmark {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
 .vol-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

@@ -1,6 +1,7 @@
 const STORAGE_THEME = "isekai-theme";
 const STORAGE_FONT = "isekai-font-size";
 const STORAGE_LAST = "isekai-last-chapter";
+const STORAGE_BOOKMARK = "isekai-bookmark";
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -9,6 +10,7 @@ const els = {
   topbarTitle: $("#topbarTitle"),
   backBtn: $("#backBtn"),
   themeBtn: $("#themeBtn"),
+  gotoBookmarkBtn: $("#gotoBookmarkBtn"),
   bottombar: $("#bottombar"),
   readerTools: $("#readerTools"),
   prevBtn: $("#prevBtn"),
@@ -64,6 +66,25 @@ function getFontSize() {
   return parseFloat(localStorage.getItem(STORAGE_FONT) || "1.05");
 }
 
+function getStoredChapter(storageKey) {
+  const id = localStorage.getItem(storageKey);
+  if (!id || !library?.chapters.some((c) => c.id === id)) return null;
+  return library.chapters.find((c) => c.id === id);
+}
+
+function updateGotoBookmarkBtn() {
+  const bookmark = getStoredChapter(STORAGE_BOOKMARK);
+  const onBookmark = currentRoute.view === "read" && currentRoute.chapterId === bookmark?.id;
+  els.gotoBookmarkBtn.hidden = !bookmark || onBookmark;
+}
+
+function updateReaderBookmarkBtn() {
+  const bookmark = getStoredChapter(STORAGE_BOOKMARK);
+  const onBookmark = bookmark && currentRoute.chapterId === bookmark.id;
+  els.bookmarkBtn.textContent = onBookmark ? "★" : "🔖";
+  els.bookmarkBtn.setAttribute("aria-label", onBookmark ? "Bỏ đánh dấu" : "Đánh dấu");
+}
+
 let uiBound = false;
 
 function bindUi() {
@@ -93,12 +114,25 @@ function bindUi() {
     setFontSize(getFontSize() + 0.05);
   });
 
-  els.bookmarkBtn.addEventListener("click", () => {
-    if (currentRoute.chapterId) {
-      localStorage.setItem(STORAGE_LAST, currentRoute.chapterId);
-      els.bookmarkBtn.textContent = "✓";
-      setTimeout(() => { els.bookmarkBtn.textContent = "🔖"; }, 1200);
+  els.gotoBookmarkBtn.addEventListener("click", () => {
+    const bookmark = getStoredChapter(STORAGE_BOOKMARK);
+    if (bookmark) {
+      navigate({ view: "read", vol: bookmark.vol, chapterId: bookmark.id });
     }
+  });
+
+  els.bookmarkBtn.addEventListener("click", () => {
+    if (!currentRoute.chapterId) return;
+    const bookmark = getStoredChapter(STORAGE_BOOKMARK);
+    if (bookmark?.id === currentRoute.chapterId) {
+      localStorage.removeItem(STORAGE_BOOKMARK);
+    } else {
+      localStorage.setItem(STORAGE_BOOKMARK, currentRoute.chapterId);
+    }
+    updateReaderBookmarkBtn();
+    updateGotoBookmarkBtn();
+    els.bookmarkBtn.textContent = "✓";
+    setTimeout(updateReaderBookmarkBtn, 1200);
   });
 }
 
@@ -227,6 +261,20 @@ function renderHome() {
   els.backBtn.hidden = true;
   els.bottombar.hidden = true;
   els.readerTools.hidden = true;
+  updateGotoBookmarkBtn();
+
+  const last = getStoredChapter(STORAGE_LAST);
+  const bookmark = getStoredChapter(STORAGE_BOOKMARK);
+  const resumeParts = [];
+  if (last) {
+    resumeParts.push(`<button type="button" class="resume-btn" data-id="${last.id}">Tiếp tục đọc · ${escapeHtml(last.title)}</button>`);
+  }
+  if (bookmark && bookmark.id !== last?.id) {
+    resumeParts.push(`<button type="button" class="resume-btn resume-btn-bookmark" data-id="${bookmark.id}">🔖 Về đánh dấu · ${escapeHtml(bookmark.title)}</button>`);
+  }
+  const resumeHtml = resumeParts.length
+    ? `<div class="resume-actions">${resumeParts.join("")}</div>`
+    : "";
 
   const cards = library.volumes.map((v) => `
     <a class="vol-card" href="#/vol/${v.id}">
@@ -240,9 +288,17 @@ function renderHome() {
     <section class="hero">
       <h1>${escapeHtml(library.title)}</h1>
       <p>${escapeHtml(library.subtitle)} · ${library.volumes.length} tập</p>
+      ${resumeHtml}
     </section>
     <div class="vol-grid">${cards}</div>
   `;
+
+  els.main.querySelectorAll(".resume-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const ch = library.chapters.find((c) => c.id === btn.dataset.id);
+      if (ch) navigate({ view: "read", vol: ch.vol, chapterId: ch.id });
+    });
+  });
 }
 
 function renderVol(volId) {
@@ -252,6 +308,7 @@ function renderVol(volId) {
   els.backBtn.hidden = false;
   els.bottombar.hidden = true;
   els.readerTools.hidden = true;
+  updateGotoBookmarkBtn();
 
   const items = chapters.map((ch) => `
     <li>
@@ -280,6 +337,8 @@ async function renderReader(chapterId) {
   els.backBtn.hidden = false;
   els.bottombar.hidden = false;
   els.readerTools.hidden = false;
+  updateGotoBookmarkBtn();
+  updateReaderBookmarkBtn();
 
   const volChapters = chaptersForVol(chapter.vol);
   const volIdx = volChapters.findIndex((c) => c.id === chapterId);
