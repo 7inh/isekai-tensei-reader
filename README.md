@@ -24,6 +24,8 @@ This regenerates `public/library.json` and `public/content/volNN/*.txt` from `te
 
 ## Deploy to Vercel
 
+Live: **https://reader-amber-chi.vercel.app**
+
 Static site — no build step on Vercel (run `build.py` locally before push).
 
 ```bash
